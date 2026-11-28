@@ -1,0 +1,1692 @@
+[
+  {
+    "province": "Đà Nẵng",
+    "ward": "Cẩm Lệ",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hà Nội",
+    "ward": "Tây Hồ",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Cần Thơ",
+    "ward": "Ninh Kiều",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Khánh Hòa",
+    "ward": "Nam Nha Trang",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Đà Nẵng",
+    "ward": "Hải Châu",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Thanh Hóa",
+    "ward": "Quang Trung",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Trị",
+    "ward": "Đồng Hới",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hà Nội",
+    "ward": "Bồ Đề",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Ninh Bình",
+    "ward": "Phủ Lý",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Lào Cai",
+    "ward": "Lào Cai",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Lâm Đồng",
+    "ward": "Phan Thiết",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Ninh",
+    "ward": "Hà Lầm",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hà Nội",
+    "ward": "Phú Thượng",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hưng Yên",
+    "ward": "Nghĩa Trụ",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Lai Châu",
+    "ward": "Đoàn Kết",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Đà Nẵng",
+    "ward": "Hòa Khánh",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Gia Lai",
+    "ward": "Quy Nhơn Nam",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Tuyên Quang",
+    "ward": "Hà Giang 1",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hà Nội",
+    "ward": "Việt Hưng",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Đà Nẵng",
+    "ward": "An Hải",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "An Giang",
+    "ward": "Long Xuyên",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Cần Thơ",
+    "ward": "Cái Khế",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Ngãi",
+    "ward": "Nghĩa Lộ",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Khánh Hòa",
+    "ward": "Bắc Nha Trang",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Điện Biên",
+    "ward": "Mường Lay",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Thanh Hóa",
+    "ward": "Hạc Thành",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Ninh",
+    "ward": "Móng Cái 1",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Đà Nẵng",
+    "ward": "Sơn Trà",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hải Phòng",
+    "ward": "Thành Đông",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Cà Mau",
+    "ward": "Bạc Liêu",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Đà Nẵng",
+    "ward": "Ngũ Hành Sơn",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Đồng Tháp",
+    "ward": "Trung An",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Gia Lai",
+    "ward": "Quy Nhơn Tây",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Gia Lai",
+    "ward": "Quy Nhơn",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Tuyên Quang",
+    "ward": "Hà Giang 2",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Huế",
+    "ward": "Thủy Xuân",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Lạng Sơn",
+    "ward": "Tam Thanh",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hồ Chí Minh",
+    "ward": "Bình Dương",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Sơn La",
+    "ward": "Tô Hiệu",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hà Tĩnh",
+    "ward": "Thành Sen",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Lâm Đồng",
+    "ward": "Phan Rí Cửa",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Vĩnh Long",
+    "ward": "Sơn Đông",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Đà Nẵng",
+    "ward": "Thanh Khê",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Khánh Hòa",
+    "ward": "Nha Trang",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hà Nội",
+    "ward": "Ngọc Hà",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hà Tĩnh",
+    "ward": "Bắc Hồng Lĩnh",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Huế",
+    "ward": "Vỹ Dạ",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hà Nội",
+    "ward": "Hồng Hà",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hồ Chí Minh",
+    "ward": "Phú Lợi",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Gia Lai",
+    "ward": "Quy Nhơn Đông",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Lào Cai",
+    "ward": "Cam Đường",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Ninh",
+    "ward": "Móng Cái 2",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Thái Nguyên",
+    "ward": "Phong Quang",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Ninh",
+    "ward": "Bãi Cháy",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hưng Yên",
+    "ward": "Phố Hiến",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Nghệ An",
+    "ward": "Thành Vinh",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Lâm Đồng",
+    "ward": "Phú Thuỷ",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Đà Nẵng",
+    "ward": "Hòa Cường",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Cần Thơ",
+    "ward": "Bình Thủy",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Trị",
+    "ward": "Đồng Sơn",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Trị",
+    "ward": "Đồng Thuận",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Phú Thọ",
+    "ward": "Hòa Bình",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hồ Chí Minh",
+    "ward": "Thủ Dầu Một",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Tây Ninh",
+    "ward": "Tân Ninh",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Ngãi",
+    "ward": "Cẩm Thành",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Nghệ An",
+    "ward": "Vinh Phú",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Đồng Tháp",
+    "ward": "Mỹ Tho",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Cần Thơ",
+    "ward": "Tân An",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Ninh Bình",
+    "ward": "Duy Hà",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Ninh",
+    "ward": "Cao Xanh",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Đồng Nai",
+    "ward": "Bình Phước",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Ninh",
+    "ward": "Tuần Châu",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Quảng Ninh",
+    "ward": "Việt Hưng",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Huế",
+    "ward": "Thuận Hóa",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Vĩnh Long",
+    "ward": "An Hội",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Ninh Bình",
+    "ward": "Hà Nam",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Thái Nguyên",
+    "ward": "Bắc Kạn",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Lai Châu",
+    "ward": "Tân Phong",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hà Nội",
+    "ward": "Giảng Võ",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hồ Chí Minh",
+    "ward": "Bến Cát",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hải Phòng",
+    "ward": "Tân Hưng",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Hồ Chí Minh",
+    "ward": "Phú An",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Huế",
+    "ward": "Phong Dinh",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Gia Lai",
+    "ward": "Quy Nhơn Bắc",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Lai Châu",
+    "ward": "Bình Lư",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Đồng Tháp",
+    "ward": "Đạo Thạnh",
+    "selected_by": "public_test"
+  },
+  {
+    "province": "Khánh Hòa",
+    "ward": "Bắc Cam Ranh",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Bắc Ninh",
+    "ward": "Bắc Giang",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Hồ Chí Minh",
+    "ward": "Chánh Hiệp",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Hải Phòng",
+    "ward": "Chí Linh",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Nghệ An",
+    "ward": "Cửa Lò",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Hồ Chí Minh",
+    "ward": "Dầu Tiếng",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Hà Nội",
+    "ward": "Hoàn Kiếm",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Thanh Hóa",
+    "ward": "Hàm Rồng",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Huế",
+    "ward": "Hương An",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Đà Nẵng",
+    "ward": "Hải Vân",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Đà Nẵng",
+    "ward": "Liên Chiểu",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Hải Phòng",
+    "ward": "Lê Thanh Nghị",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Điện Biên",
+    "ward": "Mường Toong",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Hà Tĩnh",
+    "ward": "Nam Hồng Lĩnh",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Hưng Yên",
+    "ward": "Như Quỳnh",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Huế",
+    "ward": "Phong Phú",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Ninh Bình",
+    "ward": "Phù Vân",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Hưng Yên",
+    "ward": "Sơn Nam",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Lai Châu",
+    "ward": "Thu Lũm",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Cần Thơ",
+    "ward": "Thới An Đông",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Lâm Đồng",
+    "ward": "Tiến Thành",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Nghệ An",
+    "ward": "Trường Vinh",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Khánh Hòa",
+    "ward": "Tây Nha Trang",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "Điện Biên",
+    "ward": "Điện Biên Phủ",
+    "selected_by": "public_list_unique"
+  },
+  {
+    "province": "An Giang",
+    "ward": "Rạch Giá",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "An Giang",
+    "ward": "Chi Lăng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "An Giang",
+    "ward": "Long Phú",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "An Giang",
+    "ward": "Vĩnh Tế",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "An Giang",
+    "ward": "Vĩnh Thông",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "An Giang",
+    "ward": "Mỹ Thới",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "An Giang",
+    "ward": "Hà Tiên",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "An Giang",
+    "ward": "Tân Châu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "An Giang",
+    "ward": "Tịnh Biên",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Bắc Ninh",
+    "ward": "Ninh Xá",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Bắc Ninh",
+    "ward": "Tân An",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Bắc Ninh",
+    "ward": "Nam Sơn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Bắc Ninh",
+    "ward": "Võ Cường",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Bắc Ninh",
+    "ward": "Chũ",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Bắc Ninh",
+    "ward": "Đào Viên",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Bắc Ninh",
+    "ward": "Yên Dũng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Bắc Ninh",
+    "ward": "Tiền Phong",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Bắc Ninh",
+    "ward": "Phượng Sơn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cao Bằng",
+    "ward": "Thục Phán",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cao Bằng",
+    "ward": "Tân Giang",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cao Bằng",
+    "ward": "Nùng Trí Cao",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cao Bằng",
+    "ward": "Nguyễn Huệ",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cao Bằng",
+    "ward": "Quang Long",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cao Bằng",
+    "ward": "Lý Quốc",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cao Bằng",
+    "ward": "Đình Phong",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cao Bằng",
+    "ward": "Hòa An",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cao Bằng",
+    "ward": "Quang Hán",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cao Bằng",
+    "ward": "Đông Khê",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cà Mau",
+    "ward": "Hòa Thành",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cà Mau",
+    "ward": "Vĩnh Trạch",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cà Mau",
+    "ward": "Lý Văn Lâm",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cà Mau",
+    "ward": "Hiệp Thành",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cà Mau",
+    "ward": "An Xuyên",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cà Mau",
+    "ward": "Tân Thành",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cà Mau",
+    "ward": "Giá Rai",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cà Mau",
+    "ward": "Láng Tròn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cà Mau",
+    "ward": "Năm Căn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cần Thơ",
+    "ward": "Ngã Năm",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cần Thơ",
+    "ward": "Ô Môn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cần Thơ",
+    "ward": "Sóc Trăng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cần Thơ",
+    "ward": "Cái Răng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Cần Thơ",
+    "ward": "Long Phú 1",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Gia Lai",
+    "ward": "An Nhơn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Gia Lai",
+    "ward": "Bình Định",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Gia Lai",
+    "ward": "An Nhơn Nam",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Gia Lai",
+    "ward": "An Nhơn Bắc",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Gia Lai",
+    "ward": "Ayun Pa",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Huế",
+    "ward": "Hương Trà",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Huế",
+    "ward": "Mỹ Thượng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Huế",
+    "ward": "Phú Bài",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Huế",
+    "ward": "Kim Long",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hà Nội",
+    "ward": "Dương Nội",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hà Nội",
+    "ward": "Tây Mỗ",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hà Tĩnh",
+    "ward": "Hải Ninh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hà Tĩnh",
+    "ward": "Sông Trí",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hà Tĩnh",
+    "ward": "Hà Huy Tập",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hà Tĩnh",
+    "ward": "Vũng Áng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hà Tĩnh",
+    "ward": "Trần Phú",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hà Tĩnh",
+    "ward": "Hoành Sơn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hà Tĩnh",
+    "ward": "Toàn Lưu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hưng Yên",
+    "ward": "Trần Hưng Đạo",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hưng Yên",
+    "ward": "Mỹ Hào",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hưng Yên",
+    "ward": "Đường Hào",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hưng Yên",
+    "ward": "Trần Lãm",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hưng Yên",
+    "ward": "Vũ Phúc",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hưng Yên",
+    "ward": "Hồng Châu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hải Phòng",
+    "ward": "Nam Đồng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hải Phòng",
+    "ward": "Nam Triệu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hải Phòng",
+    "ward": "Bắc An Phụ",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hải Phòng",
+    "ward": "An Phong",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hải Phòng",
+    "ward": "Việt Hòa",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hải Phòng",
+    "ward": "Trần Liễu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hồ Chí Minh",
+    "ward": "Sài Gòn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hồ Chí Minh",
+    "ward": "Tân Hải",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Hồ Chí Minh",
+    "ward": "Minh Phụng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Khánh Hòa",
+    "ward": "Cam Ranh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Khánh Hòa",
+    "ward": "Ninh Chử",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Khánh Hòa",
+    "ward": "Bảo An",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Khánh Hòa",
+    "ward": "Hòa Thắng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Khánh Hòa",
+    "ward": "Ba Ngòi",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lai Châu",
+    "ward": "Mường Kim",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lai Châu",
+    "ward": "Khoen On",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lai Châu",
+    "ward": "Pa Ủ",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lai Châu",
+    "ward": "Mường Khoa",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lai Châu",
+    "ward": "Mù Cả",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lai Châu",
+    "ward": "Pắc Ta",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lào Cai",
+    "ward": "Nghĩa Lộ",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lào Cai",
+    "ward": "Yên Bái",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lào Cai",
+    "ward": "Văn Phú",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lào Cai",
+    "ward": "Trung Tâm",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lào Cai",
+    "ward": "Nam Cường",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lào Cai",
+    "ward": "Sa Pa",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lào Cai",
+    "ward": "Cầu Thia",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lào Cai",
+    "ward": "Âu Lâu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lâm Đồng",
+    "ward": "Mũi Né",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lâm Đồng",
+    "ward": "Bình Thuận",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lâm Đồng",
+    "ward": "Lang Biang - Đà Lạt",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lâm Đồng",
+    "ward": "Phước Hội",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lâm Đồng",
+    "ward": "1 Bảo Lộc",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lâm Đồng",
+    "ward": "La Gi",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lạng Sơn",
+    "ward": "Đông Kinh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lạng Sơn",
+    "ward": "Lương Văn Tri",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lạng Sơn",
+    "ward": "Quốc Việt",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lạng Sơn",
+    "ward": "Bình Gia",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lạng Sơn",
+    "ward": "Tràng Định",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lạng Sơn",
+    "ward": "Yên Phúc",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lạng Sơn",
+    "ward": "Đoàn Kết",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lạng Sơn",
+    "ward": "Chiến Thắng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Lạng Sơn",
+    "ward": "Văn Lãng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Nghệ An",
+    "ward": "Tân Mai",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Nghệ An",
+    "ward": "Quỳnh Mai",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Nghệ An",
+    "ward": "Vinh Hưng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Nghệ An",
+    "ward": "Vinh Lộc",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Nghệ An",
+    "ward": "Hoàng Mai",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Nghệ An",
+    "ward": "Thái Hòa",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Ninh Bình",
+    "ward": "Nam Hoa Lư",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Ninh Bình",
+    "ward": "Hồng Quang",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Ninh Bình",
+    "ward": "Kim Bảng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Ninh Bình",
+    "ward": "Tam Chúc",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Ninh Bình",
+    "ward": "Thiên Trường",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Ninh Bình",
+    "ward": "Kim Thanh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Phú Thọ",
+    "ward": "Phú Thọ",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Phú Thọ",
+    "ward": "Phong Châu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Phú Thọ",
+    "ward": "Thống Nhất",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Phú Thọ",
+    "ward": "Nông Trang",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Phú Thọ",
+    "ward": "Vân Phú",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Phú Thọ",
+    "ward": "Xuân Hòa",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Phú Thọ",
+    "ward": "Kỳ Sơn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Phú Thọ",
+    "ward": "Việt Trì",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Phú Thọ",
+    "ward": "Tân Hòa",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Ngãi",
+    "ward": "Đức Phổ",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Ngãi",
+    "ward": "Đăk Cấm",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Ngãi",
+    "ward": "Kon Tum",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Ngãi",
+    "ward": "Trương Quang Trọng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Ngãi",
+    "ward": "Trà Câu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Ngãi",
+    "ward": "Sa Huỳnh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Ngãi",
+    "ward": "Đăk Bla",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Ngãi",
+    "ward": "Ngọk Réo",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Ninh",
+    "ward": "Cửa Ông",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Trị",
+    "ward": "Đông Hà",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Trị",
+    "ward": "Bắc Gianh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Trị",
+    "ward": "Quảng Trị",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Trị",
+    "ward": "Ba Đồn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Trị",
+    "ward": "Nam Đông Hà",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Trị",
+    "ward": "Quảng Ninh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Quảng Trị",
+    "ward": "Thượng Trạch",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Sơn La",
+    "ward": "Chiềng Sinh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Sơn La",
+    "ward": "Chiềng Cơi",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Sơn La",
+    "ward": "Thảo Nguyên",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Sơn La",
+    "ward": "Chiềng An",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Sơn La",
+    "ward": "Mộc Sơn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Sơn La",
+    "ward": "Mộc Châu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Sơn La",
+    "ward": "Lóng Phiêng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Sơn La",
+    "ward": "Phiêng Khoài",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Sơn La",
+    "ward": "Sông Mã",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thanh Hóa",
+    "ward": "Tĩnh Gia",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thanh Hóa",
+    "ward": "Đông Quang",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thanh Hóa",
+    "ward": "Nguyệt Viên",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thanh Hóa",
+    "ward": "Nam Sầm Sơn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thanh Hóa",
+    "ward": "Hải Lĩnh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thanh Hóa",
+    "ward": "Đông Tiến",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thanh Hóa",
+    "ward": "Ngọc Sơn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thái Nguyên",
+    "ward": "Phan Đình Phùng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thái Nguyên",
+    "ward": "Trung Thành",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thái Nguyên",
+    "ward": "Phổ Yên",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thái Nguyên",
+    "ward": "Sông Công",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thái Nguyên",
+    "ward": "Bách Quang",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thái Nguyên",
+    "ward": "Đức Xuân",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thái Nguyên",
+    "ward": "Gia Sàng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Thái Nguyên",
+    "ward": "Quyết Thắng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tuyên Quang",
+    "ward": "Nông Tiến",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tuyên Quang",
+    "ward": "Minh Xuân",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tuyên Quang",
+    "ward": "Mỹ Lâm",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tuyên Quang",
+    "ward": "Bình Thuận",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tuyên Quang",
+    "ward": "An Tường",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tuyên Quang",
+    "ward": "Quang Bình",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tuyên Quang",
+    "ward": "Yên Lập",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tuyên Quang",
+    "ward": "Nấm Dẩn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tây Ninh",
+    "ward": "Gia Lộc",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tây Ninh",
+    "ward": "Khánh Hậu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tây Ninh",
+    "ward": "Gò Dầu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tây Ninh",
+    "ward": "Long Hoa",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tây Ninh",
+    "ward": "Bình Minh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tây Ninh",
+    "ward": "An Tịnh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tây Ninh",
+    "ward": "Trảng Bàng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tây Ninh",
+    "ward": "Ninh Thạnh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Tây Ninh",
+    "ward": "Hòa Thành",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Vĩnh Long",
+    "ward": "Long Châu",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Vĩnh Long",
+    "ward": "Tân Hạnh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Vĩnh Long",
+    "ward": "Bến Tre",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Vĩnh Long",
+    "ward": "Phú Tân",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Vĩnh Long",
+    "ward": "Trường Long Hòa",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Vĩnh Long",
+    "ward": "Thanh Đức",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Vĩnh Long",
+    "ward": "Cái Vồn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Vĩnh Long",
+    "ward": "Duyên Hải",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Điện Biên",
+    "ward": "Mường Thanh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Điện Biên",
+    "ward": "Sính Phình",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Điện Biên",
+    "ward": "Tuần Giáo",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Điện Biên",
+    "ward": "Mường Chà",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Điện Biên",
+    "ward": "Nà Bủng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Điện Biên",
+    "ward": "Nậm Kè",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Điện Biên",
+    "ward": "Mường Tùng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đắk Lắk",
+    "ward": "Thành Nhất",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đắk Lắk",
+    "ward": "Cư Bao",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đắk Lắk",
+    "ward": "Tân Lập",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đắk Lắk",
+    "ward": "Hòa Hiệp",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đắk Lắk",
+    "ward": "Tuy Hòa",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đắk Lắk",
+    "ward": "Bình Kiến",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đắk Lắk",
+    "ward": "Xuân Đài",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đắk Lắk",
+    "ward": "Đông Hòa",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đắk Lắk",
+    "ward": "Tân An",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đắk Lắk",
+    "ward": "Buôn Hồ",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Nai",
+    "ward": "Xuân Lập",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Nai",
+    "ward": "Trảng Dài",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Nai",
+    "ward": "Long Khánh",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Nai",
+    "ward": "Phước Long",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Nai",
+    "ward": "Bình Lộc",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Nai",
+    "ward": "Minh Hưng",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Nai",
+    "ward": "Hố Nai",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Nai",
+    "ward": "Chơn Thành",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Nai",
+    "ward": "Tam Phước",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Tháp",
+    "ward": "Hồng Ngự",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Tháp",
+    "ward": "Thới Sơn",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Tháp",
+    "ward": "Mỹ Ngãi",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Tháp",
+    "ward": "Bình Xuân",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Tháp",
+    "ward": "Long Thuận",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Tháp",
+    "ward": "Nhị Quý",
+    "selected_by": "random_fill"
+  },
+  {
+    "province": "Đồng Tháp",
+    "ward": "Gò Công",
+    "selected_by": "random_fill"
+  }
+]

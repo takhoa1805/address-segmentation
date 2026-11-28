@@ -1,0 +1,3402 @@
+[
+  {
+    "address": "đường Pasteur, Sóc Trăng, thành phố Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Sóc Trăng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00000",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Số 229 Pasteur,  P Nha Trang,T. Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00001",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Đập ngăn mặn sông Hiếu,  P Đông Hà,  T.Quảng Trị",
+    "result": {
+      "street": "",
+      "ward": "Đông Hà",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "not_in_list-00002",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Đập ngăn mặn sông Hiếu"
+    }
+  },
+  {
+    "address": "Pasteur, phường Long Phú, Tỉnh An Giang",
+    "result": {
+      "street": "",
+      "ward": "Long Phú",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "not_in_list-00003",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "396/34 Đường Hem to 7,P.Cái Răng, tp Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Cái Răng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00005",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.56,
+      "real_street": "Hem to 7"
+    }
+  },
+  {
+    "address": "Đường Pasteur, Phường Sài Gòn, thành phố Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Sài Gòn",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00006",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "276/121 Hằng Phương Nữ Sĩ,P. Ngũ Hành Sơn - TP. Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00007",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Hằng Phương Nữ Sĩ"
+    }
+  },
+  {
+    "address": "Hẻm 178/9 Origins Avenue; phường Bắc Nha Trang, Tỉnh Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00009",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.43,
+      "real_street": "Origins Avenue"
+    }
+  },
+  {
+    "address": "Đường Chùa Diệu Linh,  PTân Hải,  TpHồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Tân Hải",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00010",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Chùa Diệu Linh"
+    }
+  },
+  {
+    "address": "286 Pasteur, p. Phan Thiết, Tỉnh Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00011",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "đường Pasteur, p. Tân Ninh, T Tây Ninh",
+    "result": {
+      "street": "",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "not_in_list-00012",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Chiềng On, P Cam Đường - T. Lào Cai",
+    "result": {
+      "street": "",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "not_in_list-00013",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.58,
+      "real_street": "Chiềng On"
+    }
+  },
+  {
+    "address": "Miami, P. Tiến Thành, tỉnh Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00014",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Miami"
+    }
+  },
+  {
+    "address": "363/57 Stephano Cuenot Thể; Quy Nhơn Nam, Tỉnh Gia Lai",
+    "result": {
+      "street": "",
+      "ward": "Quy Nhơn Nam",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "not_in_list-00015",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.47,
+      "real_street": "Stephano Cuenot Thể"
+    }
+  },
+  {
+    "address": "228 Pasteur, p. Sóc Trăng, TP. Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Sóc Trăng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00016",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "đường Pasteur, P.Nha Trang, T. Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00017",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "104/133/88 đường Đập ngăn mặn sông Hiếu, p. Đông Hà, Tỉnh Quảng Trị",
+    "result": {
+      "street": "",
+      "ward": "Đông Hà",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "not_in_list-00018",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Đập ngăn mặn sông Hiếu"
+    }
+  },
+  {
+    "address": "225 Pasteur; P. Long Phú , tỉnh An Giang",
+    "result": {
+      "street": "",
+      "ward": "Long Phú",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "not_in_list-00019",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "22C Pomelo Line, P Phú Thượng,  Tp Hà Nội",
+    "result": {
+      "street": "",
+      "ward": "Phú Thượng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "not_in_list-00020",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Pomelo Line"
+    }
+  },
+  {
+    "address": "Số 319 Hem to 7; phường Cái Răng - Tp.Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Cái Răng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00021",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.56,
+      "real_street": "Hem to 7"
+    }
+  },
+  {
+    "address": "Pasteur, P Sài Gòn, TP.Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Sài Gòn",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00022",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "K439 đường Hằng Phương Nữ Sĩ - phường Ngũ Hành Sơn - thành phố Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00023",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Hằng Phương Nữ Sĩ"
+    }
+  },
+  {
+    "address": "367 Florida, P. Tiến Thành, Tỉnh Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00024",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Florida"
+    }
+  },
+  {
+    "address": "78 Origins Avenue, P Bắc Nha Trang, T Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00025",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.43,
+      "real_street": "Origins Avenue"
+    }
+  },
+  {
+    "address": "115/145 Đường Pasteur, P.Tân Ninh, tỉnh Tây Ninh",
+    "result": {
+      "street": "",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "not_in_list-00028",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Ngõ 371 Ngách 147 Chiềng On - phường Cam Đường,  TỉnhLào Cai",
+    "result": {
+      "street": "",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "not_in_list-00029",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.58,
+      "real_street": "Chiềng On"
+    }
+  },
+  {
+    "address": "Hẻm 241/76 Over head Walkway,  phườngNghĩa Lộ, tỉnh Quảng Ngãi",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "not_in_list-00030",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.41,
+      "real_street": "Over head Walkway"
+    }
+  },
+  {
+    "address": "155 đường Pasteur , phường Hải Châu; Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Hải Châu",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00031",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "28A Stephano Cuenot Thể, phườngQuy Nhơn Nam, Tỉnh Gia Lai",
+    "result": {
+      "street": "",
+      "ward": "Quy Nhơn Nam",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "not_in_list-00032",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.47,
+      "real_street": "Stephano Cuenot Thể"
+    }
+  },
+  {
+    "address": "Pasteur, P. Sóc Trăng, Tp Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Sóc Trăng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00033",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Đường Pasteur , phườngNha Trang; tỉnh Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00034",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Đập ngăn mặn sông Hiếu, Phường Đông Hà, Tỉnh Quảng Trị",
+    "result": {
+      "street": "",
+      "ward": "Đông Hà",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "not_in_list-00035",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Đập ngăn mặn sông Hiếu"
+    }
+  },
+  {
+    "address": "Pasteur, phườngLong Phú, An Giang",
+    "result": {
+      "street": "",
+      "ward": "Long Phú",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "not_in_list-00036",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "84C phố Pomelo Line , phường Phú Thượng, Tp. Hà Nội",
+    "result": {
+      "street": "",
+      "ward": "Phú Thượng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "not_in_list-00037",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Pomelo Line"
+    }
+  },
+  {
+    "address": "Đường Hem to 7, Phường Cái Răng, tp Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Cái Răng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00038",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.56,
+      "real_street": "Hem to 7"
+    }
+  },
+  {
+    "address": "Hẻm 88/24 Đường Pasteur, P. Sài Gòn , TP Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Sài Gòn",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00039",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Hằng Phương Nữ Sĩ, PhườngNgũ Hành Sơn, Thành phố Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00040",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Hằng Phương Nữ Sĩ"
+    }
+  },
+  {
+    "address": "401/101/20 Florida; phường Tiến Thành; tỉnhLâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00041",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Florida"
+    }
+  },
+  {
+    "address": "197/131/48 Đường Origins Avenue, p. Bắc Nha Trang, T.Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00042",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.43,
+      "real_street": "Origins Avenue"
+    }
+  },
+  {
+    "address": "Đường Chùa Diệu Linh , Phường Tân Hải, thành phốHồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Tân Hải",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00043",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Chùa Diệu Linh"
+    }
+  },
+  {
+    "address": "329/32/26 Pasteur, P. Phan Thiết - tỉnh Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00044",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Pasteur, P. Tân Ninh, tỉnh Tây Ninh",
+    "result": {
+      "street": "",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "not_in_list-00045",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Ngách 178/104 Phố Chiềng On,  phườngCam Đường , Tỉnh Lào Cai",
+    "result": {
+      "street": "",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "not_in_list-00046",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.58,
+      "real_street": "Chiềng On"
+    }
+  },
+  {
+    "address": "148/52/94 Đường Over head Walkway; Phường Nghĩa Lộ, T. Quảng Ngãi",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "not_in_list-00047",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.41,
+      "real_street": "Over head Walkway"
+    }
+  },
+  {
+    "address": "100 Miami; P.Tiến Thành, tỉnhLâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00048",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Miami"
+    }
+  },
+  {
+    "address": "Stephano Cuenot Thể, Phường Quy Nhơn Nam, Gia Lai",
+    "result": {
+      "street": "",
+      "ward": "Quy Nhơn Nam",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "not_in_list-00049",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.47,
+      "real_street": "Stephano Cuenot Thể"
+    }
+  },
+  {
+    "address": "247/147/49 Pasteur, Sóc Trăng, Tp Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Sóc Trăng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00050",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Pasteur, phường Nha Trang, T. Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00051",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "261/150/91 Đường Đập ngăn mặn sông Hiếu - p. Đông Hà, Quảng Trị",
+    "result": {
+      "street": "",
+      "ward": "Đông Hà",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "not_in_list-00052",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Đập ngăn mặn sông Hiếu"
+    }
+  },
+  {
+    "address": "Pasteur,Long Phú; An Giang",
+    "result": {
+      "street": "",
+      "ward": "Long Phú",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "not_in_list-00053",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "34A Đường Hem to 7, phườngCái Răng, TP Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Cái Răng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00054",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.56,
+      "real_street": "Hem to 7"
+    }
+  },
+  {
+    "address": "Pasteur, Phường Sài Gòn, Tp. Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Sài Gòn",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00055",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Kiệt 7 đường Hằng Phương Nữ Sĩ - P. Ngũ Hành Sơn , thành phốĐà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00056",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Hằng Phương Nữ Sĩ"
+    }
+  },
+  {
+    "address": "đường Florida, p. Tiến Thành, Tỉnh Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00057",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Florida"
+    }
+  },
+  {
+    "address": "305A đường Origins Avenue,p. Bắc Nha Trang , Tỉnh Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00058",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.43,
+      "real_street": "Origins Avenue"
+    }
+  },
+  {
+    "address": "Hẻm 287 Chùa Diệu Linh, phường Tân Hải, Tp. Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Tân Hải",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00059",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Chùa Diệu Linh"
+    }
+  },
+  {
+    "address": "Pasteur,p. Phan Thiết,T.Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00060",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Pasteur, PhườngTân Ninh, T. Tây Ninh",
+    "result": {
+      "street": "",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "not_in_list-00061",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Phố Chiềng On, P. Cam Đường; T. Lào Cai",
+    "result": {
+      "street": "",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "not_in_list-00062",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.58,
+      "real_street": "Chiềng On"
+    }
+  },
+  {
+    "address": "Hẻm 408 Đường Over head Walkway,  Phường Nghĩa Lộ , tỉnh Quảng Ngãi",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "not_in_list-00063",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.41,
+      "real_street": "Over head Walkway"
+    }
+  },
+  {
+    "address": "458/115/94 đường Miami, p. Tiến Thành, T.Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00064",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Miami"
+    }
+  },
+  {
+    "address": "K282 đường Pasteur - P Hải Châu,  Thành phố Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Hải Châu",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00065",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Stephano Cuenot Thể - Quy Nhơn Nam - T.Gia Lai",
+    "result": {
+      "street": "",
+      "ward": "Quy Nhơn Nam",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "not_in_list-00066",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.47,
+      "real_street": "Stephano Cuenot Thể"
+    }
+  },
+  {
+    "address": "đường Pasteur, p. Sóc Trăng,Tp. Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Sóc Trăng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00067",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Đập ngăn mặn sông Hiếu , PĐông Hà,T. Quảng Trị",
+    "result": {
+      "street": "",
+      "ward": "Đông Hà",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "not_in_list-00069",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Đập ngăn mặn sông Hiếu"
+    }
+  },
+  {
+    "address": "160/73/54 Đường Pasteur - Long Phú,  T An Giang",
+    "result": {
+      "street": "",
+      "ward": "Long Phú",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "not_in_list-00070",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Ngách 259/119 đường Pomelo Line - P Phú Thượng,thành phố Hà Nội",
+    "result": {
+      "street": "",
+      "ward": "Phú Thượng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "not_in_list-00071",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Pomelo Line"
+    }
+  },
+  {
+    "address": "đường Hem to 7, P Cái Răng, TP. Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Cái Răng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00072",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.56,
+      "real_street": "Hem to 7"
+    }
+  },
+  {
+    "address": "167/126/92 Pasteur, Sài Gòn, Thành phố Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Sài Gòn",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00073",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Hằng Phương Nữ Sĩ, Phường Ngũ Hành Sơn, Tp. Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00074",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Hằng Phương Nữ Sĩ"
+    }
+  },
+  {
+    "address": "Origins Avenue,phườngBắc Nha Trang - Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00076",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.43,
+      "real_street": "Origins Avenue"
+    }
+  },
+  {
+    "address": "Đường Chùa Diệu Linh,phường Tân Hải, TP. Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Tân Hải",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00077",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Chùa Diệu Linh"
+    }
+  },
+  {
+    "address": "160/14/72 Pasteur; P Phan Thiết - tỉnh Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00078",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Đường Pasteur - phườngTân Ninh , T Tây Ninh",
+    "result": {
+      "street": "",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "not_in_list-00079",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Phố Chiềng On, P.Cam Đường, tỉnh Lào Cai",
+    "result": {
+      "street": "",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "not_in_list-00080",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.58,
+      "real_street": "Chiềng On"
+    }
+  },
+  {
+    "address": "Over head Walkway, P. Nghĩa Lộ, TỉnhQuảng Ngãi",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "not_in_list-00081",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.41,
+      "real_street": "Over head Walkway"
+    }
+  },
+  {
+    "address": "Miami - p.Tiến Thành,  T Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00082",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Miami"
+    }
+  },
+  {
+    "address": "Pasteur, P.Hải Châu, Tp. Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Hải Châu",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00083",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Đường Stephano Cuenot Thể, Phường Quy Nhơn Nam, T.Gia Lai",
+    "result": {
+      "street": "",
+      "ward": "Quy Nhơn Nam",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "not_in_list-00084",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.47,
+      "real_street": "Stephano Cuenot Thể"
+    }
+  },
+  {
+    "address": "Hẻm 207 đường Pasteur - phườngSóc Trăng,thành phố Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Sóc Trăng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00085",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Đường Pasteur, PhườngNha Trang , Tỉnh Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00086",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Hẻm 331 đường Đập ngăn mặn sông Hiếu - p. Đông Hà,tỉnhQuảng Trị",
+    "result": {
+      "street": "",
+      "ward": "Đông Hà",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "not_in_list-00087",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Đập ngăn mặn sông Hiếu"
+    }
+  },
+  {
+    "address": "Pasteur, p.Long Phú, tỉnh An Giang",
+    "result": {
+      "street": "",
+      "ward": "Long Phú",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "not_in_list-00088",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Pomelo Line,P. Phú Thượng, thành phố Hà Nội",
+    "result": {
+      "street": "",
+      "ward": "Phú Thượng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "not_in_list-00089",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Pomelo Line"
+    }
+  },
+  {
+    "address": "Hẻm 298/37 Hem to 7 , phường Cái Răng , Tp. Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Cái Răng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00090",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.56,
+      "real_street": "Hem to 7"
+    }
+  },
+  {
+    "address": "104 Đường Hằng Phương Nữ Sĩ, PhườngNgũ Hành Sơn, Tp Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00091",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Hằng Phương Nữ Sĩ"
+    }
+  },
+  {
+    "address": "289/135 Florida, PTiến Thành, T Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00092",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Florida"
+    }
+  },
+  {
+    "address": "178 Origins Avenue,P. Bắc Nha Trang , Tỉnh Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00093",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.43,
+      "real_street": "Origins Avenue"
+    }
+  },
+  {
+    "address": "Số 181 Chùa Diệu Linh , PhườngTân Hải,Tp. Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Tân Hải",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00094",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Chùa Diệu Linh"
+    }
+  },
+  {
+    "address": "20C Đường Pasteur, phường Tân Ninh, T. Tây Ninh",
+    "result": {
+      "street": "",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "not_in_list-00096",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Phố Chiềng On, P Cam Đường, tỉnh Lào Cai",
+    "result": {
+      "street": "",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "not_in_list-00097",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.58,
+      "real_street": "Chiềng On"
+    }
+  },
+  {
+    "address": "Over head Walkway - P. Nghĩa Lộ,T. Quảng Ngãi",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "not_in_list-00098",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.41,
+      "real_street": "Over head Walkway"
+    }
+  },
+  {
+    "address": "161/36/37 Miami, P Tiến Thành, TỉnhLâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00099",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Miami"
+    }
+  },
+  {
+    "address": "đường Pasteur, Phường Hải Châu, TP. Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Hải Châu",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00100",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "423/109 đường Pasteur, PhườngSóc Trăng, thành phốCần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Sóc Trăng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00101",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "đường Đập ngăn mặn sông Hiếu,  p. Đông Hà,tỉnhQuảng Trị",
+    "result": {
+      "street": "",
+      "ward": "Đông Hà",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "not_in_list-00103",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Đập ngăn mặn sông Hiếu"
+    }
+  },
+  {
+    "address": "48B Đường Pasteur, P. Long Phú - T An Giang",
+    "result": {
+      "street": "",
+      "ward": "Long Phú",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "not_in_list-00104",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "369 Phố Pomelo Line, p.Phú Thượng, thành phố Hà Nội",
+    "result": {
+      "street": "",
+      "ward": "Phú Thượng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "not_in_list-00105",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Pomelo Line"
+    }
+  },
+  {
+    "address": "370/73 đường Hem to 7, P Cái Răng, tpCần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Cái Răng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00106",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.56,
+      "real_street": "Hem to 7"
+    }
+  },
+  {
+    "address": "Pasteur, p. Sài Gòn, TpHồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Sài Gòn",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00107",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Hằng Phương Nữ Sĩ, phườngNgũ Hành Sơn, Tp Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00108",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Hằng Phương Nữ Sĩ"
+    }
+  },
+  {
+    "address": "87/125/97 Đường Florida, P.Tiến Thành,TỉnhLâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00109",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Florida"
+    }
+  },
+  {
+    "address": "Hẻm 184 đường Pasteur,  P. Phan Thiết,  T. Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00110",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "327 đường Pasteur,Tân Ninh; T Tây Ninh",
+    "result": {
+      "street": "",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "not_in_list-00111",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "phố Chiềng On; PhườngCam Đường , Tỉnh Lào Cai",
+    "result": {
+      "street": "",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "not_in_list-00112",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.58,
+      "real_street": "Chiềng On"
+    }
+  },
+  {
+    "address": "421/118/72 đường Over head Walkway, Phường Nghĩa Lộ, Quảng Ngãi",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "not_in_list-00113",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.41,
+      "real_street": "Over head Walkway"
+    }
+  },
+  {
+    "address": "426A Miami, P.Tiến Thành, TLâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00114",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Miami"
+    }
+  },
+  {
+    "address": "Kiệt 311 Đường Pasteur, P Hải Châu, thành phố Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Hải Châu",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00115",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "374 đường Stephano Cuenot Thể,P. Quy Nhơn Nam , Tỉnh Gia Lai",
+    "result": {
+      "street": "",
+      "ward": "Quy Nhơn Nam",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "not_in_list-00116",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.47,
+      "real_street": "Stephano Cuenot Thể"
+    }
+  },
+  {
+    "address": "Pasteur, P. Sóc Trăng, Thành phố Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Sóc Trăng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00117",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Pasteur, Phường Nha Trang, tỉnh Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00118",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Đập ngăn mặn sông Hiếu; Đông Hà - tỉnh Quảng Trị",
+    "result": {
+      "street": "",
+      "ward": "Đông Hà",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "not_in_list-00119",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Đập ngăn mặn sông Hiếu"
+    }
+  },
+  {
+    "address": "323/93 Pasteur, P Long Phú, tỉnh An Giang",
+    "result": {
+      "street": "",
+      "ward": "Long Phú",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "not_in_list-00120",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "236/32/17 đường Hem to 7 - Cái Răng - TpCần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Cái Răng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00121",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.56,
+      "real_street": "Hem to 7"
+    }
+  },
+  {
+    "address": "Đường Pasteur, phường Sài Gòn, Tp. Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Sài Gòn",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00122",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Số 387 Hằng Phương Nữ Sĩ, p.Ngũ Hành Sơn, TpĐà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00123",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Hằng Phương Nữ Sĩ"
+    }
+  },
+  {
+    "address": "Hẻm 453 Origins Avenue, Bắc Nha Trang, Tỉnh Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00124",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.43,
+      "real_street": "Origins Avenue"
+    }
+  },
+  {
+    "address": "đường Pasteur, Phường Phan Thiết, T. Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00125",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "227C Pasteur, P Tân Ninh, T Tây Ninh",
+    "result": {
+      "street": "",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "not_in_list-00126",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "304/142/34 Phố Chiềng On - Phường Cam Đường,  tỉnh Lào Cai",
+    "result": {
+      "street": "",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "not_in_list-00127",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.58,
+      "real_street": "Chiềng On"
+    }
+  },
+  {
+    "address": "298/46 đường Over head Walkway - p. Nghĩa Lộ; tỉnh Quảng Ngãi",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "not_in_list-00128",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.41,
+      "real_street": "Over head Walkway"
+    }
+  },
+  {
+    "address": "47/96 đường Pasteur - p.Hải Châu - Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Hải Châu",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00129",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Stephano Cuenot Thể, Phường Quy Nhơn Nam, tỉnh Gia Lai",
+    "result": {
+      "street": "",
+      "ward": "Quy Nhơn Nam",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "not_in_list-00130",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.47,
+      "real_street": "Stephano Cuenot Thể"
+    }
+  },
+  {
+    "address": "đường Pasteur - PSóc Trăng - TP Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Sóc Trăng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00131",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Số 497 Pasteur, P. Nha Trang, Tỉnh Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00132",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "309/132 Đập ngăn mặn sông Hiếu, PĐông Hà, TQuảng Trị",
+    "result": {
+      "street": "",
+      "ward": "Đông Hà",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "not_in_list-00133",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Đập ngăn mặn sông Hiếu"
+    }
+  },
+  {
+    "address": "190/14 Đường Pasteur - Phường Long Phú, T. An Giang",
+    "result": {
+      "street": "",
+      "ward": "Long Phú",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "not_in_list-00134",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Ngách 20/56 đường Pomelo Line, phường Phú Thượng, TP Hà Nội",
+    "result": {
+      "street": "",
+      "ward": "Phú Thượng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "not_in_list-00135",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Pomelo Line"
+    }
+  },
+  {
+    "address": "Hem to 7, phườngCái Răng, Tp Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Cái Răng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00136",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.56,
+      "real_street": "Hem to 7"
+    }
+  },
+  {
+    "address": "đường Pasteur , P Sài Gòn; Tp.Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Sài Gòn",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00137",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "407A Đường Hằng Phương Nữ Sĩ; P Ngũ Hành Sơn - Tp. Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00138",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Hằng Phương Nữ Sĩ"
+    }
+  },
+  {
+    "address": "Đường Origins Avenue; phường Bắc Nha Trang , T Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00140",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.43,
+      "real_street": "Origins Avenue"
+    }
+  },
+  {
+    "address": "Đường Chùa Diệu Linh , Phường Tân Hải; tp Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Tân Hải",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00141",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Chùa Diệu Linh"
+    }
+  },
+  {
+    "address": "162 đường Pasteur, phườngPhan Thiết, tỉnh Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00142",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Hẻm 480 Pasteur, phường Tân Ninh, T. Tây Ninh",
+    "result": {
+      "street": "",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "not_in_list-00143",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Số 127 Chiềng On , Cam Đường , Tỉnh Lào Cai",
+    "result": {
+      "street": "",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "not_in_list-00144",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.58,
+      "real_street": "Chiềng On"
+    }
+  },
+  {
+    "address": "125 Over head Walkway; P. Nghĩa Lộ,  T.Quảng Ngãi",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "not_in_list-00145",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.41,
+      "real_street": "Over head Walkway"
+    }
+  },
+  {
+    "address": "Hẻm 232/119 Đường Miami,P Tiến Thành,tỉnh Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00146",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Miami"
+    }
+  },
+  {
+    "address": "Hẻm 400/137 Stephano Cuenot Thể,  P. Quy Nhơn Nam , Tỉnh Gia Lai",
+    "result": {
+      "street": "",
+      "ward": "Quy Nhơn Nam",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "not_in_list-00147",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.47,
+      "real_street": "Stephano Cuenot Thể"
+    }
+  },
+  {
+    "address": "491C Pasteur, phường Sóc Trăng, TP Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Sóc Trăng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00148",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "37 đường Pasteur, p. Nha Trang, T.Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00149",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "đường Đập ngăn mặn sông Hiếu,  Phường Đông Hà,Quảng Trị",
+    "result": {
+      "street": "",
+      "ward": "Đông Hà",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "not_in_list-00150",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Đập ngăn mặn sông Hiếu"
+    }
+  },
+  {
+    "address": "435/19/26 Pasteur, P Long Phú, tỉnh An Giang",
+    "result": {
+      "street": "",
+      "ward": "Long Phú",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "not_in_list-00151",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "phố Pomelo Line; PPhú Thượng; TP Hà Nội",
+    "result": {
+      "street": "",
+      "ward": "Phú Thượng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "not_in_list-00152",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Pomelo Line"
+    }
+  },
+  {
+    "address": "324/43/64 Hem to 7, P Cái Răng, thành phố Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Cái Răng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00153",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.56,
+      "real_street": "Hem to 7"
+    }
+  },
+  {
+    "address": "Số 342 Pasteur, P Sài Gòn, TPHồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Sài Gòn",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00154",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "đường Hằng Phương Nữ Sĩ - p. Ngũ Hành Sơn,  thành phố Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00155",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Hằng Phương Nữ Sĩ"
+    }
+  },
+  {
+    "address": "Đường Florida - phườngTiến Thành,T. Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00156",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Florida"
+    }
+  },
+  {
+    "address": "492/100/26 Origins Avenue , phường Bắc Nha Trang - Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00157",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.43,
+      "real_street": "Origins Avenue"
+    }
+  },
+  {
+    "address": "Hẻm 424 đường Chùa Diệu Linh; Phường Tân Hải , TP. Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Tân Hải",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00158",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Chùa Diệu Linh"
+    }
+  },
+  {
+    "address": "đường Pasteur, p. Phan Thiết, T Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00159",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "287 Đường Pasteur - Tân Ninh,  Tỉnh Tây Ninh",
+    "result": {
+      "street": "",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "not_in_list-00160",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Chiềng On, P Cam Đường, T Lào Cai",
+    "result": {
+      "street": "",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "not_in_list-00161",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.58,
+      "real_street": "Chiềng On"
+    }
+  },
+  {
+    "address": "75/30/22 đường Over head Walkway,  p.Nghĩa Lộ,  tỉnh Quảng Ngãi",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "not_in_list-00162",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.41,
+      "real_street": "Over head Walkway"
+    }
+  },
+  {
+    "address": "248/36 Miami - phườngTiến Thành; tỉnh Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00163",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Miami"
+    }
+  },
+  {
+    "address": "Số 155 Pasteur, Phường Hải Châu, TPĐà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Hải Châu",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00164",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Hẻm 216 đường Stephano Cuenot Thể, Quy Nhơn Nam, tỉnh Gia Lai",
+    "result": {
+      "street": "",
+      "ward": "Quy Nhơn Nam",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "not_in_list-00165",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.47,
+      "real_street": "Stephano Cuenot Thể"
+    }
+  },
+  {
+    "address": "284/33/74 Pasteur , p. Sóc Trăng,  Thành phố Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Sóc Trăng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00166",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Hẻm 250/102 Pasteur, P Nha Trang, T.Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00167",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Đường Đập ngăn mặn sông Hiếu, Đông Hà, tỉnh Quảng Trị",
+    "result": {
+      "street": "",
+      "ward": "Đông Hà",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "not_in_list-00168",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Đập ngăn mặn sông Hiếu"
+    }
+  },
+  {
+    "address": "Số 468 Đường Pasteur, p. Long Phú, T An Giang",
+    "result": {
+      "street": "",
+      "ward": "Long Phú",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "not_in_list-00169",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "142A Đường Hem to 7, p.Cái Răng, TP Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Cái Răng",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "not_in_list-00171",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.56,
+      "real_street": "Hem to 7"
+    }
+  },
+  {
+    "address": "284/43/43 Pasteur,  phường Sài Gòn,TpHồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Sài Gòn",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00172",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Kiệt 346 Hằng Phương Nữ Sĩ, p. Ngũ Hành Sơn, Thành phố Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "not_in_list-00173",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.55,
+      "real_street": "Hằng Phương Nữ Sĩ"
+    }
+  },
+  {
+    "address": "153/149/81 Florida, P. Tiến Thành, Tỉnh Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00174",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Florida"
+    }
+  },
+  {
+    "address": "42 đường Origins Avenue; Phường Bắc Nha Trang - T Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "not_in_list-00175",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.43,
+      "real_street": "Origins Avenue"
+    }
+  },
+  {
+    "address": "360/55/84 Chùa Diệu Linh, P Tân Hải - TP. Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Tân Hải",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "not_in_list-00176",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "extended",
+      "nearest_list_street_similarity": 0.57,
+      "real_street": "Chùa Diệu Linh"
+    }
+  },
+  {
+    "address": "Số 333 Pasteur, Phường Phan Thiết, T.Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00177",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.42,
+      "real_street": "Pasteur"
+    }
+  },
+  {
+    "address": "Số 414 Chiềng On,  phườngCam Đường,  Tỉnh Lào Cai",
+    "result": {
+      "street": "",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "not_in_list-00179",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.58,
+      "real_street": "Chiềng On"
+    }
+  },
+  {
+    "address": "326C Đường Miami, P Tiến Thành , Tỉnh Lâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "Tiến Thành",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "not_in_list-00180",
+      "category": "not_in_list",
+      "ops": [
+        "street_not_in_list"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public",
+      "nearest_list_street_similarity": 0.5,
+      "real_street": "Miami"
+    }
+  }
+]

@@ -1,0 +1,340 @@
+1 Bảo Lộc
+An Bình
+An Hải
+An Hội
+An Lão
+An Nhơn
+An Nhơn Bắc
+An Nhơn Nam
+An Phong
+An Tường
+An Tịnh
+An Xuyên
+Ayun Pa
+Ba Ngòi
+Ba Đình
+Ba Đồn
+Buôn Hồ
+Bách Quang
+Bãi Cháy
+Bình Dương
+Bình Gia
+Bình Kiến
+Bình Lư
+Bình Lộc
+Bình Minh
+Bình Phước
+Bình Thuận
+Bình Thủy
+Bình Xuân
+Bình Định
+Bình Đức
+Bạc Liêu
+Bảo An
+Bắc An Phụ
+Bắc Cam Ranh
+Bắc Giang
+Bắc Gianh
+Bắc Hồng Lĩnh
+Bắc Kạn
+Bắc Nha Trang
+Bến Cát
+Bến Tre
+Bồ Đề
+Cam Ranh
+Cam Đường
+Cao Xanh
+Chi Lăng
+Chiến Thắng
+Chiềng An
+Chiềng Cơi
+Chiềng Sinh
+Chánh Hiệp
+Chí Linh
+Chũ
+Chơn Thành
+Cái Khế
+Cái Răng
+Cái Vồn
+Cư Bao
+Cầu Thia
+Cẩm Lệ
+Cẩm Thành
+Cửa Lò
+Cửa Ông
+Duy Hà
+Duyên Hải
+Dương Nội
+Dầu Tiếng
+Gia Lộc
+Gia Sàng
+Giá Rai
+Giảng Võ
+Gò Công
+Gò Dầu
+Hiệp Thành
+Hoàn Kiếm
+Hoàng Mai
+Hoành Sơn
+Hà Giang 1
+Hà Giang 2
+Hà Huy Tập
+Hà Lầm
+Hà Nam
+Hà Tiên
+Hàm Rồng
+Hòa An
+Hòa Bình
+Hòa Cường
+Hòa Hiệp
+Hòa Khánh
+Hòa Thành
+Hòa Thắng
+Hương An
+Hương Trà
+Hạ Long
+Hạc Thành
+Hải Châu
+Hải Lĩnh
+Hải Ninh
+Hải Vân
+Hố Nai
+Hồng Châu
+Hồng Gai
+Hồng Hà
+Hồng Ngự
+Hồng Quang
+Khoen On
+Khánh Hậu
+Kim Bảng
+Kim Long
+Kim Thanh
+Kon Tum
+Kỳ Sơn
+La Gi
+Lang Biang - Đà Lạt
+Liên Chiểu
+Long Châu
+Long Hoa
+Long Khánh
+Long Phú
+Long Phú 1
+Long Thuận
+Long Xuyên
+Lào Cai
+Láng Tròn
+Lê Thanh Nghị
+Lóng Phiêng
+Lý Quốc
+Lý Văn Lâm
+Lương Văn Tri
+Minh Hưng
+Minh Phụng
+Minh Xuân
+Móng Cái 1
+Móng Cái 2
+Mù Cả
+Mũi Né
+Mường Chà
+Mường Khoa
+Mường Kim
+Mường Lay
+Mường Thanh
+Mường Toong
+Mường Tùng
+Mộc Châu
+Mộc Sơn
+Mỹ Hào
+Mỹ Lâm
+Mỹ Ngãi
+Mỹ Tho
+Mỹ Thượng
+Mỹ Thới
+Nam Cường
+Nam Hoa Lư
+Nam Hồng Lĩnh
+Nam Nha Trang
+Nam Sơn
+Nam Sầm Sơn
+Nam Triệu
+Nam Đông Hà
+Nam Đồng
+Nghĩa Lộ
+Nghĩa Trụ
+Nguyễn Huệ
+Nguyễn Trãi
+Nguyệt Viên
+Ngã Năm
+Ngũ Hành Sơn
+Ngọc Hà
+Ngọc Sơn
+Ngọk Réo
+Nha Trang
+Như Quỳnh
+Nhị Quý
+Ninh Chử
+Ninh Kiều
+Ninh Thạnh
+Ninh Xá
+Nà Bủng
+Nông Tiến
+Nông Trang
+Nùng Trí Cao
+Năm Căn
+Nấm Dẩn
+Nậm Kè
+Pa Ủ
+Phan Rí Cửa
+Phan Thiết
+Phan Đình Phùng
+Phiêng Khoài
+Phong Châu
+Phong Dinh
+Phong Phú
+Phong Quang
+Phù Vân
+Phú An
+Phú Bài
+Phú Lợi
+Phú Thuỷ
+Phú Thượng
+Phú Thọ
+Phú Tân
+Phú Xuân
+Phước Hội
+Phước Long
+Phượng Sơn
+Phố Hiến
+Phổ Yên
+Phủ Lý
+Pắc Ta
+Quang Bình
+Quang Hán
+Quang Long
+Quang Trung
+Quy Nhơn
+Quy Nhơn Bắc
+Quy Nhơn Nam
+Quy Nhơn Tây
+Quy Nhơn Đông
+Quyết Thắng
+Quảng Ninh
+Quảng Trị
+Quốc Việt
+Quỳnh Mai
+Rạch Giá
+Sa Huỳnh
+Sa Pa
+Sài Gòn
+Sính Phình
+Sóc Trăng
+Sông Công
+Sông Mã
+Sông Trí
+Sơn Nam
+Sơn Trà
+Sơn Đông
+Tam Chúc
+Tam Phước
+Tam Thanh
+Thanh Khê
+Thanh Đức
+Thiên Trường
+Thu Lũm
+Thuận Hóa
+Thành Nhất
+Thành Sen
+Thành Vinh
+Thành Đông
+Thái Hòa
+Thượng Trạch
+Thảo Nguyên
+Thống Nhất
+Thới An Đông
+Thới Sơn
+Thục Phán
+Thủ Dầu Một
+Thủy Xuân
+Tiến Thành
+Tiền Phong
+Toàn Lưu
+Trung An
+Trung Thành
+Trung Tâm
+Trà Câu
+Tràng Định
+Trương Quang Trọng
+Trường Long Hòa
+Trường Vinh
+Trảng Bàng
+Trảng Dài
+Trần Hưng Đạo
+Trần Liễu
+Trần Lãm
+Trần Phú
+Tuy Hòa
+Tuần Châu
+Tuần Giáo
+Tân An
+Tân Châu
+Tân Giang
+Tân Hòa
+Tân Hưng
+Tân Hạnh
+Tân Hải
+Tân Lập
+Tân Mai
+Tân Ninh
+Tân Phong
+Tân Thành
+Tây Hồ
+Tây Mỗ
+Tây Nha Trang
+Tô Hiệu
+Tĩnh Gia
+Tịnh Biên
+Vinh Hưng
+Vinh Lộc
+Vinh Phú
+Việt Hòa
+Việt Hưng
+Việt Trì
+Vân Phú
+Võ Cường
+Văn Lãng
+Văn Phú
+Vĩnh Thông
+Vĩnh Trạch
+Vĩnh Tế
+Vũ Phúc
+Vũng Áng
+Vỹ Dạ
+Xuân Hòa
+Xuân Lập
+Xuân Đài
+Yên Bái
+Yên Dũng
+Yên Lập
+Yên Phúc
+Âu Lâu
+Ô Môn
+Điện Biên Phủ
+Đoàn Kết
+Đào Viên
+Đình Phong
+Đông Hà
+Đông Hòa
+Đông Khê
+Đông Kinh
+Đông Quang
+Đông Tiến
+Đăk Bla
+Đăk Cấm
+Đường Hào
+Đạo Thạnh
+Đồng Hới
+Đồng Sơn
+Đồng Thuận
+Đồng Văn
+Đức Phổ
+Đức Xuân

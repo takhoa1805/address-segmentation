@@ -1,0 +1,53 @@
+{
+  "root_test_json": 31697,
+  "hard": 1482,
+  "by_category": {
+    "public_original": 200,
+    "clean": 999,
+    "house_number": 1474,
+    "prefix_variants": 1966,
+    "no_prefix": 1423,
+    "separators": 1457,
+    "case": 988,
+    "no_accent": 1602,
+    "encoding_tone": 925,
+    "reorder": 1945,
+    "missing_parts": 1955,
+    "typo_light": 2477,
+    "typo_heavy": 1492,
+    "abbreviation": 1486,
+    "glued_words": 981,
+    "drop_first_letter": 496,
+    "not_in_list": 170,
+    "combo": 2817,
+    "ward_province_all_units": 2844,
+    "made_up_combo": 2000,
+    "made_up_names": 2000
+  },
+  "hard_by_level": {
+    "hierarchy": 1054,
+    "order_prior": 428
+  },
+  "profile_tests": {
+    "public": 7688,
+    "extended": 27953,
+    "full": 31697
+  },
+  "lists": {
+    "public": {
+      "province": 32,
+      "ward": 125,
+      "street": 409
+    },
+    "extended": {
+      "province": 34,
+      "ward": 340,
+      "street": 7398
+    },
+    "full": {
+      "province": 34,
+      "ward": 2853,
+      "street": 7398
+    }
+  }
+}
