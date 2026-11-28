@@ -1,17 +1,21 @@
 # Test data for address segmentation v2
 
-## Quick use with the notebook
+## Quick use: `generated_test_data/` (the simple copy)
 
-The folder root already holds the files the notebook's scoring cell reads:
+The exercise folder has a simple copy laid out exactly like `original_test_data/`:
 
 | File | Content |
 |---|---|
-| `test.json` | 31,697 cases: the 200 original public cases plus 31,497 generated cases (4,000 of them made up on purpose) |
-| `list_province.txt` | 34 provinces (all of them after the 2025 reform) |
-| `list_ward.txt` | 2,853 ward/commune names (all 3,321 official units; some names repeat across provinces) |
-| `list_street.txt` | 7,398 streets (the 409 original streets plus OSM streets of 338 wards) |
+| `generated.json` | 31,497 generated cases (4,000 of them made up on purpose), with `address` and `result` only, like `public.json` |
+| `generated_hard.json` | 1,482 cases that need an order prior or real-world knowledge (a stretch goal) |
+| `generated_list_province.txt` | 34 provinces (all of them after the 2025 reform) |
+| `generated_list_ward.txt` | 2,853 ward/commune names (all 3,321 official units; some names repeat across provinces) |
+| `generated_list_street.txt` | 7,398 streets (the 409 original streets plus OSM streets of 338 wards) |
 
-> ⚠️ **Skip the notebook's download cell when running locally.** It runs `rm -rf test.json` and gdowns the original public files over these.
+To score them with the notebook, copy them next to it as `test.json` and `list_*.txt`, and skip the download cell, which runs
+`rm -rf test.json` and downloads the public files.
+
+The `data/` folder below is the detailed version: the same cases with a `meta` object, split by category and by list size.
 
 Each case has the same `address`/`result` shape as `public.json`, plus a `meta` object that the scoring cell ignores:
 
@@ -27,8 +31,8 @@ Each case has the same `address`/`result` shape as `public.json`, plus a `meta` 
 ```
 data/
   lists/{public,extended,full}/list_*.txt   3 sizes of reference lists (see Profiles)
-  tests/{public,extended,full}/test.json    cases valid for each list profile
-  tests/by_category/NN_<category>.json      the same cases split by noise type (use with the root lists)
+  tests/{public,extended,full}/test.json    cases valid for each list profile (with meta; full = generated.json + the 200 public cases)
+  tests/by_category/NN_<category>.json      the same cases split by noise type (use with the full lists)
   tests/hard/hard.json                      1,482 cases that need an order prior or real-world hierarchy (NOT in test.json)
   db/admin_units_2025.json                  34 provinces → 3,321 wards with type (phường / xã / đặc khu)
   db/streets_by_ward.json                   province → ward → streets (real street-in-ward facts)
@@ -44,9 +48,9 @@ data/
 |---|---|---|---|---|---|
 | `public` | 32 | 125 | 409 | 7,688 | the original public lists, unchanged |
 | `extended` | 34 | 340 | 7,398 | 27,953 | the slides' private design (~10 street wards per province) |
-| `full` (= root) | 34 | 2,853 | 7,398 | 31,697 | worst case: every ward name is a possible distractor |
+| `full` (= `generated_test_data/` lists) | 34 | 2,853 | 7,398 | 31,697 | worst case: every ward name is a possible distractor |
 
-To run a profile, copy `data/tests/<p>/test.json` and `data/lists/<p>/list_*.txt` to the root.
+To run a profile: `.venv/bin/python tools/evaluate.py --profile <p>`.
 
 ## Categories (`meta.category`)
 
@@ -114,6 +118,6 @@ The Q&A says addresses are "not all, but mostly" real, and the teacher said that
 - **4 wards have a disputed type** between sources (Hải Phòng: Vĩnh Hòa, Việt Hòa; Cần Thơ: Phong Điền, Tân Lộc). They are never written with a
   Phường/Xã prefix.
 - **`hard/hard.json`** holds cases where the text alone allows two answers. 428 need the street → ward → province order, and 1,054 need real-world
-  knowledge (for example `Bồ Đề, Ngọc Lâm, Hà Nội` without prefixes). They have one correct answer but aren't purely textual, so they are kept out of `test.json`.
+  knowledge (for example `Bồ Đề, Ngọc Lâm, Hà Nội` without prefixes). They have one correct answer but aren't purely textual, so they are kept out of the main test files.
 - **`typo_heavy` at 50–60%** is deliberately garbled ("có thể sai 60%"). Each case was kept only if the truth is still the unique nearest entry.
 - **`not_in_list`** keeps only held-out streets whose closest list street is < 60% similar.

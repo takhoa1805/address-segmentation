@@ -33,9 +33,13 @@ public_cases = [{'address': x['address'], 'result': x['result'],
 
 all_main = public_cases + [x for c in ORDER for x in main[c]]
 # --- notebook-root files (full lists + all main tests)
-dump(all_main, os.path.join(E, 'test.json'))
+# --- simple copy, laid out like original_test_data/ (address + result only, no public cases)
+G = os.path.join(E, 'generated_test_data')
+simple = lambda x: {'address': x['address'], 'result': x['result']}
+dump([simple(x) for x in all_main if x['meta']['category'] != 'public_original'], os.path.join(G, 'generated.json'))
+dump([simple(x) for x in hard], os.path.join(G, 'generated_hard.json'))
 for slot in ('province', 'ward', 'street'):
-    write_list(db['lists']['full'][slot], os.path.join(E, f'list_{slot}.txt'))
+    write_list(db['lists']['full'][slot], os.path.join(G, f'generated_list_{slot}.txt'))
 # --- lists per profile
 for prof in ('public', 'extended', 'full'):
     for slot in ('province', 'ward', 'street'):
