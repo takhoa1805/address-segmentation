@@ -51,7 +51,7 @@ Read it fully before writing code. Companion files:
 ## 2. What the tests contain (from `data/README.md`)
 
 - **`generated_test_data/`** holds the simple copy, in the same format as `original_test_data/`:
-  - `generated.json`: all 31,497 generated cases, `address` + `result` only
+  - `generated.json`: all 32,895 generated cases, `address` + `result` only
   - `generated_hard.json`
   - `generated_list_{province,ward,street}.txt`: the `full` profile, with 34 provinces, all ward names and about 7.4k streets
 

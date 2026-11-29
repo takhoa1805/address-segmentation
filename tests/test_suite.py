@@ -11,7 +11,7 @@ TARGETS = {
     'public_original': 100.0,
     **{c: 99.0 for c in ('clean', 'house_number', 'prefix_variants', 'no_prefix', 'separators', 'case', 'no_accent',
                          'encoding_tone', 'reorder', 'missing_parts', 'glued_words', 'ward_province_all_units',
-                         'made_up_combo')},
+                         'made_up_combo', 'no_separators')},
     **{c: 95.0 for c in ('typo_light', 'drop_first_letter', 'abbreviation', 'not_in_list', 'made_up_names')},
     **{c: 85.0 for c in ('typo_heavy', 'combo')},
 }

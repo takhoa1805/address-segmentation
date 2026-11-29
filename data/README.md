@@ -6,8 +6,8 @@ The exercise folder has a simple copy laid out exactly like `original_test_data/
 
 | File | Content |
 |---|---|
-| `generated.json` | 31,497 generated cases (4,000 of them made up on purpose), with `address` and `result` only, like `public.json` |
-| `generated_hard.json` | 1,482 cases that need an order prior or real-world knowledge (a stretch goal) |
+| `generated.json` | 32,895 generated cases (4,000 of them made up on purpose), with `address` and `result` only, like `public.json` |
+| `generated_hard.json` | 1,584 cases that need an order prior or real-world knowledge (a stretch goal) |
 | `generated_list_province.txt` | 34 provinces (all of them after the 2025 reform) |
 | `generated_list_ward.txt` | 2,853 ward/commune names (all 3,321 official units; some names repeat across provinces) |
 | `generated_list_street.txt` | 7,398 streets (the 409 original streets plus OSM streets of 338 wards) |
@@ -33,7 +33,7 @@ data/
   lists/{public,extended,full}/list_*.txt   3 sizes of reference lists (see Profiles)
   tests/{public,extended,full}/test.json    cases valid for each list profile (with meta; full = generated.json + the 200 public cases)
   tests/by_category/NN_<category>.json      the same cases split by noise type (use with the full lists)
-  tests/hard/hard.json                      1,482 cases that need an order prior or real-world hierarchy (NOT in test.json)
+  tests/hard/hard.json                      1,584 cases that need an order prior or real-world hierarchy (NOT in test.json)
   db/admin_units_2025.json                  34 provinces → 3,321 wards with type (phường / xã / đặc khu)
   db/streets_by_ward.json                   province → ward → streets (real street-in-ward facts)
   db/heldout_streets_not_in_list.json       real streets deliberately left out of the street list
@@ -46,9 +46,9 @@ data/
 
 | Profile | Provinces | Wards | Streets | Cases | Mimics |
 |---|---|---|---|---|---|
-| `public` | 32 | 125 | 409 | 7,688 | the original public lists, unchanged |
-| `extended` | 34 | 340 | 7,398 | 27,953 | the slides' private design (~10 street wards per province) |
-| `full` (= `generated_test_data/` lists) | 34 | 2,853 | 7,398 | 31,697 | worst case: every ward name is a possible distractor |
+| `public` | 32 | 125 | 409 | 8,056 | the original public lists, unchanged |
+| `extended` | 34 | 340 | 7,398 | 29,351 | the slides' private design (~10 street wards per province) |
+| `full` (= `generated_test_data/` lists) | 34 | 2,853 | 7,398 | 33,095 | worst case: every ward name is a possible distractor |
 
 To run a profile: `.venv/bin/python tools/evaluate.py --profile <p>`.
 
@@ -77,6 +77,7 @@ To run a profile: `.venv/bin/python tools/evaluate.py --profile <p>`.
 | 18 | `ward_province_all_units` | 2,844 | ward + province only, covering the 3,321 official units |
 | 19 | `made_up_combo` | 2,000 | **fake combinations of real names**, like the teacher's "Võ Văn Tần, Bãi Cháy, tỉnh Cần Thơ": a ward put in a province where it does not exist. Expected = what the text says (`meta.ward_really_in` shows the real province) |
 | 20 | `made_up_names` | 2,000 | **invented names** in no list (`Đường Kiều Tạo Nghĩa`, `Phường Lăng Liêm Nguyệt`, `Tỉnh Thịnh Châu Kim`). Expected `""` for them; the real parts are still expected (`meta.made_up` lists the invented names) |
+| 21 | `no_separators` | 1,398 | **every separator removed**: no `,` `;` ` - ` and no prefix dots, so the parts run together (`Số 12 Đường Lê Lợi Phường Bến Thành TP Hồ Chí Minh`). Prefixes full / random / none, with house numbers, reordering, one part dropped, lower/upper case or no accents on top. Added later by `tools/gen_no_separators.py` with its own seed, so categories 00–20 are unchanged |
 
 ## How correctness is guaranteed
 

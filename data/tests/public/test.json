@@ -151353,5 +151353,7528 @@
         "street": 0.57
       }
     }
+  },
+  {
+    "address": "Đường Quang Trung PMóng Cái 2 T Quảng Ninh",
+    "result": {
+      "street": "Quang Trung",
+      "ward": "Móng Cái 2",
+      "province": "Quảng Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00000",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#92",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hẻm 49/81 đường Cao Thắng phường Ninh Kiều Thành phố Cần Thơ",
+    "result": {
+      "street": "Cao Thắng",
+      "ward": "Ninh Kiều",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00001",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#181",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tỉnh Nghệ An 364/54/2 phố Nguyễn Trãi",
+    "result": {
+      "street": "Nguyễn Trãi",
+      "ward": "",
+      "province": "Nghệ An"
+    },
+    "meta": {
+      "id": "no_separators-00002",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#131",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hà Giang 2 tỉnh Tuyên Quang 476/21/23 Đường Hoàng Hoa Thám",
+    "result": {
+      "street": "Hoàng Hoa Thám",
+      "ward": "Hà Giang 2",
+      "province": "Tuyên Quang"
+    },
+    "meta": {
+      "id": "no_separators-00003",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder"
+      ],
+      "source": "public#51",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Tây Sơn Phường Hạc Thành Tỉnh Thanh Hóa",
+    "result": {
+      "street": "Tây Sơn",
+      "ward": "Hạc Thành",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-00004",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#56",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Ngõ 110 Đường Bạch Thái Bưởi Phường Lào Cai Tỉnh Lào Cai",
+    "result": {
+      "street": "Bạch Thái Bưởi",
+      "ward": "Lào Cai",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "no_separators-00005",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#112",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "301/40 ĐƯỜNG QUANG TRUNG PHƯỜNG NINH KIỀU TP. CẦN THƠ",
+    "result": {
+      "street": "Quang Trung",
+      "ward": "Ninh Kiều",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00006",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "case_upper"
+      ],
+      "source": "public#2",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Số 80 Đường Tôn Đức Thắng Tỉnh An Giang",
+    "result": {
+      "street": "Tôn Đức Thắng",
+      "ward": "",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-00008",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward"
+      ],
+      "source": "public#98",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tỉnh Sơn La Phường Tô Hiệu Đường Trần Hưng Đạo",
+    "result": {
+      "street": "Trần Hưng Đạo",
+      "ward": "Tô Hiệu",
+      "province": "Sơn La"
+    },
+    "meta": {
+      "id": "no_separators-00009",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "reorder"
+      ],
+      "source": "public#58",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "329B Đường Bà Liễu Phường Tân Hưng Thành phố Hải Phòng",
+    "result": {
+      "street": "Bà Liễu",
+      "ward": "Tân Hưng",
+      "province": "Hải Phòng"
+    },
+    "meta": {
+      "id": "no_separators-00010",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#175",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Duong Do Quyen Phuong Cam Duong Tinh Lao Cai",
+    "result": {
+      "street": "Đỗ Quyên",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "no_separators-00011",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "strip_all_accents"
+      ],
+      "source": "public#162",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Lê Trung Đình Phường Cẩm Thành Tỉnh Quảng Ngãi",
+    "result": {
+      "street": "Lê Trung Đình",
+      "ward": "Cẩm Thành",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "no_separators-00012",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "public#130",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Thành phố Đà Nẵng Phường Cẩm Lệ",
+    "result": {
+      "street": "",
+      "ward": "Cẩm Lệ",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00013",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "reorder"
+      ],
+      "source": "public#99",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường 3 Tháng 2 Phường Hải Châu",
+    "result": {
+      "street": "3 Tháng 2",
+      "ward": "Hải Châu",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-00014",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_province",
+        "no_dots"
+      ],
+      "source": "public#110",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "ngõ 468 ngách 50 phố ngô gia tự p việt hưng tp hà nội",
+    "result": {
+      "street": "Ngô Gia Tự",
+      "ward": "Việt Hưng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00015",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "public#42",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "PBỒ ĐỀ THÀNH PHỐ HÀ NỘI 75C PHỐ NGỌC THỤY",
+    "result": {
+      "street": "Ngọc Thụy",
+      "ward": "Bồ Đề",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00016",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder",
+        "case_upper"
+      ],
+      "source": "public#29",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tp Đà Nẵng P An Hải",
+    "result": {
+      "street": "",
+      "ward": "An Hải",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00017",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#168",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Võ Văn Kiệt P An Hải thành phố Đà Nẵng",
+    "result": {
+      "street": "Võ Văn Kiệt",
+      "ward": "An Hải",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00019",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "public#40",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "thành đông hải phòng 277/125 lê hồng phong",
+    "result": {
+      "street": "Lê Hồng Phong",
+      "ward": "Thành Đông",
+      "province": "Hải Phòng"
+    },
+    "meta": {
+      "id": "no_separators-00020",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "public#48",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường Bùi Xuân Phái Đà Nẵng P Hải Châu",
+    "result": {
+      "street": "Bùi Xuân Phái",
+      "ward": "Hải Châu",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00021",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#154",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường Đoàn Hoàng Minh P.Sơn Đông Vĩnh Long",
+    "result": {
+      "street": "Đoàn Hoàng Minh",
+      "ward": "Sơn Đông",
+      "province": "Vĩnh Long"
+    },
+    "meta": {
+      "id": "no_separators-00022",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "public#107",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "PHƯỜNG HÒA CƯỜNG ĐƯỜNG THI SÁCH",
+    "result": {
+      "street": "Thi Sách",
+      "ward": "Hòa Cường",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-00023",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_province",
+        "reorder",
+        "case_upper"
+      ],
+      "source": "public#152",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hữu Nghị Việt Hưng Quảng Ninh",
+    "result": {
+      "street": "Hữu Nghị",
+      "ward": "Việt Hưng",
+      "province": "Quảng Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00024",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "public#156",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "P Thủ Dầu Một thành phố Hồ Chí Minh 190/61/56 Huỳnh Văn Cù",
+    "result": {
+      "street": "Huỳnh Văn Cù",
+      "ward": "Thủ Dầu Một",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00025",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#120",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "ĐINH LỄ ĐỒNG HỚI",
+    "result": {
+      "street": "Đinh Lễ",
+      "ward": "Đồng Hới",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-00027",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_province",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "public#6",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "HẺM 56/61 ĐƯỜNG EXPORT PHƯỜNG BẮC NHA TRANG TỈNH KHÁNH HÒA",
+    "result": {
+      "street": "Export",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00028",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "case_upper"
+      ],
+      "source": "public#26",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Phạm Hồng Thái Phường Phố Hiến Tỉnh Hưng Yên",
+    "result": {
+      "street": "Phạm Hồng Thái",
+      "ward": "Phố Hiến",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-00029",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#104",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "198 Ấp Bắc Phường Trung An Tỉnh Đồng Tháp",
+    "result": {
+      "street": "Ấp Bắc",
+      "ward": "Trung An",
+      "province": "Đồng Tháp"
+    },
+    "meta": {
+      "id": "no_separators-00030",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#43",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Duong Hoi Kieng 5 Phuong Ngu Hanh Son thanh pho Da Nang",
+    "result": {
+      "street": "Hói Kiểng 5",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00031",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "strip_all_accents"
+      ],
+      "source": "public#172",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Hồng Hà Phường Hồng Hà Thành phố Hà Nội",
+    "result": {
+      "street": "Hồng Hà",
+      "ward": "Hồng Hà",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00032",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "public#93",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phố an dương vương p phú thượng thành phố hà nội",
+    "result": {
+      "street": "An Dương Vương",
+      "ward": "Phú Thượng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00033",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "public#19",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Quảng Ngãi Nghĩa Lộ Phan Thái Ất",
+    "result": {
+      "street": "Phan Thái Ất",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "no_separators-00034",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#25",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "hồ chí minh nguyễn văn linh bình dương",
+    "result": {
+      "street": "Nguyễn Văn Linh",
+      "ward": "Bình Dương",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00036",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "public#96",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Tây Hồ Đường Lạc Long Quân",
+    "result": {
+      "street": "Lạc Long Quân",
+      "ward": "Tây Hồ",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-00037",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_province",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#145",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phố Lý Tự Trọng Phủ Lý T Ninh Bình",
+    "result": {
+      "street": "Lý Tự Trọng",
+      "ward": "Phủ Lý",
+      "province": "Ninh Bình"
+    },
+    "meta": {
+      "id": "no_separators-00038",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#89",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Phan Thị Nể Phường Hòa Khánh Thành phố Đà Nẵng",
+    "result": {
+      "street": "Phan Thị Nể",
+      "ward": "Hòa Khánh",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00039",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#151",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đại lộ Bình Dương Phường Phú An TPHồ Chí Minh",
+    "result": {
+      "street": "Đại lộ Bình Dương",
+      "ward": "Phú An",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00040",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#176",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Thiên Hộ Dương PhườngMỹ Tho Đồng Tháp",
+    "result": {
+      "street": "Thiên Hộ Dương",
+      "ward": "Mỹ Tho",
+      "province": "Đồng Tháp"
+    },
+    "meta": {
+      "id": "no_separators-00041",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "public#134",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Nguyễn Minh Vân p Hòa Khánh Đà Nẵng",
+    "result": {
+      "street": "Nguyễn Minh Vân",
+      "ward": "Hòa Khánh",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00042",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#109",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "410 ĐƯỜNG CÙ CHÍNH LAN PHƯỜNG QUANG TRUNG TỈNH THANH HÓA",
+    "result": {
+      "street": "Cù Chính Lan",
+      "ward": "Quang Trung",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-00043",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "public#5",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Hoàng Hoa Thám Ngọc Hà Hà Nội",
+    "result": {
+      "street": "Hoàng Hoa Thám",
+      "ward": "Ngọc Hà",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00044",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#68",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "K279 Đường Nguyễn Thiện Kế phường An Hải TpĐà Nẵng",
+    "result": {
+      "street": "Nguyễn Thiện Kế",
+      "ward": "An Hải",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00046",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#189",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "444/109/43 VÂN ĐÔNG PHƯỜNG CẨM THÀNH QUẢNG NGÃI",
+    "result": {
+      "street": "Vân Đông",
+      "ward": "Cẩm Thành",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "no_separators-00047",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "case_upper"
+      ],
+      "source": "public#178",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tỉnh Đồng Nai đường Số 2 P. Bình Phước",
+    "result": {
+      "street": "Số 2",
+      "ward": "Bình Phước",
+      "province": "Đồng Nai"
+    },
+    "meta": {
+      "id": "no_separators-00048",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder"
+      ],
+      "source": "public#146",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Hùng Vương Phường Bắc Kạn Tỉnh Thái Nguyên",
+    "result": {
+      "street": "Hùng Vương",
+      "ward": "Bắc Kạn",
+      "province": "Thái Nguyên"
+    },
+    "meta": {
+      "id": "no_separators-00049",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "public#164",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Đinh Cõng Tráng PhườngDuy Hà Tỉnh Ninh Bình",
+    "result": {
+      "street": "Đinh Cõng Tráng",
+      "ward": "Duy Hà",
+      "province": "Ninh Bình"
+    },
+    "meta": {
+      "id": "no_separators-00050",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "public#142",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "ĐƯỜNG LÊ HỮU TRÁC PHƯỜNG AN HẢI THÀNH PHỐ ĐÀ NẴNG",
+    "result": {
+      "street": "Lê Hữu Trác",
+      "ward": "An Hải",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00052",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "case_upper"
+      ],
+      "source": "public#34",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "430 ĐẮC LẬP HUẾ",
+    "result": {
+      "street": "Đắc Lập",
+      "ward": "",
+      "province": "Huế"
+    },
+    "meta": {
+      "id": "no_separators-00053",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_ward",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "public#160",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "p. Cái Khế Số 399 đường Ung Văn Khiêm Thành phố Cần Thơ",
+    "result": {
+      "street": "Ung Văn Khiêm",
+      "ward": "Cái Khế",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00054",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder"
+      ],
+      "source": "public#24",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường đặng thuỳ trâm phường phủ lý tỉnh ninh bình",
+    "result": {
+      "street": "Đặng Thuỳ Trâm",
+      "ward": "Phủ Lý",
+      "province": "Ninh Bình"
+    },
+    "meta": {
+      "id": "no_separators-00055",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "case_lower"
+      ],
+      "source": "public#95",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Trần Nhân Tông Móng Cái 1 Quảng Ninh",
+    "result": {
+      "street": "Trần Nhân Tông",
+      "ward": "Móng Cái 1",
+      "province": "Quảng Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00056",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "public#30",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Cô Tô Cao Xanh Quảng Ninh",
+    "result": {
+      "street": "Cô Tô",
+      "ward": "Cao Xanh",
+      "province": "Quảng Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00057",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "public#143",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "187c đường lê văn lương phường cam đường tỉnh lào cai",
+    "result": {
+      "street": "Lê Văn Lương",
+      "ward": "Cam Đường",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "no_separators-00058",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "public#90",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "98 Nguyen Dinh Tich Phuong Quy Nhon tinhGia Lai",
+    "result": {
+      "street": "Nguyễn Đình Tịch",
+      "ward": "Quy Nhơn",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00059",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "strip_all_accents"
+      ],
+      "source": "public#137",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Ngõ 180 Ngách 115 Đường Phúc Xá Phường Hồng Hà Thành phố Hà Nội",
+    "result": {
+      "street": "Phúc Xá",
+      "ward": "Hồng Hà",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00060",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#77",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "SỐ 194 KẺ TẠNH P VIỆT HƯNG THÀNH PHỐ HÀ NỘI",
+    "result": {
+      "street": "Kẻ Tạnh",
+      "ward": "Việt Hưng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00061",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "public#39",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "17/90/2 đường Số 4C PhườngNam Nha Trang Tỉnh Khánh Hòa",
+    "result": {
+      "street": "Số 4C",
+      "ward": "Nam Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00062",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#80",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Hạc Thành Tỉnh Thanh Hóa",
+    "result": {
+      "street": "",
+      "ward": "Hạc Thành",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-00063",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street"
+      ],
+      "source": "public#28",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "303B Nguyễn Chí Thanh Thành Sen Hà Tĩnh",
+    "result": {
+      "street": "Nguyễn Chí Thanh",
+      "ward": "Thành Sen",
+      "province": "Hà Tĩnh"
+    },
+    "meta": {
+      "id": "no_separators-00064",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "public#60",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "duong nguyen thi nam phuong bac lieu tinh ca mau",
+    "result": {
+      "street": "Nguyễn Thị Năm",
+      "ward": "Bạc Liêu",
+      "province": "Cà Mau"
+    },
+    "meta": {
+      "id": "no_separators-00066",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "case_lower",
+        "strip_all_accents"
+      ],
+      "source": "public#50",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường Lê Trung Đình thành phố Đà Nẵng",
+    "result": {
+      "street": "Lê Trung Đình",
+      "ward": "",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00067",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward",
+        "no_dots"
+      ],
+      "source": "public#83",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đặng Vũ Hỷ Việt Hưng Hà Nội",
+    "result": {
+      "street": "Đặng Vũ Hỷ",
+      "ward": "Việt Hưng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00068",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "public#188",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "371 Duong Le Thi Xuyen Phuong Quy Nhon Bac Tinh Gia Lai",
+    "result": {
+      "street": "Lê Thị Xuyến",
+      "ward": "Quy Nhơn Bắc",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00069",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "strip_all_accents"
+      ],
+      "source": "public#185",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "t. lào cai 247 phố võ văn tần",
+    "result": {
+      "street": "Võ Văn Tần",
+      "ward": "",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "no_separators-00070",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "public#184",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tỉnh nghệ an đường nguyễn đức cảnh phường thành vinh",
+    "result": {
+      "street": "Nguyễn Đức Cảnh",
+      "ward": "Thành Vinh",
+      "province": "Nghệ An"
+    },
+    "meta": {
+      "id": "no_separators-00071",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "public#105",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "348B Phặc Tràng Thái Nguyên",
+    "result": {
+      "street": "Phặc Tràng",
+      "ward": "",
+      "province": "Thái Nguyên"
+    },
+    "meta": {
+      "id": "no_separators-00072",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_ward"
+      ],
+      "source": "public#102",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Phú Gia Phường Phú Thượng Thành phố Hà Nội",
+    "result": {
+      "street": "Phú Gia",
+      "ward": "Phú Thượng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00073",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#69",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Khánh An 1 Phường Hòa Khánh Thành phố Đà Nẵng",
+    "result": {
+      "street": "Khánh An 1",
+      "ward": "Hòa Khánh",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00075",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "public#41",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường Ngô Sĩ Liên P. Phan Thiết T Lâm Đồng",
+    "result": {
+      "street": "Ngô Sĩ Liên",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-00076",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "public#59",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Ngách 104/99 Bạch Đằng P. Hồng Hà tp Hà Nội",
+    "result": {
+      "street": "Bạch Đằng",
+      "ward": "Hồng Hà",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00077",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "public#115",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "ĐƯỜNG B5 TỈNH KHÁNH HÒA",
+    "result": {
+      "street": "B5",
+      "ward": "",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00078",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "public#3",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "139 mỹ chánh tỉnh đồng tháp",
+    "result": {
+      "street": "Mỹ Chánh",
+      "ward": "",
+      "province": "Đồng Tháp"
+    },
+    "meta": {
+      "id": "no_separators-00079",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward",
+        "case_lower"
+      ],
+      "source": "public#159",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "150/95/7 đường nguyễn thị minh khai phường quy nhơn nam tỉnh gia lai",
+    "result": {
+      "street": "Nguyễn Thị Minh Khai",
+      "ward": "Quy Nhơn Nam",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00080",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "case_lower"
+      ],
+      "source": "public#17",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "252/95/67 Nại Nghĩa 3 Sơn Trà Đà Nẵng",
+    "result": {
+      "street": "Nại Nghĩa 3",
+      "ward": "Sơn Trà",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00081",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "public#150",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "TPĐà Nẵng P Cẩm Lệ",
+    "result": {
+      "street": "",
+      "ward": "Cẩm Lệ",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00082",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#195",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "ĐC 10 Điện Biên P. Mường Lay",
+    "result": {
+      "street": "ĐC 10",
+      "ward": "Mường Lay",
+      "province": "Điện Biên"
+    },
+    "meta": {
+      "id": "no_separators-00083",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder"
+      ],
+      "source": "public#27",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "PHƯỜNG TÂY HỒ THÀNH PHỐ HÀ NỘI NGÁCH 223/43 ĐƯỜNG THỤY KHUÊ",
+    "result": {
+      "street": "Thụy Khuê",
+      "ward": "Tây Hồ",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00084",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder",
+        "case_upper"
+      ],
+      "source": "public#194",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tỉnhTây Ninh Số 262 Ba Mươi Tháng Tư p. Tân Ninh",
+    "result": {
+      "street": "Ba Mươi Tháng Tư",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00085",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder"
+      ],
+      "source": "public#127",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hẻm 95 Đường Số 95 Phường Bình Dương Thành phố Hồ Chí Minh",
+    "result": {
+      "street": "Số 95",
+      "ward": "Bình Dương",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00086",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "public#55",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "294 Duong Dang Thai Than Phuong Phan Thiet Tinh Lam Dong",
+    "result": {
+      "street": "Đặng Thái Thân",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-00087",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "strip_all_accents"
+      ],
+      "source": "public#144",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "95/148/58 Đường Ngọc Hân Công Chúa Phường Nam Nha Trang Tỉnh Khánh Hòa",
+    "result": {
+      "street": "Ngọc Hân Công Chúa",
+      "ward": "Nam Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00088",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#57",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Sư Đoàn 3 Sao Vàng Quy Nhơn Đông Gia Lai",
+    "result": {
+      "street": "Sư Đoàn 3 Sao Vàng",
+      "ward": "Quy Nhơn Đông",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00089",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "public#86",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tỉnh Cà Mau Phường Bạc Liêu Đường Thích Hiển Giác",
+    "result": {
+      "street": "Thích Hiển Giác",
+      "ward": "Bạc Liêu",
+      "province": "Cà Mau"
+    },
+    "meta": {
+      "id": "no_separators-00090",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#191",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường An Xá Phường Hồng Hà Thành phố Hà Nội",
+    "result": {
+      "street": "An Xá",
+      "ward": "Hồng Hà",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00091",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "public#138",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "47/139 Đường Nguyễn Cảnh Dị Phường Hòa Khánh Thành phố Đà Nẵng",
+    "result": {
+      "street": "Nguyễn Cảnh Dị",
+      "ward": "Hòa Khánh",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00093",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "public#85",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "P. Ninh Kiều Đường Cách Mạng Tháng 8 Cần Thơ",
+    "result": {
+      "street": "Cách Mạng Tháng 8",
+      "ward": "Ninh Kiều",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00094",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder"
+      ],
+      "source": "public#32",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "KIỆT 73 ĐƯỜNG HÒA NAM 10 PHƯỜNG HÒA KHÁNH THÀNH PHỐ ĐÀ NẴNG",
+    "result": {
+      "street": "Hòa Nam 10",
+      "ward": "Hòa Khánh",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00095",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "public#61",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đà Nẵng Số 122 Lê Minh Trung An Hải",
+    "result": {
+      "street": "Lê Minh Trung",
+      "ward": "An Hải",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00096",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder"
+      ],
+      "source": "public#22",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "BO DE HA NOI 291 NGUYEN VAN CU",
+    "result": {
+      "street": "Nguyễn Văn Cừ",
+      "ward": "Bồ Đề",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00097",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder",
+        "case_upper",
+        "strip_all_accents"
+      ],
+      "source": "public#186",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phùng Chí Kiên phường Bãi Cháy TỉnhQuảng Ninh",
+    "result": {
+      "street": "Phùng Chí Kiên",
+      "ward": "Bãi Cháy",
+      "province": "Quảng Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00098",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#103",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "349/80 ĐƯỜNG NGUYỄN KHÁNH TOÀN PHƯỜNG HÒA CƯỜNG THÀNH PHỐ ĐÀ NẴNG",
+    "result": {
+      "street": "Nguyễn Khánh Toàn",
+      "ward": "Hòa Cường",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00099",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "public#108",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "San Ho 22 Nghia Tru Hung Yen",
+    "result": {
+      "street": "San Hô 22",
+      "ward": "Nghĩa Trụ",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-00100",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "strip_all_accents"
+      ],
+      "source": "public#128",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tỉnh Phú Thọ Số 482 Đường Trần Quang Khải Phường Hòa Bình",
+    "result": {
+      "street": "Trần Quang Khải",
+      "ward": "Hòa Bình",
+      "province": "Phú Thọ"
+    },
+    "meta": {
+      "id": "no_separators-00101",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#119",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Điện Biên Phủ Phường Thanh Khê",
+    "result": {
+      "street": "Điện Biên Phủ",
+      "ward": "Thanh Khê",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-00102",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_province"
+      ],
+      "source": "public#66",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đinh công tráng t lào cai",
+    "result": {
+      "street": "Đinh Công Tráng",
+      "ward": "",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "no_separators-00103",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward",
+        "case_lower"
+      ],
+      "source": "public#74",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tp Hà Nội phường Việt Hưng phố Bùi Thiện Ngô",
+    "result": {
+      "street": "Bùi Thiện Ngô",
+      "ward": "Việt Hưng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00104",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder"
+      ],
+      "source": "public#54",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "HỒ SĨ TÂN SƠN TRÀ ĐÀ NẴNG",
+    "result": {
+      "street": "Hồ Sĩ Tân",
+      "ward": "Sơn Trà",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00105",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "case_upper"
+      ],
+      "source": "public#126",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "P Quy Nhơn T Gia Lai",
+    "result": {
+      "street": "",
+      "ward": "Quy Nhơn",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00106",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots"
+      ],
+      "source": "public#65",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "187 Xóm Mới Thành phố Cần Thơ",
+    "result": {
+      "street": "Xóm Mới",
+      "ward": "",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00107",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward",
+        "no_dots"
+      ],
+      "source": "public#111",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tỉnh Gia Lai Số 343 Đường Nguyễn Thái Học",
+    "result": {
+      "street": "Nguyễn Thái Học",
+      "ward": "",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00108",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward",
+        "reorder"
+      ],
+      "source": "public#45",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Đồng Hới Đường Bùi Sỹ Tiêm Tỉnh Quảng Trị",
+    "result": {
+      "street": "Bùi Sỹ Tiêm",
+      "ward": "Đồng Hới",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "no_separators-00109",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#49",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "359/136 khuê bắc 3 p.ngũ hành sơn thành phố đà nẵng",
+    "result": {
+      "street": "Khuê Bắc 3",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00110",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "case_lower"
+      ],
+      "source": "public#84",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "thành phố đà nẵng phường ngũ hành sơn đường hói kiểng 12",
+    "result": {
+      "street": "Hói Kiểng 12",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00111",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "public#121",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "ĐƯỜNG NGUYỄN CHÍ THANH P TÂN PHONG TỈNH LAI CHÂU",
+    "result": {
+      "street": "Nguyễn Chí Thanh",
+      "ward": "Tân Phong",
+      "province": "Lai Châu"
+    },
+    "meta": {
+      "id": "no_separators-00112",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "case_upper"
+      ],
+      "source": "public#165",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "KIET 340 LUONG THE VINH AN HAI DA NANG",
+    "result": {
+      "street": "Lương Thế Vinh",
+      "ward": "An Hải",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00113",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "case_upper",
+        "strip_all_accents"
+      ],
+      "source": "public#177",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Thành phố Hà Nội Đường Âu Cơ Phường Hồng Hà",
+    "result": {
+      "street": "Âu Cơ",
+      "ward": "Hồng Hà",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00114",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "reorder"
+      ],
+      "source": "public#125",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Cao Xuân Huy Quy Nhơn Tây",
+    "result": {
+      "street": "Cao Xuân Huy",
+      "ward": "Quy Nhơn Tây",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-00115",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_province"
+      ],
+      "source": "public#44",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tinh Ca Mau Duong Chau Van Dang Phuong Bac Lieu",
+    "result": {
+      "street": "Châu Văn Đặng",
+      "ward": "Bạc Liêu",
+      "province": "Cà Mau"
+    },
+    "meta": {
+      "id": "no_separators-00117",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "reorder",
+        "strip_all_accents"
+      ],
+      "source": "public#36",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hẻm 108 Đại lộ Bình Dương Thành phố Hồ Chí Minh",
+    "result": {
+      "street": "Đại lộ Bình Dương",
+      "ward": "",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00118",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward",
+        "no_dots"
+      ],
+      "source": "public#78",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tam Thanh Lạng Sơn Nhị Thanh",
+    "result": {
+      "street": "Nhị Thanh",
+      "ward": "Tam Thanh",
+      "province": "Lạng Sơn"
+    },
+    "meta": {
+      "id": "no_separators-00119",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder"
+      ],
+      "source": "public#53",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tỉnh Ninh Bình Ngõ 411 Ngách 136 Đường Trần Quốc Toản",
+    "result": {
+      "street": "Trần Quốc Toản",
+      "ward": "",
+      "province": "Ninh Bình"
+    },
+    "meta": {
+      "id": "no_separators-00121",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward",
+        "reorder"
+      ],
+      "source": "public#101",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hải Âu 4 Nghĩa Trụ Hưng Yên",
+    "result": {
+      "street": "Hải Âu 4",
+      "ward": "Nghĩa Trụ",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-00122",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "public#14",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Hòa Khánh Đường Phú Thạnh 1 Thành phố Đà Nẵng",
+    "result": {
+      "street": "Phú Thạnh 1",
+      "ward": "Hòa Khánh",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00123",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#148",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "cách mạng tháng 8 pcẩm lệ đà nẵng",
+    "result": {
+      "street": "Cách Mạng Tháng 8",
+      "ward": "Cẩm Lệ",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00124",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "public#100",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Hùng Vương Phường Nha Trang Tỉnh Khánh Hòa",
+    "result": {
+      "street": "Hùng Vương",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00125",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#67",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "thanh pho da nang duong le van hien phuong ngu hanh son",
+    "result": {
+      "street": "Lê Văn Hiến",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00126",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder",
+        "case_lower",
+        "strip_all_accents"
+      ],
+      "source": "public#37",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Hải Đông phường Hạ Long T Quảng Ninh",
+    "result": {
+      "street": "Hải Đông",
+      "ward": "Hạ Long",
+      "province": "Quảng Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00127",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#12",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tăng Bạt Hổ TỉnhGia Lai",
+    "result": {
+      "street": "Tăng Bạt Hổ",
+      "ward": "",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00128",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward"
+      ],
+      "source": "public#199",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "105/37/45 Đường Sử Hy Nhan Thành phố Huế",
+    "result": {
+      "street": "Sử Hy Nhan",
+      "ward": "",
+      "province": "Huế"
+    },
+    "meta": {
+      "id": "no_separators-00129",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward",
+        "no_dots"
+      ],
+      "source": "public#52",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "482 Hai Bà Trưng Phan Rí Cửa T Lâm Đồng",
+    "result": {
+      "street": "Hai Bà Trưng",
+      "ward": "Phan Rí Cửa",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-00130",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#62",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Duong Ton Duc Thang P Ha Giang 2 T Tuyen Quang",
+    "result": {
+      "street": "Tôn Đức Thắng",
+      "ward": "Hà Giang 2",
+      "province": "Tuyên Quang"
+    },
+    "meta": {
+      "id": "no_separators-00131",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "strip_all_accents"
+      ],
+      "source": "public#171",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "456 đường phan đăng lưu phường long xuyên tỉnh an giang",
+    "result": {
+      "street": "Phan Đăng Lưu",
+      "ward": "Long Xuyên",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-00132",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "public#23",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "90 vừ a dính phường mường lay t điện biên",
+    "result": {
+      "street": "Vừ A Dính",
+      "ward": "Mường Lay",
+      "province": "Điện Biên"
+    },
+    "meta": {
+      "id": "no_separators-00133",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "case_lower"
+      ],
+      "source": "public#81",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Tây Hồ Thành phố Hà Nội",
+    "result": {
+      "street": "",
+      "ward": "Tây Hồ",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00134",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street"
+      ],
+      "source": "public#1",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Lâm Sâm Phường Quy Nhơn Nam Tỉnh Gia Lai",
+    "result": {
+      "street": "Lâm Sâm",
+      "ward": "Quy Nhơn Nam",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00135",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#193",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường chu văn an phường đoàn kết tỉnh lai châu",
+    "result": {
+      "street": "Chu Văn An",
+      "ward": "Đoàn Kết",
+      "province": "Lai Châu"
+    },
+    "meta": {
+      "id": "no_separators-00136",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "case_lower"
+      ],
+      "source": "public#15",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "350/38/78 ĐƯỜNG NGUYỄN THÔNG TỈNH LÂM ĐỒNG",
+    "result": {
+      "street": "Nguyễn Thông",
+      "ward": "",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-00137",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "public#106",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "456 đường Nguyễn Bỉnh Khiêm phường Đồng Hới tỉnh Quảng Trị",
+    "result": {
+      "street": "Nguyễn Bỉnh Khiêm",
+      "ward": "Đồng Hới",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "no_separators-00138",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "public#197",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đặng Xuân Phong Quy Nhơn Gia Lai",
+    "result": {
+      "street": "Đặng Xuân Phong",
+      "ward": "Quy Nhơn",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00140",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "public#196",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Duong Ngoc Khanh Phuong Giang Vo Thanh pho Ha Noi",
+    "result": {
+      "street": "Ngọc Khánh",
+      "ward": "Giảng Võ",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00141",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "strip_all_accents"
+      ],
+      "source": "public#169",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "358/111 đường ngô quyền tỉnh an giang",
+    "result": {
+      "street": "Ngô Quyền",
+      "ward": "",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-00142",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "public#47",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hem 142/95 D3-5E Ben Cat Ho Chi Minh",
+    "result": {
+      "street": "D3-5E",
+      "ward": "Bến Cát",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00143",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "strip_all_accents"
+      ],
+      "source": "public#174",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "331B Hào Thành Tp Hải Phòng",
+    "result": {
+      "street": "Hào Thành",
+      "ward": "",
+      "province": "Hải Phòng"
+    },
+    "meta": {
+      "id": "no_separators-00144",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward",
+        "no_dots"
+      ],
+      "source": "public#124",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "hẻm 434 đường trần hưng đạo tỉnh lâm đồng",
+    "result": {
+      "street": "Trần Hưng Đạo",
+      "ward": "",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-00145",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "public#10",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Kiệt 23 Đồng Bài 3 Hòa Khánh Đà Nẵng",
+    "result": {
+      "street": "Đồng Bài 3",
+      "ward": "Hòa Khánh",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00146",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "public#16",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "161 đường thời đại 8 xã nghĩa trụ tỉnh hưng yên",
+    "result": {
+      "street": "Thời Đại 8",
+      "ward": "Nghĩa Trụ",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-00147",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "case_lower"
+      ],
+      "source": "public#35",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tỉnh Vĩnh Long Khu Dân Cư Đông Phú Phường Sơn Đông",
+    "result": {
+      "street": "Khu Dân Cư Đông Phú",
+      "ward": "Sơn Đông",
+      "province": "Vĩnh Long"
+    },
+    "meta": {
+      "id": "no_separators-00148",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#64",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Ngõ 223 Ngách 60 Nguyễn Sơn Bồ Đề Hà Nội",
+    "result": {
+      "street": "Nguyễn Sơn",
+      "ward": "Bồ Đề",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00149",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "public#182",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "20/129/47 MAI TRUNG QUẢNG TRỊ ĐỒNG HỚI",
+    "result": {
+      "street": "Mai Trung",
+      "ward": "Đồng Hới",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "no_separators-00150",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder",
+        "case_upper"
+      ],
+      "source": "public#70",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hẻm 285 Đường Lương Đắc Bằng Phường Bắc Nha Trang Tỉnh Khánh Hòa",
+    "result": {
+      "street": "Lương Đắc Bằng",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00151",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "public#147",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường lê khôi phường lào cai tỉnhlào cai",
+    "result": {
+      "street": "Lê Khôi",
+      "ward": "Lào Cai",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "no_separators-00152",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "case_lower"
+      ],
+      "source": "public#9",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Ngõ Hợp Nhất Hạc Thành Thanh Hóa",
+    "result": {
+      "street": "Ngõ Hợp Nhất",
+      "ward": "Hạc Thành",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-00153",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "public#79",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "thanh pho da nang 153/92 duong truong son phuong cam le",
+    "result": {
+      "street": "Trường Sơn",
+      "ward": "Cẩm Lệ",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00154",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder",
+        "case_lower",
+        "strip_all_accents"
+      ],
+      "source": "public#136",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Bồ Đề Thành phố Hà Nội",
+    "result": {
+      "street": "",
+      "ward": "Bồ Đề",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00155",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street"
+      ],
+      "source": "public#46",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Ninh Kiều Cần Thơ",
+    "result": {
+      "street": "",
+      "ward": "Ninh Kiều",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00156",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_street"
+      ],
+      "source": "public#116",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "117 Đường Lê Văn Quýnh P Phong Dinh Huế",
+    "result": {
+      "street": "Lê Văn Quýnh",
+      "ward": "Phong Dinh",
+      "province": "Huế"
+    },
+    "meta": {
+      "id": "no_separators-00157",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#183",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "185 Lê Tấn Trung Sơn Trà Đà Nẵng",
+    "result": {
+      "street": "Lê Tấn Trung",
+      "ward": "Sơn Trà",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00158",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "public#31",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Ngô Quyền Phường An Hội Tỉnh Vĩnh Long",
+    "result": {
+      "street": "Ngô Quyền",
+      "ward": "An Hội",
+      "province": "Vĩnh Long"
+    },
+    "meta": {
+      "id": "no_separators-00159",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#161",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "336/136 Lò Chum Thanh Hóa Hạc Thành",
+    "result": {
+      "street": "Lò Chum",
+      "ward": "Hạc Thành",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-00160",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder"
+      ],
+      "source": "public#76",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Bình Dương 487/59/62 Đường Cao Thắng Thành phố Hồ Chí Minh",
+    "result": {
+      "street": "Cao Thắng",
+      "ward": "Bình Dương",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00162",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "public#153",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "49/97 Số 39 Bình Dương Hồ Chí Minh",
+    "result": {
+      "street": "Số 39",
+      "ward": "Bình Dương",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00163",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "public#173",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Nam Đặng Dung Phường Long Xuyên Tỉnh An Giang",
+    "result": {
+      "street": "Nam Đặng Dung",
+      "ward": "Long Xuyên",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-00164",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#63",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường sơn trà tp đà nẵng 243a nại hưng 1",
+    "result": {
+      "street": "Nại Hưng 1",
+      "ward": "Sơn Trà",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00165",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "public#122",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "346/48 Duong UNIS Road Phuong Phu Thuong Thanh pho Ha Noi",
+    "result": {
+      "street": "UNIS Road",
+      "ward": "Phú Thượng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00167",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "strip_all_accents"
+      ],
+      "source": "public#13",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Yết Kiêu Tỉnh Tuyên Quang p. Hà Giang 1",
+    "result": {
+      "street": "Yết Kiêu",
+      "ward": "Hà Giang 1",
+      "province": "Tuyên Quang"
+    },
+    "meta": {
+      "id": "no_separators-00169",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder"
+      ],
+      "source": "public#18",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Kiệt 400 Phạm Viết Chánh Cẩm Lệ Đà Nẵng",
+    "result": {
+      "street": "Phạm Viết Chánh",
+      "ward": "Cẩm Lệ",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00170",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "public#0",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "488 Đường Hoàng Dư Khương Cẩm Lệ TPĐà Nẵng",
+    "result": {
+      "street": "Hoàng Dư Khương",
+      "ward": "Cẩm Lệ",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00171",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#123",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Số 444 Đường Nguyễn Khoa Vy Phường Vỹ Dạ",
+    "result": {
+      "street": "Nguyễn Khoa Vy",
+      "ward": "Vỹ Dạ",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-00172",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_province",
+        "no_dots"
+      ],
+      "source": "public#73",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "So 3 Trung An Dong Thap",
+    "result": {
+      "street": "Số 3",
+      "ward": "Trung An",
+      "province": "Đồng Tháp"
+    },
+    "meta": {
+      "id": "no_separators-00173",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "strip_all_accents"
+      ],
+      "source": "public#71",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "PHỐ NGUYỄN KHẮC VIỆN VIỆT HƯNG TP. HÀ NỘI",
+    "result": {
+      "street": "Nguyễn Khắc Viện",
+      "ward": "Việt Hưng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00174",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "case_upper"
+      ],
+      "source": "public#20",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "t ninh binh 199 dinh trang",
+    "result": {
+      "street": "Đinh Tráng",
+      "ward": "",
+      "province": "Ninh Bình"
+    },
+    "meta": {
+      "id": "no_separators-00175",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward",
+        "no_dots",
+        "reorder",
+        "case_lower",
+        "strip_all_accents"
+      ],
+      "source": "public#163",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "27/22/72 Đường Đội Cấn Phường Ngọc Hà Thành phố Hà Nội",
+    "result": {
+      "street": "Đội Cấn",
+      "ward": "Ngọc Hà",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00176",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "public#91",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đặng Thai Mai Tây Hồ Hà Nội",
+    "result": {
+      "street": "Đặng Thai Mai",
+      "ward": "Tây Hồ",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00177",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "public#87",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "THÀNH PHỐ HỒ CHÍ MINH PHƯỜNG PHÚ LỢI",
+    "result": {
+      "street": "",
+      "ward": "Phú Lợi",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00178",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "reorder",
+        "case_upper"
+      ],
+      "source": "public#187",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phạm Văn Đồng Bình Dương TP Hồ Chí Minh",
+    "result": {
+      "street": "Phạm Văn Đồng",
+      "ward": "Bình Dương",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00179",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#141",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Cách Mạng Tháng 8 PhườngCái Khế thành phố Cần Thơ",
+    "result": {
+      "street": "Cách Mạng Tháng 8",
+      "ward": "Cái Khế",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00181",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "public#118",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "464A Đường Chu Văn An P Bình Dương Tp Hồ Chí Minh",
+    "result": {
+      "street": "Chu Văn An",
+      "ward": "Bình Dương",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00182",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#88",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "400a duong doc tap pham phuong ha lam tinh quang ninh",
+    "result": {
+      "street": "Dốc Tạp Phẩm",
+      "ward": "Hà Lầm",
+      "province": "Quảng Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00183",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "case_lower",
+        "strip_all_accents"
+      ],
+      "source": "public#11",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Quoc Lo 4D Phuong Lao Cai Tinh Lao Cai",
+    "result": {
+      "street": "Quốc Lộ 4D",
+      "ward": "Lào Cai",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "no_separators-00184",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "strip_all_accents"
+      ],
+      "source": "public#167",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "295 Đường Phạm Khắc Quảng p Việt Hưng Thành phố Hà Nội",
+    "result": {
+      "street": "Phạm Khắc Quảng",
+      "ward": "Việt Hưng",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00185",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#133",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "346/47/21 Hoa Đào PTuần Châu tỉnh Quảng Ninh",
+    "result": {
+      "street": "Hoa Đào",
+      "ward": "Tuần Châu",
+      "province": "Quảng Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00186",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#155",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "35/38 Đường Trần Văn Khéo Phường Cái Khế Thành phố Cần Thơ",
+    "result": {
+      "street": "Trần Văn Khéo",
+      "ward": "Cái Khế",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00187",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "public#140",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đặng Dung Đồng Sơn Quảng Trị",
+    "result": {
+      "street": "Đặng Dung",
+      "ward": "Đồng Sơn",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "no_separators-00188",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "public#157",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Trần Nguyên Hãn Sơn Trà Đà Nẵng",
+    "result": {
+      "street": "Trần Nguyên Hãn",
+      "ward": "Sơn Trà",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00189",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "public#97",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Khanh Hoa p. Nha Trang 497 duong Bach Dang",
+    "result": {
+      "street": "Bạch Đằng",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00193",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Hoàng Văn Thái P. Quy Nhơn tỉnh Gia Lai",
+    "result": {
+      "street": "Hoàng Văn Thái",
+      "ward": "Quy Nhơn",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00196",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Số 220 Ngô Quyền Hà Giang 1 Tuyên Quang",
+    "result": {
+      "street": "Ngô Quyền",
+      "ward": "Hà Giang 1",
+      "province": "Tuyên Quang"
+    },
+    "meta": {
+      "id": "no_separators-00214",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường bắc giang tỉnhbắc ninh",
+    "result": {
+      "street": "",
+      "ward": "Bắc Giang",
+      "province": "Bắc Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00221",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "hoa lư sơn trà đà nẵng",
+    "result": {
+      "street": "Hoa Lư",
+      "ward": "Sơn Trà",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00231",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "258 Đường Phạm Hồng Thái Phường Lào Cai Tỉnh Lào Cai",
+    "result": {
+      "street": "Phạm Hồng Thái",
+      "ward": "Lào Cai",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "no_separators-00239",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "trần hưng đạo tân ninh tây ninh",
+    "result": {
+      "street": "Trần Hưng Đạo",
+      "ward": "Tân Ninh",
+      "province": "Tây Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00267",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Dầu Tiếng Hồ Chí Minh N4",
+    "result": {
+      "street": "N4",
+      "ward": "Dầu Tiếng",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00271",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Trần Khánh Dư Hà Giang 2 Tuyên Quang",
+    "result": {
+      "street": "Trần Khánh Dư",
+      "ward": "Hà Giang 2",
+      "province": "Tuyên Quang"
+    },
+    "meta": {
+      "id": "no_separators-00272",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "315/45/27 Luong The Vinh Lam Dong",
+    "result": {
+      "street": "Lương Thế Vinh",
+      "ward": "",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-00278",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_ward",
+        "no_dots",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường Quang Trung T. Thanh Hóa",
+    "result": {
+      "street": "",
+      "ward": "Quang Trung",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-00279",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Nam Nha Trang Khánh Hòa",
+    "result": {
+      "street": "",
+      "ward": "Nam Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00290",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_street",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "387/51/97 SO 2 TRUNG AN DONG THAP",
+    "result": {
+      "street": "Số 2",
+      "ward": "Trung An",
+      "province": "Đồng Tháp"
+    },
+    "meta": {
+      "id": "no_separators-00298",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "case_upper",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Dao Duy Tu P. Truong Vinh Nghe An",
+    "result": {
+      "street": "Đào Duy Từ",
+      "ward": "Trường Vinh",
+      "province": "Nghệ An"
+    },
+    "meta": {
+      "id": "no_separators-00299",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường Hải Châu Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Hải Châu",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00302",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "347A phố Ngô Quyền Phường Nam Hồng Lĩnh Hà Tĩnh",
+    "result": {
+      "street": "Ngô Quyền",
+      "ward": "Nam Hồng Lĩnh",
+      "province": "Hà Tĩnh"
+    },
+    "meta": {
+      "id": "no_separators-00304",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phườngđồng hới tỉnh quảng trị",
+    "result": {
+      "street": "",
+      "ward": "Đồng Hới",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "no_separators-00310",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "183a trần tử bình nam nha trang khánh hòa",
+    "result": {
+      "street": "Trần Tử Bình",
+      "ward": "Nam Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00311",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "P. Mỹ Tho tỉnh Đồng Tháp",
+    "result": {
+      "street": "",
+      "ward": "Mỹ Tho",
+      "province": "Đồng Tháp"
+    },
+    "meta": {
+      "id": "no_separators-00322",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "480B Nguyễn Thái Học An Giang",
+    "result": {
+      "street": "Nguyễn Thái Học",
+      "ward": "",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-00325",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_ward"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Trần Nhân Tông Phường Chí Linh Thành phố Hải Phòng",
+    "result": {
+      "street": "Trần Nhân Tông",
+      "ward": "Chí Linh",
+      "province": "Hải Phòng"
+    },
+    "meta": {
+      "id": "no_separators-00326",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Trần Quốc Toản Bình Phước Đồng Nai",
+    "result": {
+      "street": "Trần Quốc Toản",
+      "ward": "Bình Phước",
+      "province": "Đồng Nai"
+    },
+    "meta": {
+      "id": "no_separators-00329",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "ngô đức kế ninh kiều cần thơ",
+    "result": {
+      "street": "Ngô Đức Kế",
+      "ward": "Ninh Kiều",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00343",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "T Quảng Ngãi Nghĩa Lộ",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "no_separators-00351",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Nguyễn Công Trứ Phường Thành Sen Tỉnh Hà Tĩnh",
+    "result": {
+      "street": "Nguyễn Công Trứ",
+      "ward": "Thành Sen",
+      "province": "Hà Tĩnh"
+    },
+    "meta": {
+      "id": "no_separators-00358",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Cao Văn Lầu Tỉnh Gia Lai",
+    "result": {
+      "street": "Cao Văn Lầu",
+      "ward": "",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00369",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Bùi Thị Xuân Phường An Hải Thành phố Đà Nẵng",
+    "result": {
+      "street": "Bùi Thị Xuân",
+      "ward": "An Hải",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00372",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "ĐƯỜNG NGUYỄN VĂN CỪ PHƯỜNG BẮC GIANG TỈNH BẮC NINH",
+    "result": {
+      "street": "Nguyễn Văn Cừ",
+      "ward": "Bắc Giang",
+      "province": "Bắc Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00373",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Ba Mươi Tháng Tư Phường Cẩm Thành",
+    "result": {
+      "street": "Ba Mươi Tháng Tư",
+      "ward": "Cẩm Thành",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-00389",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_province",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Thành phố Đà Nẵng K141 Nguyễn Thái Học p Hải Châu",
+    "result": {
+      "street": "Nguyễn Thái Học",
+      "ward": "Hải Châu",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00395",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "221/14/3 Đường Số 6 P Phú Tân T Vĩnh Long",
+    "result": {
+      "street": "Số 6",
+      "ward": "Phú Tân",
+      "province": "Vĩnh Long"
+    },
+    "meta": {
+      "id": "no_separators-00396",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "t. khánh hòa p. nam nha trang",
+    "result": {
+      "street": "",
+      "ward": "Nam Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00400",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "321 Đường Khuê Mỹ Đông 12 Phường Ngũ Hành Sơn Thành phố Đà Nẵng",
+    "result": {
+      "street": "Khuê Mỹ Đông 12",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00406",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "154 Hoàng Bích Sơn Tp Đà Nẵng",
+    "result": {
+      "street": "Hoàng Bích Sơn",
+      "ward": "",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00411",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "169 Đường Gia Thượng Thành phố Hà Nội Phường Bồ Đề",
+    "result": {
+      "street": "Gia Thượng",
+      "ward": "Bồ Đề",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00436",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Vĩnh Long An Hội 78 Trương Định",
+    "result": {
+      "street": "Trương Định",
+      "ward": "An Hội",
+      "province": "Vĩnh Long"
+    },
+    "meta": {
+      "id": "no_separators-00440",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Phạm Ngũ Lão Cái Khế Thành phốCần Thơ",
+    "result": {
+      "street": "Phạm Ngũ Lão",
+      "ward": "Cái Khế",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00441",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "482/79 Đường Ngô Quyền Phường Bình Phước Tỉnh Đồng Nai",
+    "result": {
+      "street": "Ngô Quyền",
+      "ward": "Bình Phước",
+      "province": "Đồng Nai"
+    },
+    "meta": {
+      "id": "no_separators-00442",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường bình dương thành phố hồ chí minh",
+    "result": {
+      "street": "",
+      "ward": "Bình Dương",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00446",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "88c đường nguyễn chí thanh phường hà giang 2 tỉnh tuyên quang",
+    "result": {
+      "street": "Nguyễn Chí Thanh",
+      "ward": "Hà Giang 2",
+      "province": "Tuyên Quang"
+    },
+    "meta": {
+      "id": "no_separators-00450",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường điện biên phủ p hà giang 2 t tuyên quang",
+    "result": {
+      "street": "Điện Biên Phủ",
+      "ward": "Hà Giang 2",
+      "province": "Tuyên Quang"
+    },
+    "meta": {
+      "id": "no_separators-00457",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Số 421 Đường Lê Hồng Phong Phường Hòa Bình Tỉnh Phú Thọ",
+    "result": {
+      "street": "Lê Hồng Phong",
+      "ward": "Hòa Bình",
+      "province": "Phú Thọ"
+    },
+    "meta": {
+      "id": "no_separators-00467",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Nguyễn Đức Cảnh Quảng Ngãi",
+    "result": {
+      "street": "Nguyễn Đức Cảnh",
+      "ward": "",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "no_separators-00470",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_ward"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "T Đồng Nai pBình Phước",
+    "result": {
+      "street": "",
+      "ward": "Bình Phước",
+      "province": "Đồng Nai"
+    },
+    "meta": {
+      "id": "no_separators-00473",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "351/32/2 Đường Ngô Quyền P. Nha Trang tỉnh Khánh Hòa",
+    "result": {
+      "street": "Ngô Quyền",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00479",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường quy nhơn tây tỉnh gia lai",
+    "result": {
+      "street": "",
+      "ward": "Quy Nhơn Tây",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00480",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "106/38/7 Lý Thường Kiệt T An Giang p Long Xuyên",
+    "result": {
+      "street": "Lý Thường Kiệt",
+      "ward": "Long Xuyên",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-00485",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Lê Lai Phường Tân Phong Tỉnh Lai Châu",
+    "result": {
+      "street": "Lê Lai",
+      "ward": "Tân Phong",
+      "province": "Lai Châu"
+    },
+    "meta": {
+      "id": "no_separators-00490",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Khánh Hòa Số 95 Nam Nha Trang",
+    "result": {
+      "street": "Số 95",
+      "ward": "Nam Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00493",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hà Nội Ngõ 469 Trần Quang Khải Hồng Hà",
+    "result": {
+      "street": "Trần Quang Khải",
+      "ward": "Hồng Hà",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00494",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phố Trần Quốc Toản P Hòa Bình T Phú Thọ",
+    "result": {
+      "street": "Trần Quốc Toản",
+      "ward": "Hòa Bình",
+      "province": "Phú Thọ"
+    },
+    "meta": {
+      "id": "no_separators-00495",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "So 260 Pho Bach Thai Buoi tinh Hung Yen",
+    "result": {
+      "street": "Bạch Thái Bưởi",
+      "ward": "",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-00501",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward",
+        "no_dots",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "PHUONG BAC GIANG TINH BAC NINH",
+    "result": {
+      "street": "",
+      "ward": "Bắc Giang",
+      "province": "Bắc Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00512",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "case_upper",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tỉnh hưng yên phường phố hiến",
+    "result": {
+      "street": "",
+      "ward": "Phố Hiến",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-00513",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tỉnh Khánh Hòa Phường Bắc Nha Trang",
+    "result": {
+      "street": "",
+      "ward": "Bắc Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00528",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "78A LÊ THIẾT HÙNG P NAM NHA TRANG KHÁNH HÒA",
+    "result": {
+      "street": "Lê Thiết Hùng",
+      "ward": "Nam Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00530",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Số 49 Đường Nguyễn Hữu Tiến Tỉnh Ninh Bình Phường Duy Hà",
+    "result": {
+      "street": "Nguyễn Hữu Tiến",
+      "ward": "Duy Hà",
+      "province": "Ninh Bình"
+    },
+    "meta": {
+      "id": "no_separators-00532",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hẻm 254/81 Số 2 tỉnh Khánh Hòa Phường Bắc Cam Ranh",
+    "result": {
+      "street": "Số 2",
+      "ward": "Bắc Cam Ranh",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00545",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "PHƯỜNG NGHĨA LỘ ĐƯỜNG SỐ 1 TỈNH QUẢNG NGÃI",
+    "result": {
+      "street": "Số 1",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "no_separators-00549",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Phước Long Tỉnh Đồng Nai Đường Lạc Long Quân",
+    "result": {
+      "street": "Lạc Long Quân",
+      "ward": "Phước Long",
+      "province": "Đồng Nai"
+    },
+    "meta": {
+      "id": "no_separators-00555",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Đoàn Kết Tỉnh Lai Châu",
+    "result": {
+      "street": "",
+      "ward": "Đoàn Kết",
+      "province": "Lai Châu"
+    },
+    "meta": {
+      "id": "no_separators-00556",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Trần Bình Trọng p. Bãi Cháy tỉnh Quảng Ninh",
+    "result": {
+      "street": "Trần Bình Trọng",
+      "ward": "Bãi Cháy",
+      "province": "Quảng Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00570",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Duong Luong The Vinh Phuong Dong Hoi Tinh Quang Tri",
+    "result": {
+      "street": "Lương Thế Vinh",
+      "ward": "Đồng Hới",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "no_separators-00572",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "To Hien Thanh Phan Thiet Lam Dong",
+    "result": {
+      "street": "Tô Hiến Thành",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-00580",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "P Bắc Giang Tỉnh Bắc Ninh",
+    "result": {
+      "street": "",
+      "ward": "Bắc Giang",
+      "province": "Bắc Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00584",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "371 Số 3 PhườngBình Dương Tp Hồ Chí Minh",
+    "result": {
+      "street": "Số 3",
+      "ward": "Bình Dương",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00587",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Số 375 Đường Phạm Văn Đồng phường An Hải Thành phố Đà Nẵng",
+    "result": {
+      "street": "Phạm Văn Đồng",
+      "ward": "An Hải",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00596",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tỉnh Thanh Hóa Phường Hạc Thành",
+    "result": {
+      "street": "",
+      "ward": "Hạc Thành",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-00609",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "nguyễn lương bằng tân phong lai châu",
+    "result": {
+      "street": "Nguyễn Lương Bằng",
+      "ward": "Tân Phong",
+      "province": "Lai Châu"
+    },
+    "meta": {
+      "id": "no_separators-00615",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "sơn trà đà nẵng 415/67 đặng trần côn",
+    "result": {
+      "street": "Đặng Trần Côn",
+      "ward": "Sơn Trà",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00624",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường An Dương Vương Phường Tây Hồ Thành phố Hà Nội",
+    "result": {
+      "street": "An Dương Vương",
+      "ward": "Tây Hồ",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00633",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Hùng Vương Phường Bạc Liêu",
+    "result": {
+      "street": "Hùng Vương",
+      "ward": "Bạc Liêu",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-00636",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_province",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "trung an đồng tháp",
+    "result": {
+      "street": "",
+      "ward": "Trung An",
+      "province": "Đồng Tháp"
+    },
+    "meta": {
+      "id": "no_separators-00641",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_street",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Võ Văn Kiệt Thành phố Hồ Chí Minh",
+    "result": {
+      "street": "Võ Văn Kiệt",
+      "ward": "",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00644",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phuong Pho Hien Tinh Hung Yen",
+    "result": {
+      "street": "",
+      "ward": "Phố Hiến",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-00651",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "chu văn an nghĩa lộ quảng ngãi",
+    "result": {
+      "street": "Chu Văn An",
+      "ward": "Nghĩa Lộ",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "no_separators-00652",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Trần Khánh Dư P Long Xuyên Tỉnh An Giang",
+    "result": {
+      "street": "Trần Khánh Dư",
+      "ward": "Long Xuyên",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-00664",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hẻm 204/39 Hoàng Bích Sơn phường Phú Thuỷ Lâm Đồng",
+    "result": {
+      "street": "Hoàng Bích Sơn",
+      "ward": "Phú Thuỷ",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-00668",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Thành phố Đà Nẵng Phường Ngũ Hành Sơn",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00671",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Thanh pho Can Tho Phuong Ninh Kieu",
+    "result": {
+      "street": "",
+      "ward": "Ninh Kiều",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00675",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "reorder",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hai Phong An Duong Vuong Le Thanh Nghi",
+    "result": {
+      "street": "An Dương Vương",
+      "ward": "Lê Thanh Nghị",
+      "province": "Hải Phòng"
+    },
+    "meta": {
+      "id": "no_separators-00681",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "reorder",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "112/25/95 ĐƯỜNG NGÔ THÌ NHẬM THÀNH PHỐ CẦN THƠ PHƯỜNG TÂN AN",
+    "result": {
+      "street": "Ngô Thì Nhậm",
+      "ward": "Tân An",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00685",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "reorder",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "LÂM ĐỒNG VÕ VĂN TẦN PHAN THIẾT",
+    "result": {
+      "street": "Võ Văn Tần",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-00686",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "reorder",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hồ Chí Minh 466/115/39 Hùng Vương",
+    "result": {
+      "street": "Hùng Vương",
+      "ward": "",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00691",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_ward",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Quy Nhơn Đông Hẻm 75 Đường Trần Xuân Soạn Tỉnh Gia Lai",
+    "result": {
+      "street": "Trần Xuân Soạn",
+      "ward": "Quy Nhơn Đông",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00696",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "CÔ BẮC BẮC GIANG BẮC NINH",
+    "result": {
+      "street": "Cô Bắc",
+      "ward": "Bắc Giang",
+      "province": "Bắc Ninh"
+    },
+    "meta": {
+      "id": "no_separators-00697",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "p liên chiểu tpđà nẵng",
+    "result": {
+      "street": "",
+      "ward": "Liên Chiểu",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00699",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "268B Duong Vo Van Tan Phuong Nam Nha Trang Tinh Khanh Hoa",
+    "result": {
+      "street": "Võ Văn Tần",
+      "ward": "Nam Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00710",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "335/133/23 TRẦN CAO VÂN PHAN THIẾT LÂM ĐỒNG",
+    "result": {
+      "street": "Trần Cao Vân",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-00716",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "125/28 Trần Quốc Toản Đồng Nai Phước Long",
+    "result": {
+      "street": "Trần Quốc Toản",
+      "ward": "Phước Long",
+      "province": "Đồng Nai"
+    },
+    "meta": {
+      "id": "no_separators-00718",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Bế Văn Đàn phường Thanh Khê Đà Nẵng",
+    "result": {
+      "street": "Bế Văn Đàn",
+      "ward": "Thanh Khê",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00720",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "72 Đường Nguyễn Lương Bằng Gia Lai P Quy Nhơn",
+    "result": {
+      "street": "Nguyễn Lương Bằng",
+      "ward": "Quy Nhơn",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00722",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hải Phòng Văn Cao Tân Hưng",
+    "result": {
+      "street": "Văn Cao",
+      "ward": "Tân Hưng",
+      "province": "Hải Phòng"
+    },
+    "meta": {
+      "id": "no_separators-00728",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Lý Thường Kiệt Phường Hà Giang 2 Tỉnh Tuyên Quang",
+    "result": {
+      "street": "Lý Thường Kiệt",
+      "ward": "Hà Giang 2",
+      "province": "Tuyên Quang"
+    },
+    "meta": {
+      "id": "no_separators-00730",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tinh Ninh Binh Duong Tran Nhat Duat Phuong Phu Van",
+    "result": {
+      "street": "Trần Nhật Duật",
+      "ward": "Phù Vân",
+      "province": "Ninh Bình"
+    },
+    "meta": {
+      "id": "no_separators-00736",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "reorder",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Phú Thượng 55B Đường Phạm Văn Đồng",
+    "result": {
+      "street": "Phạm Văn Đồng",
+      "ward": "Phú Thượng",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-00739",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_province",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Ngô Sĩ Liên Hòa Khánh Đà Nẵng",
+    "result": {
+      "street": "Ngô Sĩ Liên",
+      "ward": "Hòa Khánh",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00741",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường Hòa Bình TỉnhPhú Thọ",
+    "result": {
+      "street": "",
+      "ward": "Hòa Bình",
+      "province": "Phú Thọ"
+    },
+    "meta": {
+      "id": "no_separators-00750",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Đỗ Đăng Tuyển Phường Cẩm Lệ Thành phố Đà Nẵng",
+    "result": {
+      "street": "Đỗ Đăng Tuyển",
+      "ward": "Cẩm Lệ",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00756",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường Long Xuyên T An Giang Hẻm 286 Đường Phạm Ngũ Lão",
+    "result": {
+      "street": "Phạm Ngũ Lão",
+      "ward": "Long Xuyên",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-00768",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "âu cơ đồng hới quảng trị",
+    "result": {
+      "street": "Âu Cơ",
+      "ward": "Đồng Hới",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "no_separators-00786",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Lê Trọng Thứ p Đồng Hới Tỉnh Quảng Trị",
+    "result": {
+      "street": "Lê Trọng Thứ",
+      "ward": "Đồng Hới",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "no_separators-00795",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tp Đà Nẵng P Hòa Cường 10/17/9 Đường Nguyễn Cư Trinh",
+    "result": {
+      "street": "Nguyễn Cư Trinh",
+      "ward": "Hòa Cường",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00802",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "T Lào Cai 106/79 Phan Bội Châu phường Lào Cai",
+    "result": {
+      "street": "Phan Bội Châu",
+      "ward": "Lào Cai",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "no_separators-00803",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hẻm 307/111 Đường Lê Văn Lương Phường Đồng Hới Tỉnh Quảng Trị",
+    "result": {
+      "street": "Lê Văn Lương",
+      "ward": "Đồng Hới",
+      "province": "Quảng Trị"
+    },
+    "meta": {
+      "id": "no_separators-00807",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tỉnh gia lai đường thái anh kia p quy nhơn tây",
+    "result": {
+      "street": "Thái Anh Kia",
+      "ward": "Quy Nhơn Tây",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00815",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "duong ton duc thang phuong bac lieu tinh ca mau",
+    "result": {
+      "street": "Tôn Đức Thắng",
+      "ward": "Bạc Liêu",
+      "province": "Cà Mau"
+    },
+    "meta": {
+      "id": "no_separators-00819",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "case_lower",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Bạch Đằng Phường Long Xuyên Tỉnh An Giang",
+    "result": {
+      "street": "Bạch Đằng",
+      "ward": "Long Xuyên",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-00830",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Trần Quang Khải Phường Phước Long Tỉnh Đồng Nai",
+    "result": {
+      "street": "Trần Quang Khải",
+      "ward": "Phước Long",
+      "province": "Đồng Nai"
+    },
+    "meta": {
+      "id": "no_separators-00832",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường Ngô Sĩ Liên Tỉnh Quảng Ngãi",
+    "result": {
+      "street": "Ngô Sĩ Liên",
+      "ward": "",
+      "province": "Quảng Ngãi"
+    },
+    "meta": {
+      "id": "no_separators-00835",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Bến Cát Đường NA10 Thành phố Hồ Chí Minh",
+    "result": {
+      "street": "NA10",
+      "ward": "Bến Cát",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00845",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Hẻm 405 Tôn Đức Thắng P Quy Nhơn Tỉnh Gia Lai",
+    "result": {
+      "street": "Tôn Đức Thắng",
+      "ward": "Quy Nhơn",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-00850",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Số 235 Trưng Nữ Vương Huế",
+    "result": {
+      "street": "Trưng Nữ Vương",
+      "ward": "",
+      "province": "Huế"
+    },
+    "meta": {
+      "id": "no_separators-00851",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "TP Hồ Chí Minh phường Phú Lợi",
+    "result": {
+      "street": "",
+      "ward": "Phú Lợi",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00860",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "44 Đường Trần Quang Khải Thành phố Hà Nội",
+    "result": {
+      "street": "Trần Quang Khải",
+      "ward": "",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-00861",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Phú Lợi Thành phố Hồ Chí Minh",
+    "result": {
+      "street": "",
+      "ward": "Phú Lợi",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-00865",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tỉnh khánh hòa ptây nha trang",
+    "result": {
+      "street": "",
+      "ward": "Tây Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-00875",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Phú Thọ Phường Hạc Thành Tỉnh Thanh Hóa",
+    "result": {
+      "street": "Phú Thọ",
+      "ward": "Hạc Thành",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-00876",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phủ Lý T Ninh Bình",
+    "result": {
+      "street": "",
+      "ward": "Phủ Lý",
+      "province": "Ninh Bình"
+    },
+    "meta": {
+      "id": "no_separators-00888",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "82 Đường Nguyễn Du Tỉnh Thanh Hóa",
+    "result": {
+      "street": "Nguyễn Du",
+      "ward": "",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-00899",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Cách Mạng Tháng 8 Phường An Hội Tỉnh Vĩnh Long",
+    "result": {
+      "street": "Cách Mạng Tháng 8",
+      "ward": "An Hội",
+      "province": "Vĩnh Long"
+    },
+    "meta": {
+      "id": "no_separators-00909",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "hà tĩnh nam hồng lĩnh nguyễn khắc viện",
+    "result": {
+      "street": "Nguyễn Khắc Viện",
+      "ward": "Nam Hồng Lĩnh",
+      "province": "Hà Tĩnh"
+    },
+    "meta": {
+      "id": "no_separators-00912",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "p Trường Vinh Nguyễn Sơn Tỉnh Nghệ An",
+    "result": {
+      "street": "Nguyễn Sơn",
+      "ward": "Trường Vinh",
+      "province": "Nghệ An"
+    },
+    "meta": {
+      "id": "no_separators-00913",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Nguyễn Chí Thanh Phường Long Xuyên Tỉnh An Giang",
+    "result": {
+      "street": "Nguyễn Chí Thanh",
+      "ward": "Long Xuyên",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-00917",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Bình Thái 4 Phường Cẩm Lệ Thành phố Đà Nẵng",
+    "result": {
+      "street": "Bình Thái 4",
+      "ward": "Cẩm Lệ",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00921",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Võ Văn Kiệt Bạc Liêu Cà Mau",
+    "result": {
+      "street": "Võ Văn Kiệt",
+      "ward": "Bạc Liêu",
+      "province": "Cà Mau"
+    },
+    "meta": {
+      "id": "no_separators-00923",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "PHàm Rồng TThanh Hóa",
+    "result": {
+      "street": "",
+      "ward": "Hàm Rồng",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-00931",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phuong Ninh Kieu Thanh pho Can Tho",
+    "result": {
+      "street": "",
+      "ward": "Ninh Kiều",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-00935",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường phạm văn đồng phường long xuyên tỉnh an giang",
+    "result": {
+      "street": "Phạm Văn Đồng",
+      "ward": "Long Xuyên",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-00940",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "TỈNH THANH HÓA PHƯỜNG QUANG TRUNG",
+    "result": {
+      "street": "",
+      "ward": "Quang Trung",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-00946",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "no_dots",
+        "reorder",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Nguyen Khanh Toan p Tan Phong tinh Lai Chau",
+    "result": {
+      "street": "Nguyễn Khánh Toàn",
+      "ward": "Tân Phong",
+      "province": "Lai Châu"
+    },
+    "meta": {
+      "id": "no_separators-00953",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Lê Quý Đôn Vĩnh Trạch",
+    "result": {
+      "street": "Lê Quý Đôn",
+      "ward": "Vĩnh Trạch",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-00962",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_province"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tỉnh Hưng Yên 431 Đường Quang Trung",
+    "result": {
+      "street": "Quang Trung",
+      "ward": "",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-00963",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Số 334 Đường Tôn Quang Phiệt Phường Sơn Trà Thành phố Đà Nẵng",
+    "result": {
+      "street": "Tôn Quang Phiệt",
+      "ward": "Sơn Trà",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-00964",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "350 Phố Tô Hiến Thành pTân Phong Tỉnh Lai Châu",
+    "result": {
+      "street": "Tô Hiến Thành",
+      "ward": "Tân Phong",
+      "province": "Lai Châu"
+    },
+    "meta": {
+      "id": "no_separators-00965",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phuong Le Thanh Nghi Thanh pho Hai Phong",
+    "result": {
+      "street": "",
+      "ward": "Lê Thanh Nghị",
+      "province": "Hải Phòng"
+    },
+    "meta": {
+      "id": "no_separators-00975",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "no_dots",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "3 Tháng 2 Vĩnh Long",
+    "result": {
+      "street": "3 Tháng 2",
+      "ward": "",
+      "province": "Vĩnh Long"
+    },
+    "meta": {
+      "id": "no_separators-00985",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "drop_ward",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường Vỹ Dạ TP Huế",
+    "result": {
+      "street": "",
+      "ward": "Vỹ Dạ",
+      "province": "Huế"
+    },
+    "meta": {
+      "id": "no_separators-01006",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Yết Kiêu Phường Long Xuyên tỉnh An Giang",
+    "result": {
+      "street": "Yết Kiêu",
+      "ward": "Long Xuyên",
+      "province": "An Giang"
+    },
+    "meta": {
+      "id": "no_separators-01008",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "P Bắc Giang tỉnh Bắc Ninh",
+    "result": {
+      "street": "",
+      "ward": "Bắc Giang",
+      "province": "Bắc Ninh"
+    },
+    "meta": {
+      "id": "no_separators-01020",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "295/107 Đường Số 3 Phường Phú Tân Tỉnh Vĩnh Long",
+    "result": {
+      "street": "Số 3",
+      "ward": "Phú Tân",
+      "province": "Vĩnh Long"
+    },
+    "meta": {
+      "id": "no_separators-01030",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường móng cái 1 tỉnh quảng ninh",
+    "result": {
+      "street": "",
+      "ward": "Móng Cái 1",
+      "province": "Quảng Ninh"
+    },
+    "meta": {
+      "id": "no_separators-01040",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường bình phước tỉnh đồng nai",
+    "result": {
+      "street": "",
+      "ward": "Bình Phước",
+      "province": "Đồng Nai"
+    },
+    "meta": {
+      "id": "no_separators-01042",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tỉnh nghệ an 170 đường kim đồng",
+    "result": {
+      "street": "Kim Đồng",
+      "ward": "",
+      "province": "Nghệ An"
+    },
+    "meta": {
+      "id": "no_separators-01057",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "492B Cao Thắng Trường Vinh Nghệ An",
+    "result": {
+      "street": "Cao Thắng",
+      "ward": "Trường Vinh",
+      "province": "Nghệ An"
+    },
+    "meta": {
+      "id": "no_separators-01061",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Thành phố Cần Thơ đường Võ Văn Tần Ninh Kiều",
+    "result": {
+      "street": "Võ Văn Tần",
+      "ward": "Ninh Kiều",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-01068",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phuong Ham Rong tinh Thanh Hoa",
+    "result": {
+      "street": "",
+      "ward": "Hàm Rồng",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-01074",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "HẺM 267 ĐƯỜNG NGUYỄN VĂN CỪ PHƯỜNG CÁI KHẾ THÀNH PHỐ CẦN THƠ",
+    "result": {
+      "street": "Nguyễn Văn Cừ",
+      "ward": "Cái Khế",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-01076",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Ngách 475/61 Phố Nguyễn Khánh Toàn T Nghệ An Phường Trường Vinh",
+    "result": {
+      "street": "Nguyễn Khánh Toàn",
+      "ward": "Trường Vinh",
+      "province": "Nghệ An"
+    },
+    "meta": {
+      "id": "no_separators-01079",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Xa Nghia Tru Tinh Hung Yen",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Trụ",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-01100",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường lương thế vinh phường móng cái 2 tỉnh quảng ninh",
+    "result": {
+      "street": "Lương Thế Vinh",
+      "ward": "Móng Cái 2",
+      "province": "Quảng Ninh"
+    },
+    "meta": {
+      "id": "no_separators-01102",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đà nẵng p sơn trà",
+    "result": {
+      "street": "",
+      "ward": "Sơn Trà",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-01105",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots",
+        "reorder",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tỉnh Lào Cai 336/34/60 Đường Lương Định Của Phường Lào Cai",
+    "result": {
+      "street": "Lương Định Của",
+      "ward": "Lào Cai",
+      "province": "Lào Cai"
+    },
+    "meta": {
+      "id": "no_separators-01113",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "379 So 8 Hoa Khanh Da Nang",
+    "result": {
+      "street": "Số 8",
+      "ward": "Hòa Khánh",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-01121",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tỉnh Vĩnh Long Hẻm 201/144 Đường Nguyễn Bỉnh Khiêm P. An Hội",
+    "result": {
+      "street": "Nguyễn Bỉnh Khiêm",
+      "ward": "An Hội",
+      "province": "Vĩnh Long"
+    },
+    "meta": {
+      "id": "no_separators-01152",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Hoàn Kiếm Thành phố Hà Nội",
+    "result": {
+      "street": "",
+      "ward": "Hoàn Kiếm",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-01155",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "313 Đường Nguyễn Trãi Phường Phan Thiết Tỉnh Lâm Đồng",
+    "result": {
+      "street": "Nguyễn Trãi",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-01159",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường trần khánh dư phường quang trung tỉnh thanh hóa",
+    "result": {
+      "street": "Trần Khánh Dư",
+      "ward": "Quang Trung",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-01169",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "29 đường Nguyễn Công Trứ TỉnhGia Lai",
+    "result": {
+      "street": "Nguyễn Công Trứ",
+      "ward": "",
+      "province": "Gia Lai"
+    },
+    "meta": {
+      "id": "no_separators-01179",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_ward"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đường Tây Sơn Phường Thuận Hóa Thành phố Huế",
+    "result": {
+      "street": "Tây Sơn",
+      "ward": "Thuận Hóa",
+      "province": "Huế"
+    },
+    "meta": {
+      "id": "no_separators-01200",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "ĐƯỜNG LÝ TỰ TRỌNG PHƯỜNGTÂN HƯNG THÀNH PHỐ HẢI PHÒNG",
+    "result": {
+      "street": "Lý Tự Trọng",
+      "ward": "Tân Hưng",
+      "province": "Hải Phòng"
+    },
+    "meta": {
+      "id": "no_separators-01224",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "ĐƯỜNG NGUYỄN THÁI HỌC PHƯỜNG THỦ DẦU MỘT THÀNH PHỐ HỒ CHÍ MINH",
+    "result": {
+      "street": "Nguyễn Thái Học",
+      "ward": "Thủ Dầu Một",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-01251",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "PHỐ PHẠM CỰ LƯỢNG P. TÂN HƯNG TP HẢI PHÒNG",
+    "result": {
+      "street": "Phạm Cự Lượng",
+      "ward": "Tân Hưng",
+      "province": "Hải Phòng"
+    },
+    "meta": {
+      "id": "no_separators-01253",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tp Hà Nội P. Hồng Hà phố Tân Ấp",
+    "result": {
+      "street": "Tân Ấp",
+      "ward": "Hồng Hà",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-01255",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "DUONG NGUYEN THAI HOC NHA TRANG T KHANH HOA",
+    "result": {
+      "street": "Nguyễn Thái Học",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-01258",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "case_upper",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "pBạc Liêu TCà Mau",
+    "result": {
+      "street": "",
+      "ward": "Bạc Liêu",
+      "province": "Cà Mau"
+    },
+    "meta": {
+      "id": "no_separators-01269",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Ngõ 101 Ngách 112 Phố Phạm Văn Đồng p Tân Phong Tỉnh Lai Châu",
+    "result": {
+      "street": "Phạm Văn Đồng",
+      "ward": "Tân Phong",
+      "province": "Lai Châu"
+    },
+    "meta": {
+      "id": "no_separators-01270",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "ngõ 304 đường số 3 phường hồng hà thành phố hà nội",
+    "result": {
+      "street": "Số 3",
+      "ward": "Hồng Hà",
+      "province": "Hà Nội"
+    },
+    "meta": {
+      "id": "no_separators-01276",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "phường Thành Đông Số 195 Đường Nguyễn Dữ TP.Hải Phòng",
+    "result": {
+      "street": "Nguyễn Dữ",
+      "ward": "Thành Đông",
+      "province": "Hải Phòng"
+    },
+    "meta": {
+      "id": "no_separators-01282",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đặng tất phường lê thanh nghị tp. hải phòng",
+    "result": {
+      "street": "Đặng Tất",
+      "ward": "Lê Thanh Nghị",
+      "province": "Hải Phòng"
+    },
+    "meta": {
+      "id": "no_separators-01287",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "298/61/89 đường Lý Nam Đế p. Hương An TP. Huế",
+    "result": {
+      "street": "Lý Nam Đế",
+      "ward": "Hương An",
+      "province": "Huế"
+    },
+    "meta": {
+      "id": "no_separators-01291",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Ninh Kiều Hai Bà Trưng Cần Thơ",
+    "result": {
+      "street": "Hai Bà Trưng",
+      "ward": "Ninh Kiều",
+      "province": "Cần Thơ"
+    },
+    "meta": {
+      "id": "no_separators-01316",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "reorder"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Tinh Son La Phuong To Hieu Duong Pham Van Dong",
+    "result": {
+      "street": "Phạm Văn Đồng",
+      "ward": "Tô Hiệu",
+      "province": "Sơn La"
+    },
+    "meta": {
+      "id": "no_separators-01320",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "P THUẬN HÓA ĐƯỜNG PHAN BỘI CHÂU TP HUẾ",
+    "result": {
+      "street": "Phan Bội Châu",
+      "ward": "Thuận Hóa",
+      "province": "Huế"
+    },
+    "meta": {
+      "id": "no_separators-01323",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Số 2 Nha Trang Khánh Hòa",
+    "result": {
+      "street": "Số 2",
+      "ward": "Nha Trang",
+      "province": "Khánh Hòa"
+    },
+    "meta": {
+      "id": "no_separators-01348",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Ngõ 226 Ngách 69 Đường Nguyễn Viết Xuân Tỉnh Ninh Bình",
+    "result": {
+      "street": "Nguyễn Viết Xuân",
+      "ward": "",
+      "province": "Ninh Bình"
+    },
+    "meta": {
+      "id": "no_separators-01352",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_ward"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "TỈNH HƯNG YÊN ĐƯỜNG NGUYỄN LƯƠNG BẰNG PHƯỜNG SƠN NAM",
+    "result": {
+      "street": "Nguyễn Lương Bằng",
+      "ward": "Sơn Nam",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-01359",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "reorder",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường ngô quyền phường phan thiết tỉnh lâm đồng",
+    "result": {
+      "street": "Ngô Quyền",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-01366",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "5 phố Lê Hồng Phong Thành Sen T.Hà Tĩnh",
+    "result": {
+      "street": "Lê Hồng Phong",
+      "ward": "Thành Sen",
+      "province": "Hà Tĩnh"
+    },
+    "meta": {
+      "id": "no_separators-01374",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Xã Nghĩa Trụ Tỉnh Hưng Yên",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Trụ",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-01382",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "P Ngũ Hành Sơn TP. Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Ngũ Hành Sơn",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-01386",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "448/14 Đường Lê Thiết Hùng Phường Cam Đường",
+    "result": {
+      "street": "Lê Thiết Hùng",
+      "ward": "Cam Đường",
+      "province": ""
+    },
+    "meta": {
+      "id": "no_separators-01392",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_province"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Phường Bình Phước Tỉnh Đồng Nai",
+    "result": {
+      "street": "",
+      "ward": "Bình Phước",
+      "province": "Đồng Nai"
+    },
+    "meta": {
+      "id": "no_separators-01394",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "drop_street",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Số 331 Đặng Thuỳ Trâm P Bạc Liêu Tỉnh Cà Mau",
+    "result": {
+      "street": "Đặng Thuỳ Trâm",
+      "ward": "Bạc Liêu",
+      "province": "Cà Mau"
+    },
+    "meta": {
+      "id": "no_separators-01395",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "33/31 Đường Lê Trọng Tấn Phường Hòa Khánh Thành phố Đà Nẵng",
+    "result": {
+      "street": "Lê Trọng Tấn",
+      "ward": "Hòa Khánh",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-01399",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_full",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Số 151 Cù Chính Lan Trường Vinh Nghệ An",
+    "result": {
+      "street": "Cù Chính Lan",
+      "ward": "Trường Vinh",
+      "province": "Nghệ An"
+    },
+    "meta": {
+      "id": "no_separators-01404",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "P. Hòa Khánh thành phố Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Hòa Khánh",
+      "province": "Đà Nẵng"
+    },
+    "meta": {
+      "id": "no_separators-01425",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "drop_street"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "tinhThanh Hoa phuongHac Thanh So 51 Ngo Thi Nham",
+    "result": {
+      "street": "Ngô Thì Nhậm",
+      "ward": "Hạc Thành",
+      "province": "Thanh Hóa"
+    },
+    "meta": {
+      "id": "no_separators-01444",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "reorder",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "441 bạch thái bưởi phố hiến hưng yên",
+    "result": {
+      "street": "Bạch Thái Bưởi",
+      "ward": "Phố Hiến",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-01451",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "case_lower"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đại lộ Hừng Đông Như Quỳnh Hưng Yên",
+    "result": {
+      "street": "Đại lộ Hừng Đông",
+      "ward": "Như Quỳnh",
+      "province": "Hưng Yên"
+    },
+    "meta": {
+      "id": "no_separators-01453",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "PhuongPhu Loi duong So 2 Tp Ho Chi Minh",
+    "result": {
+      "street": "Số 2",
+      "ward": "Phú Lợi",
+      "province": "Hồ Chí Minh"
+    },
+    "meta": {
+      "id": "no_separators-01454",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random",
+        "no_dots",
+        "reorder",
+        "strip_all_accents"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "đường Số 1 Phú Tân T. Vĩnh Long",
+    "result": {
+      "street": "Số 1",
+      "ward": "Phú Tân",
+      "province": "Vĩnh Long"
+    },
+    "meta": {
+      "id": "no_separators-01463",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "Đào Duy Từ p. Phan Thiết Lâm Đồng",
+    "result": {
+      "street": "Đào Duy Từ",
+      "ward": "Phan Thiết",
+      "province": "Lâm Đồng"
+    },
+    "meta": {
+      "id": "no_separators-01469",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_random"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
+  },
+  {
+    "address": "SỐ 105 LÊ HỮU TRÁC TÂN PHONG LAI CHÂU",
+    "result": {
+      "street": "Lê Hữu Trác",
+      "ward": "Tân Phong",
+      "province": "Lai Châu"
+    },
+    "meta": {
+      "id": "no_separators-01484",
+      "category": "no_separators",
+      "ops": [
+        "no_separators",
+        "prefixes_none",
+        "no_dots",
+        "case_upper"
+      ],
+      "source": "osm",
+      "level": "unambiguous",
+      "profile_min": "public"
+    }
   }
 ]

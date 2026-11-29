@@ -68,11 +68,11 @@ Measured on 28 Nov 2026 on a Mac, with `tools/evaluate.py`, which mirrors the no
 |---|---|---|---|---|
 | Official public test, downloaded by the notebook's own gdown links, **Run all** on `submission/Group_xx/Group_xx.ipynb` | 200 | **10.0** (600/600) | 0.4 ms | 0.1 ms |
 | Updated public test (`new_test_data/test.rar`, 40 new cases), after the 2-letter abbreviation fix of 29 Nov 2026 (before: 9.94, 716/720) | 240 | **10.0** (720/720) | 0.4 ms | 0.07 ms |
-| Generated, `public` lists (32 / 125 / 409) | 7,688 | **10.0** | 0.6 ms | 0.08 ms |
-| Generated, `extended` lists (34 / 340 / 7,398) | 27,953 | **9.98** | 1.7 ms | 0.16 ms |
-| Generated, `full` lists (34 / 2,853 / 7,398), also run through the notebook | 31,697 | **9.98** | 3.9 ms | 0.18 ms |
+| Generated, `public` lists (32 / 125 / 409) | 8,056 | **10.0** | 0.4 ms | 0.09 ms |
+| Generated, `extended` lists (34 / 340 / 7,398) | 29,351 | **9.99** | 1.9 ms | 0.18 ms |
+| Generated, `full` lists (34 / 2,853 / 7,398) | 33,095 | **9.98** | 7.4 ms | 0.21 ms |
 | 36k-street list (real + 29k random distractors) | 10,566 | 9.88 | 3.8 ms | 0.24 ms |
-| `hard.json` (needs order or real-world knowledge, not a target) | 1,482 | 8.69 | 1.4 ms | 0.11 ms |
+| `hard.json` (needs order or real-world knowledge, not a target) | 1,584 | 8.70 | 1.5 ms | 0.14 ms |
 | Python 3.9 without `editdistance` (pure-Python fallback), `full` | 31,697 | 9.98 | 6.1 ms | 0.38 ms |
 
 Limits are max ≤ 100 ms and average ≤ 10 ms, so the margin is ≥ 25× on max and ≥ 40× on average, enough for Colab's slower CPU. `__init__` takes ≤ 0.1 s.
@@ -81,7 +81,7 @@ Limits are max ≤ 100 ms and average ≤ 10 ms, so the margin is ≥ 25× on ma
 
 | 100% | ≥ 99.6% | lower |
 |---|---|---|
-| public_original, clean, house_number, prefix_variants, no_prefix, separators, case, encoding_tone, reorder, missing_parts, glued_words, drop_first_letter, not_in_list, ward_province_all_units, made_up_combo | abbreviation 99.93, no_accent 99.94, combo 99.79, typo_light 99.64 | made_up_names 97.80, typo_heavy 94.17 |
+| public_original, clean, house_number, prefix_variants, no_prefix, separators, case, encoding_tone, reorder, missing_parts, glued_words, drop_first_letter, not_in_list, ward_province_all_units, made_up_combo | abbreviation 99.93, no_accent 99.94, no_separators 99.86, combo 99.79, typo_light 99.64 | made_up_names 97.80, typo_heavy 94.17 |
 
 Every per-field target of `IMPLEMENTATION_PLAN.md` §6 is met on all three profiles (`pytest tests/`: 24 passed). There were 0 exceptions on all files,
 on 300 random-garbage inputs, on 10 kB inputs and on broken lists.

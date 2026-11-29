@@ -20,7 +20,7 @@ def write_list(lst, path):
 
 ORDER = ['clean', 'house_number', 'prefix_variants', 'no_prefix', 'separators', 'case', 'no_accent', 'encoding_tone', 'reorder',
          'missing_parts', 'typo_light', 'typo_heavy', 'abbreviation', 'glued_words', 'drop_first_letter', 'not_in_list', 'combo',
-         'ward_province_all_units', 'made_up_combo', 'made_up_names']
+         'ward_province_all_units', 'made_up_combo', 'made_up_names', 'no_separators']
 main, hard = collections.defaultdict(list), []
 for cat in ORDER:
     for i, x in enumerate(gen[cat]):
@@ -70,7 +70,7 @@ dump(db['heldout'], os.path.join(D, 'db', 'heldout_streets_not_in_list.json'))
 dump(db['selected_wards'], os.path.join(D, 'db', 'street_db_wards.json'))
 # --- generator sources for reproducibility
 td = os.path.join(D, 'tools'); os.makedirs(td, exist_ok=True)
-for f in ('common.py', 'geo.py', 'textutil.py', 'map_wards.py', 'select_wards.py', 'extract_osm.py', 'build_db.py', 'gen_tests.py', 'export.py', 'validate.py'):
+for f in ('common.py', 'geo.py', 'textutil.py', 'map_wards.py', 'select_wards.py', 'extract_osm.py', 'build_db.py', 'gen_tests.py', 'gen_no_separators.py', 'export.py', 'validate.py'):
     if os.path.exists(os.path.join(HERE, f)):
         shutil.copy(os.path.join(HERE, f), os.path.join(td, f))
 stats = {

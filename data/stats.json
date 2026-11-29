@@ -1,6 +1,6 @@
 {
-  "root_test_json": 31697,
-  "hard": 1482,
+  "root_test_json": 33095,
+  "hard": 1584,
   "by_category": {
     "public_original": 200,
     "clean": 999,
@@ -22,16 +22,17 @@
     "combo": 2817,
     "ward_province_all_units": 2844,
     "made_up_combo": 2000,
-    "made_up_names": 2000
+    "made_up_names": 2000,
+    "no_separators": 1398
   },
   "hard_by_level": {
-    "hierarchy": 1054,
-    "order_prior": 428
+    "hierarchy": 1143,
+    "order_prior": 441
   },
   "profile_tests": {
-    "public": 7688,
-    "extended": 27953,
-    "full": 31697
+    "public": 8056,
+    "extended": 29351,
+    "full": 33095
   },
   "lists": {
     "public": {

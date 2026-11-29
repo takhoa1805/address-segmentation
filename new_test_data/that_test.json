@@ -1,0 +1,362 @@
+[
+  {
+    "address": "Đường Phong Bắc 1, Phường Cẩm Lệ, Thành phố Đà Nẵng",
+    "result": {
+      "street": "Phong Bắc 1",
+      "ward": "Cẩm Lệ",
+      "province": "Đà Nẵng"
+    }
+  },
+  {
+    "address": "417/37, Lưu Hữu Phước - Đà Nẵng - phường An Hải",
+    "result": {
+      "street": "Lưu Hữu Phước",
+      "ward": "An Hải",
+      "province": "Đà Nẵng"
+    }
+  },
+  {
+    "address": "P. Tân Hạnh, phố Nguyễn Thượng Mẫn, Tuyên Quang",
+    "result": {
+      "street": "Nguyễn Thượng Mẫn",
+      "ward": "Tân Hạnh",
+      "province": "Tuyên Quang"
+    }
+  },
+  {
+    "address": "P. Thành Sen, tỉnh Hà Tĩnh, Lâm Phước Thọ",
+    "result": {
+      "street": "Lâm Phước Thọ",
+      "ward": "Thành Sen",
+      "province": "Hà Tĩnh"
+    }
+  },
+  {
+    "address": "Thanh Hoá,Nguyễn Văn Cừ - Quang Trung",
+    "result": {
+      "street": "Nguyễn Văn Cừ",
+      "ward": "Quang Trung",
+      "province": "Thanh Hóa"
+    }
+  },
+  {
+    "address": "TỉnhQuảng Trị, Phường Đồng Hới, 125/8/69 Yết Kiêu",
+    "result": {
+      "street": "Yết Kiêu",
+      "ward": "Đồng Hới",
+      "province": "Quảng Trị"
+    }
+  },
+  {
+    "address": "Phường Nghĩa Lộ, Tỉnh Lào Cai",
+    "result": {
+      "street": "",
+      "ward": "Nghĩa Lộ",
+      "province": "Lào Cai"
+    }
+  },
+  {
+    "address": "Đường TôVĩnh Diện, Thanh Hoá",
+    "result": {
+      "street": "Tô Vĩnh Diện",
+      "ward": "",
+      "province": "Thanh Hóa"
+    }
+  },
+  {
+    "address": "327 Lộ 3A, phườngHoà Thành",
+    "result": {
+      "street": "Lộ 3A",
+      "ward": "Hòa Thành",
+      "province": "Tây Ninh"
+    }
+  },
+  {
+    "address": "Phường Lão Oai Bum, Đường Núi Lê 40",
+    "result": {
+      "street": "",
+      "ward": "",
+      "province": ""
+    }
+  },
+  {
+    "address": "",
+    "result": {
+      "street": "",
+      "ward": "",
+      "province": ""
+    }
+  },
+  {
+    "address": "X. D'Ran, TỉnhLâm Đồng",
+    "result": {
+      "street": "",
+      "ward": "D'Ran",
+      "province": "Lâm Đồng"
+    }
+  },
+  {
+    "address": "Phường Bạc Liêu, T Cà Mau, Nguyễn Thông",
+    "result": {
+      "street": "Nguyễn Thông",
+      "ward": "Bạc Liêu",
+      "province": "Cà Mau"
+    }
+  },
+  {
+    "address": "Kiệt 311 Đường Pasteur, P Hải Châu, thành phố Đà Nẵng",
+    "result": {
+      "street": "",
+      "ward": "Hải Châu",
+      "province": "Đà Nẵng"
+    }
+  },
+  {
+    "address": "đường võ văn tần, xã ngũ bát quới, tỉnh đắk lắk",
+    "result": {
+      "street": "Võ Văn Tần",
+      "ward": "",
+      "province": "Đắk Lắk"
+    }
+  },
+  {
+    "address": "hẻm 396/107 đường số 46, p. bình dương, t.lạc châu kim",
+    "result": {
+      "street": "Số 46",
+      "ward": "Bình Dương",
+      "province": ""
+    }
+  },
+  {
+    "address": "466/36 đường Trường Thi 7; Phường Thanh Khê, thành phốĐà Nẵng",
+    "result": {
+      "street": "Trường Thi 7",
+      "ward": "Thanh Khê",
+      "province": "Đà Nẵng"
+    }
+  },
+  {
+    "address": "TỈNH PHÚ THỌ, X BIỆN THƯỢNG, 296 PHỐ CHƠN TÂM 5",
+    "result": {
+      "street": "Chơn Tâm 5",
+      "ward": "Biện Thượng",
+      "province": "Phú Thọ"
+    }
+  },
+  {
+    "address": "Tỉnh Lâm Đồng, Đường Hàn Mặc Tử, Đặc Khu Côn Đảo",
+    "result": {
+      "street": "Hàn Mặc Tử",
+      "ward": "Côn Đảo",
+      "province": "Lâm Đồng"
+    }
+  },
+  {
+    "address": "Đường Thanh Bình, Phường Hố Nai, Tỉnh Đồng Nai",
+    "result": {
+      "street": "Thanh Bình",
+      "ward": "Hố Nai",
+      "province": "Đồng Nai"
+    }
+  },
+  {
+    "address": "duong Duong Bạch Mai P Rach Gia T.An Giang",
+    "result": {
+      "street": "Dương Bạch Mai",
+      "ward": "Rạch Giá",
+      "province": "An Giang"
+    }
+  },
+  {
+    "address": "duong Le Loi Phuong Go Cong T Dong Thap",
+    "result": {
+      "street": "Lê Lợi",
+      "ward": "Gò Công",
+      "province": "Đồng Tháp"
+    }
+  },
+  {
+    "address": "QUOC LỘ 279 BÌNH GIA TỦNH LẠNG SƠN",
+    "result": {
+      "street": "Quốc lộ 279",
+      "ward": "Bình Gia",
+      "province": "Lạng Sơn"
+    }
+  },
+  {
+    "address": "T.Lâm Đồng, Xuân Trường - Đà Lạt",
+    "result": {
+      "street": "",
+      "ward": "Xuân Trường - Đà Lạt",
+      "province": "Lâm Đồng"
+    }
+  },
+  {
+    "address": "Đường B-2; Nam Nha Trang, T Khánh Hoà",
+    "result": {
+      "street": "B-2",
+      "ward": "Nam Nha Trang",
+      "province": "Khánh Hòa"
+    }
+  },
+  {
+    "address": "ĐƯỜNG ĐẶNG TIẾN ĐÔNG, PHƯỜNG LÀOCAI, TỈNH LÀO CAI",
+    "result": {
+      "street": "Đặng Tiến Đông",
+      "ward": "Lào Cai",
+      "province": "Lào Cai"
+    }
+  },
+  {
+    "address": "Đường Hồng hà, Phường Hồng Hà, thành phố Hà Nội",
+    "result": {
+      "street": "Hồng Hà",
+      "ward": "Hồng Hà",
+      "province": "Hà Nội"
+    }
+  },
+  {
+    "address": "264 Phú Lợi, Phú Lợi; Hồ Chí Minh",
+    "result": {
+      "street": "Phú Lợi",
+      "ward": "Phú Lợi",
+      "province": "Hồ Chí Minh"
+    }
+  },
+  {
+    "address": "310/85/26 Đường An Bình 1 - Phường An Tịnh, Tỉnh Tây Ninh",
+    "result": {
+      "street": "An Bình 1",
+      "ward": "An Tịnh",
+      "province": "Tây Ninh"
+    }
+  },
+  {
+    "address": "Hẻm 353/48 Đường Võ Thị Sáu , Phường Ngã Năm, Thành phố Cần Thơ",
+    "result": {
+      "street": "Võ Thị Sáu",
+      "ward": "Ngã Năm",
+      "province": "Cần Thơ"
+    }
+  },
+  {
+    "address": "TP Cần Thơ; 44/95/30 Số 10 - p.Bình Thuỷ",
+    "result": {
+      "street": "Số 10",
+      "ward": "Bình Thủy",
+      "province": "Cần Thơ"
+    }
+  },
+  {
+    "address": "Số 271 đường Trần Xuân Soạn, phường Hàm Rồng, T. Thanh Hoá",
+    "result": {
+      "street": "Trần Xuân Soạn",
+      "ward": "Hàm Rồng",
+      "province": "Thanh Hóa"
+    }
+  },
+  {
+    "address": "Hẻm 355 N12 - Cái Vồn, Vĩnh Long",
+    "result": {
+      "street": "N12",
+      "ward": "Cái Vồn",
+      "province": "Vĩnh Long"
+    }
+  },
+  {
+    "address": "217/13/80 Số 4 - PhườngThanhKhê , thành Phố Đà Nẵng",
+    "result": {
+      "street": "Số 4",
+      "ward": "Thanh Khê",
+      "province": "Đà Nẵng"
+    }
+  },
+  {
+    "address": "Số 315 đường Yẽt Kiêu, P Lào Cai, tỉnh Lào Cai",
+    "result": {
+      "street": "Yẽt Kiêu",
+      "ward": "Lào Cai",
+      "province": "Lào Cai"
+    }
+  },
+  {
+    "address": "ĐÊ VÀNG, PHƯỜNG VIỆT HƯNG, TP.HN",
+    "result": {
+      "street": "Đê Vàng",
+      "ward": "Việt Hưng",
+      "province": "Hà Nội"
+    }
+  },
+  {
+    "address": "6 L.T.H.G; P. Móng Cái 1 - tỉnh Quảng Ninh",
+    "result": {
+      "street": "Lê Thị Hồng Gấm",
+      "ward": "Móng Cái 1",
+      "province": "Quảng Ninh"
+    }
+  },
+  {
+    "address": "Đường Ng.Thái Học,P.Ayun Pa, Gia Lai",
+    "result": {
+      "street": "Nguyễn Thái Học",
+      "ward": "Ayun Pa",
+      "province": "Gia Lai"
+    }
+  },
+  {
+    "address": "Đường LTT, Phường Bến Nghé, TP.HCM",
+    "result": {
+      "street": "Lê Trọng Tấn",
+      "ward": "Bến Nghé",
+      "province": "Hồ Chí Minh"
+    }
+  },
+  {
+    "address": "164/34/61 ặng Thai Mai, P. Long Xuyên, tỉnh An Giang",
+    "result": {
+      "street": "Đặng Thai Mai",
+      "ward": "Long Xuyên",
+      "province": "An Giang"
+    }
+  },
+  {
+    "address": "số 237 guyễn shịmmmMin Khai, P. Bắc Giang, tỉnh Bắc Ninh",
+    "result": {
+      "street": "Nguyễn Thị Minh Khai",
+      "ward": "Bắc Giang",
+      "province": "Bắc Ninh"
+    }
+  },
+  {
+    "address": "228 đường Trần Trùng Quang, p. Tân Mai, T.Nghệ Ari",
+    "result": {
+      "street": "Trần Trùng Quang",
+      "ward": "Tân Mai",
+      "province": "Nghệ An"
+    }
+  },
+  {
+    "address": "Đường D3-9Z, Phường Bến Nghé, TP.HCM",
+    "result": {
+      "street": "D3-92",
+      "ward": "Bến Nghé",
+      "province": "Hồ Chí Minh"
+    }
+  },
+  {
+    "address": " ,; ",
+    "result": {
+      "street": "",
+      "ward": "",
+      "province": ""
+    }
+  },
+  {
+    "address": "lkdlKvlkshefz-LKAhf caksfhe sclkaqf cLASflgh ; CLKhfwe LdkcLKcnaekgh SLkcejgh Csnsklfhe fskcafhwe jasclwk,  xQ7mLp2ZrN8vKa4YtW1cDs9JhF5uBg3PeRx6MnT0qVz8CyL2kHa7UwE4iOp9SdG1fXj5NrT8bQm2ZvK6yLc3HpW0aDs7FgR4tJn9UxE1oPi5MbV8qCy2Lk7Ha3ZwF0rTd6NpQ9xVm4Ks1Yc8Lg2Hb5Uw7Ea0Oj3Pt9Dn6Rq1Xv4Mz8Ky2Lc5Hg7Wa0Sd3Fj9Up1Te4Bn8Qr2Xm6Kv5Yz0Ch7Ls3Pd8 xQ7mLp2ZrN8vKa4YtW1cDs9JhF5uBg3PeRx6MnT0qVz8CyL2kHa7UwE4iOp9SdG1fXj5NrT8bQm2ZvK6yLc3HpW0aDs7FgR4tJn9UxE1oPi5MbV8qCy2Lk7Ha3ZwF0rTd6NpQ9xVm4Ks1Yc8Lg2Hb5Uw7Ea0Oj3Pt9Dn6Rq1Xv4Mz8Ky2Lc5Hg7Wa0Sd3Fj9Up1Te4Bn8Qr2Xm6Kv5Yz0Ch7Ls3Pd8xQ7mLp2ZrN8vKa4YtW1cDs9JhF5uBg3PeRx6MnT0qVz8CyL2kHa7UwE4iOp9SdG1fXj5NrT8bQm2ZvK6yLc3HpW0aDs7FgR4tJn9UxE1oPi5MbV8qCy2Lk7Ha3ZwF0rTd6NpQ9xVm4Ks1Yc8Lg2Hb5Uw7Ea0Oj3Pt9Dn6Rq1Xv4Mz8Ky2Lc5Hg7Wa0Sd3Fj9Up1Te4Bn8Qr2Xm6Kv5Yz0Ch7Ls3Pd8",
+    "result": {
+      "street": "",
+      "ward": "",
+      "province": ""
+    }
+  }
+]
