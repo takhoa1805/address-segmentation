@@ -1,5 +1,9 @@
 # Address Segmentation v2: our approach
 
+**Visual walkthrough:** [How the address solver reads an address](https://claude.ai/artifact/91GpqGFdUsy9zTxYU1euu7)
+shows diagrams of the pipeline, scoring, decoding and fuzzy search, plus a step-by-step trace of five real addresses
+(local copy: `docs/algorithm_explainer.html`).
+
 ## Problem
 Split one noisy Vietnamese address (typos, missing accents, abbreviations, random order, missing parts) into **street, ward and
 province**. Each answer must be an exact string from the given lists, or `""`. Each `process()` call must take **≤ 0.1 s at most and
@@ -19,7 +23,7 @@ province**. Each answer must be an exact string from the given lists, or `""`. E
 
 **Index (built once in `__init__`, which is untimed).** Every list name is stored in hash maps under several keys: with accents
 (tone-placement-insensitive, so `hoà` = `hòa`), without accents, glued without spaces, and a few aliases (`hcm`, `tphcm`, `hn`, `ql 4d`,
-`3/2`). An initials index (`ntmk`, `cmt8`) serves abbreviations, and a character-bigram inverted index per level serves typos.
+`3/2`, and `TP.ĐN` / `TP.CT` / `TP.HP`, since only the 6 centrally-run cities can follow "TP"). An initials index (`ntmk`, `cmt8`) serves abbreviations, and a character-bigram inverted index per level serves typos.
 
 **Search, as a cascade ordered by trustworthiness, then cost:**
 
@@ -27,7 +31,7 @@ province**. Each answer must be an exact string from the given lists, or `""`. E
 |---|---|---|
 | L0 | exact hash with accents, over every word span | O(1) per span |
 | L1 | exact hash without accents, glued words, glued prefixes (`PhườngHòa`, `thành phốđà`) | O(1) per span |
-| L2 | initials / partial abbreviations (`NTMK`, `N.T.M.Khai`, `Ng. Văn Linh`, `Nguyễn T. M. Khai`), verified word by word, unique only | O(1) + small group |
+| L2 | initials / partial abbreviations (`NTMK`, `N.T.M.Khai`, `Ng. Văn Linh`, `Nguyễn T. M. Khai`), verified word by word, unique only. Bare 2-letter initials (`P.NK`) only right after a prefix of the same level | O(1) + small group |
 | L3 | bigram top-25 retrieval + `editdistance` verification, only on text the exact levels left unexplained | ~0.1–1 ms |
 
 L0–L2 always run. L3 runs only for unexplained regions and only before a **40 ms internal deadline**. A fuzzy match is accepted on three tiers:
@@ -63,6 +67,7 @@ Measured on 28 Nov 2026 on a Mac, with `tools/evaluate.py`, which mirrors the no
 | Test set | Cases | Score / 10 | Max time | Avg time |
 |---|---|---|---|---|
 | Official public test, downloaded by the notebook's own gdown links, **Run all** on `submission/Group_xx/Group_xx.ipynb` | 200 | **10.0** (600/600) | 0.4 ms | 0.1 ms |
+| Updated public test (`new_test_data/test.rar`, 40 new cases), after the 2-letter abbreviation fix of 29 Nov 2026 (before: 9.94, 716/720) | 240 | **10.0** (720/720) | 0.4 ms | 0.07 ms |
 | Generated, `public` lists (32 / 125 / 409) | 7,688 | **10.0** | 0.6 ms | 0.08 ms |
 | Generated, `extended` lists (34 / 340 / 7,398) | 27,953 | **9.98** | 1.7 ms | 0.16 ms |
 | Generated, `full` lists (34 / 2,853 / 7,398), also run through the notebook | 31,697 | **9.98** | 3.9 ms | 0.18 ms |

@@ -121,6 +121,9 @@ class Solution:
     CITY_ALIASES = {
         'ho chi minh': ('hcm', 'tphcm', 'hcmc', 'tphcmc', 'sai gon', 'saigon', 'tp hcm'),
         'ha noi': ('hn', 'tphn', 'tp hn'),
+        'da nang': ('tpdn', 'tp dn'),
+        'can tho': ('tpct', 'tp ct'),
+        'hai phong': ('tphp', 'tp hp'),
     }
 
     Entry = namedtuple('Entry', 'level name accented plain glued has_dash')
@@ -604,15 +607,19 @@ class Solution:
             abbreviated = self._count_abbreviated(pieces, from_prefix, self.entries[entry].plain)
             if abbreviated:
                 matches_by_level.setdefault(self.entries[entry].level, []).append((entry, abbreviated))
-        for matches in matches_by_level.values():
+        for level, matches in matches_by_level.items():
             if len(matches) != 1:
                 continue
             entry, abbreviated = matches[0]
-            if abbreviated == len(pieces) and len(pieces) < 3:
+            if abbreviated == len(pieces) and len(pieces) < 3 and not self._is_announced(a, start, level):
                 continue
             starts_with_prefix = a.role[start] == self.PREFIX
             quality = self.QUALITY_ABBREVIATION_STARTING_WITH_PREFIX if starts_with_prefix else self.QUALITY_ABBREVIATION
             offer(start, end, entry, quality, 'abbr')
+
+    def _is_announced(self, a, i, level):
+        hint = self._hint_before(a, i)
+        return hint is not None and hint[1] and hint[0] == level
 
     def _abbreviation_pieces(self, word):
         if word in self.CONSONANT_CLUSTERS:
