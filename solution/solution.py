@@ -1,108 +1,235 @@
-# ---- imports (the notebook's imports cell holds exactly these lines) ----
 import gc
 import re
 import time
 import unicodedata
-from collections import defaultdict
+from collections import defaultdict, namedtuple
 
 try:
     import editdistance
-except ImportError:  # the class falls back to a pure-Python Levenshtein
+except ImportError:
     editdistance = None
-# ---- end imports ----
 
 
 class Solution:
-    """Vietnamese address segmentation (street, ward, province) by hashing, abbreviation matching,
-    time-boxed fuzzy search and a joint decoder. No machine learning.
-    """
+    """Split a noisy Vietnamese address into street, ward and province names taken from the given lists."""
 
-    # ------------------------------------------------------------------ configuration
-    TIME_BUDGET = 0.040          # internal deadline per process() call (Colab limit is 0.1 s)
-    MAX_CHARS = 250              # input is truncated to bound the worst case
-    MAX_TOKENS = 40
-    MAX_SPAN_CAP = 8             # longest span (in tokens) tried for exact keys
-    TOPK = 10                    # candidates kept per level for the decoder
-    FUZZY_TOPK = 25              # n-gram candidates verified by edit distance
-    POSTING_CAP = 2500           # bigram postings longer than this are skipped
+    STREET, WARD, PROVINCE = 0, 1, 2
+    LEVELS = (STREET, WARD, PROVINCE)
+    LEVEL_NAMES = ('street', 'ward', 'province')
+    NAME, PREFIX, NUMBER = 'name', 'prefix', 'number'
 
-    S, W, P = 0, 1, 2            # level ids: street, ward, province
-    OUT_KEYS = ('street', 'ward', 'province')
+    TIME_BUDGET_SECONDS = 0.040
+    MAX_INPUT_CHARS = 250
+    MAX_INPUT_WORDS = 40
+    MAX_NAME_WORDS = 8
+    MAX_ABBREVIATION_WORDS = 6
+    MAX_FUZZY_REGION_WORDS = 10
+    MIN_FUZZY_CHARS = 4
+    CANDIDATES_PER_LEVEL = 10
+    FUZZY_CANDIDATES = 25
+    MAX_POSTING_LENGTH = 2500
+    MAX_LENGTH_DIFFERENCE = 0.6
+    WORD_CACHE_LIMIT = 300000
 
-    Q_ACCENT = 1.00              # candidate quality per source
-    Q_STRONG = 0.95              # below this a candidate is 'weak': its region must be fully explained
-    Q_PLAIN = 0.96
-    Q_PLAIN_CONFLICT = 0.80      # plain match although the written accents disagree
-    Q_GLUED = 0.92
-    Q_ALIAS = 0.95
-    Q_ABBR = 0.85
-    Q_ABBR_PFX = 0.70            # abbreviation whose first letter is also a prefix word (P, T, X, Đ)
-    Q_SPLIT = 0.93               # glued prefix split ("phườnghòa cường")
+    QUALITY_ACCENTED = 1.00
+    QUALITY_PLAIN = 0.96
+    QUALITY_ALIAS = 0.95
+    QUALITY_STRONG = 0.95
+    QUALITY_SPLIT_PREFIX = 0.93
+    QUALITY_SPLIT_PLAIN_PENALTY = 0.02
+    QUALITY_SPLIT_GLUED = QUALITY_SPLIT_PREFIX - 0.05
+    QUALITY_GLUED = 0.92
+    QUALITY_ABBREVIATION = 0.85
+    QUALITY_ACCENT_CONFLICT = 0.80
+    QUALITY_SINGLE_WORD_ACCENT_CONFLICT = QUALITY_ACCENT_CONFLICT - 0.1
+    QUALITY_ABBREVIATION_STARTING_WITH_PREFIX = 0.70
+    QUALITY_PREFIX_ACCENT_CONFLICT = 0.6
+    FUZZY_QUALITY_BASE = 0.40
+    FUZZY_QUALITY_PER_SIMILARITY = 0.45
 
-    HINT_BONUS = 0.60            # span right after a matching prefix word
-    HINT_PENALTY = 0.90          # span right after a prefix word of another level
-    NUM_HINT = 0.25              # span right after a house number -> street
-    POS_WEIGHT = 0.10            # weak position prior
-    ORDER_BONUS = 0.08           # street < ward < province
+    PREFIX_MATCH_BONUS = 0.60
+    PREFIX_MISMATCH_PENALTY = 0.90
+    AFTER_HOUSE_NUMBER_BONUS = 0.25
+    POSITION_WEIGHT = 0.10
+    ORDER_BONUS = 0.08
+    SCORE_EPSILON = 1e-9
 
-    FZ_STRONG = 0.82             # fuzzy acceptance tier 1: strong similarity, small margin, no context needed
-    FZ_STRONG_MARGIN = 0.03
-    FZ_MID = 0.70                # tier 2: context (matching prefix or empty slot) + some margin
-    FZ_MID_MARGIN = 0.04
-    FZ_MIN = 0.62                # tier 3: context + clear margin over the runner-up
-    FZ_MARGIN = 0.10             # (thresholds chosen by grid search on the generated categories)
-    FZ_Q_BASE = 0.40             # fuzzy candidate quality = base + scale * similarity (always below a verified abbreviation)
-    FZ_Q_SCALE = 0.45
+    FUZZY_ACCEPTANCE_TIERS = (
+        (0.82, 0.03, False),
+        (0.70, 0.04, True),
+        (0.62, 0.10, True),
+    )
 
-    _TONES = {'̀': 'f', '́': 's', '̉': 'r', '̃': 'x', '̣': 'j'}
-    _VOWELS = set('aeiouy')
-    _CLUSTERS = {'ng', 'th', 'tr', 'nh', 'ch', 'gi', 'ph', 'kh', 'qu'}
-    _TOKEN_RE = re.compile(r'\d+[^\W\d_]*(?:/\d+[^\W\d_]*)+|[^\W_]+|[,;|()\[\]{}¦]')
-    _SOFT_SEP_RE = re.compile(r'\s+[-–—]+\s+')
-    _NUM_RE = re.compile(r'\d+[a-z]*(?:/\d+[a-z]*)*|k\d+[a-z]*')
-    _HARD = set(',;|()[]{}')
-    _SOFT = '¦'
+    WORD_PATTERN = re.compile(r'\d+[^\W\d_]*(?:/\d+[^\W\d_]*)+|[^\W_]+|[,;|()\[\]{}¦]')
+    DASH_SEPARATOR = re.compile(r'\s+[-–—]+\s+')
+    HOUSE_NUMBER = re.compile(r'\d+[a-z]*(?:/\d+[a-z]*)*|k\d+[a-z]*')
+    HARD_SEPARATORS = set(',;|()[]{}')
+    SOFT_SEPARATOR = '¦'
+    TONE_LETTERS = {'̀': 'f', '́': 's', '̉': 'r', '̃': 'x', '̣': 'j'}
+    VOWELS = set('aeiouy')
+    CONSONANT_CLUSTERS = {'ng', 'th', 'tr', 'nh', 'ch', 'gi', 'ph', 'kh', 'qu'}
 
-    # prefix words: plain form -> (level, accented forms that count when the token carries accents)
-    _PFX1 = {
-        'tinh': (2, ('tinhr',)), 'tp': (2, ('tp',)), 't': (2, ('t',)),
-        'phuong': (1, ('phươngf',)), 'p': (1, ('p',)), 'xa': (1, ('xax',)), 'x': (1, ('x',)),
-        'duong': (0, ('đươngf',)), 'd': (0, ('đ',)), 'pho': (0, ('phôs',)), 'ngo': (0, ('ngox',)),
-        'ngach': (0, ('ngachs',)), 'hem': (0, ('hemr',)), 'kiet': (0, ('kiêtj',)),
+    PREFIX_WORDS = {
+        'tỉnh': PROVINCE, 'tp': PROVINCE, 't': PROVINCE,
+        'phường': WARD, 'p': WARD, 'xã': WARD, 'x': WARD,
+        'đường': STREET, 'đ': STREET, 'phố': STREET, 'ngõ': STREET, 'ngách': STREET, 'hẻm': STREET, 'kiệt': STREET,
     }
-    _PFX2 = {('thanh', 'pho'): 2, ('thu', 'do'): 2, ('dac', 'khu'): 1}
-    _ALLEY = {'ngo', 'ngach', 'hem', 'kiet', 'k', 'so'}
-    _GLUE_PFX = (('thanhpho', 2), ('phuong', 1), ('dackhu', 1), ('tinh', 2), ('duong', 0), ('tp', 2), ('xa', 1),
-                 ('p', 1), ('t', 2), ('x', 1), ('d', 0))
-    _ALIASES = {'ho chi minh': ('hcm', 'tphcm', 'hcmc', 'tphcmc', 'sai gon', 'saigon', 'tp hcm'),
-                'ha noi': ('hn', 'tphn', 'tp hn')}
+    TWO_WORD_PREFIXES = {('thanh', 'pho'): PROVINCE, ('thu', 'do'): PROVINCE, ('dac', 'khu'): WARD}
+    GLUED_PREFIXES = (
+        ('thanhpho', PROVINCE), ('phuong', WARD), ('dackhu', WARD), ('tinh', PROVINCE), ('duong', STREET),
+        ('tp', PROVINCE), ('xa', WARD), ('p', WARD), ('t', PROVINCE), ('x', WARD), ('d', STREET),
+    )
+    WORDS_BEFORE_HOUSE_NUMBER = {'ngo', 'ngach', 'hem', 'kiet', 'k', 'so'}
+    ALLEY_WORDS = ('ngo', 'ngach', 'hem', 'kiet')
+    CITY_ALIASES = {
+        'ho chi minh': ('hcm', 'tphcm', 'hcmc', 'tphcmc', 'sai gon', 'saigon', 'tp hcm'),
+        'ha noi': ('hn', 'tphn', 'tp hn'),
+    }
 
-    # ------------------------------------------------------------------ construction
+    Entry = namedtuple('Entry', 'level name accented plain glued has_dash')
+    Candidate = namedtuple('Candidate', 'start end level entry quality source forced_hint')
+
+    class Address:
+        __slots__ = ('lower', 'accented', 'plain', 'segment', 'part', 'role', 'prefix_level',
+                     'glued_prefix', 'regions', 'region_of')
+
+        def __init__(self):
+            self.lower, self.accented, self.plain, self.segment, self.part = [], [], [], [], []
+
+        def __len__(self):
+            return len(self.plain)
+
+        def same_segment(self, i, j):
+            return self.segment[i] == self.segment[j]
+
+        def same_part(self, i, j):
+            return self.segment[i] == self.segment[j] and self.part[i] == self.part[j]
+
     def __init__(self, list_province, list_ward, list_street):
         self.list_province = list_province
         self.list_ward = list_ward
         self.list_street = list_street
-        self._tok_cache = {}
-        self._ed = editdistance.eval if editdistance is not None else self._levenshtein
-        self.ents = []                       # (level, canonical, acc_tokens, plain_tokens)
-        self.dashed = []                     # entry name contains a dash (may span a " - " separator)
-        self.keys = {'acc': {}, 'plain': {}, 'glued': {}, 'alias': {}}
-        self.initials = defaultdict(list)    # signature -> [eid]
-        self.vocab = set()                   # plain tokens of all entries
-        self.max_span = 1
-        for level, lst in ((self.S, list_street), (self.W, list_ward), (self.P, list_province)):
-            seen = set()
-            for raw in (lst or []):
-                if not isinstance(raw, str):
-                    continue
-                name = unicodedata.normalize('NFC', raw).strip()
-                if not name or name in seen:
-                    continue
+        self._word_cache = {}
+        self._edit_distance = editdistance.eval if editdistance is not None else self._levenshtein
+        self._prefix_words = self._build_prefix_lookup()
+        self.entries = []
+        self.keys = {'accented': {}, 'plain': {}, 'glued': {}, 'alias': {}}
+        self.entries_by_initials = defaultdict(list)
+        self.vocabulary = set()
+        self.longest_name = 1
+        for level, names in ((self.STREET, list_street), (self.WARD, list_ward), (self.PROVINCE, list_province)):
+            for name in self._clean_names(names):
+                self._index_entry(level, name)
+        self._index_city_aliases()
+        self._index_bigrams()
+        self._warm_up()
+
+    def process(self, s: str):
+        try:
+            return self._segment(s)
+        except Exception:
+            return self._empty_result()
+
+    def debug(self, s):
+        address = self._parse(s)
+        exact = self._exact_candidates(address)
+        chosen = self._decode(address, exact)
+        fuzzy = self._fuzzy_candidates(address, chosen, time.perf_counter() + 1.0)
+
+        def describe(c):
+            return {'span': ' '.join(address.accented[c.start:c.end]), 'level': self.LEVEL_NAMES[c.level],
+                    'entity': self.entries[c.entry].name, 'q': round(c.quality, 3), 'src': c.source,
+                    'score': round(self._score(address, c), 3)}
+        return {'tokens': list(zip(address.plain, address.role, address.prefix_level)),
+                'exact': sorted((describe(c) for c in exact), key=lambda d: -d['score'])[:15],
+                'chosen_exact': [describe(c) if c else None for c in chosen],
+                'fuzzy': [describe(c) for c in fuzzy]}
+
+    def _segment(self, text):
+        deadline = time.perf_counter() + self.TIME_BUDGET_SECONDS
+        if not isinstance(text, str) or not text.strip():
+            return self._empty_result()
+        address = self._parse(text)
+        exact = self._exact_candidates(address)
+        chosen = self._decode(address, exact)
+        if time.perf_counter() < deadline:
+            fuzzy = self._fuzzy_candidates(address, chosen, deadline)
+            if fuzzy:
+                chosen = self._decode(address, exact + fuzzy)
+        result = self._empty_result()
+        for candidate in chosen:
+            if candidate:
+                result[self.LEVEL_NAMES[candidate.level]] = self.entries[candidate.entry].name
+        return result
+
+    @staticmethod
+    def _empty_result():
+        return {'province': '', 'ward': '', 'street': ''}
+
+    def _build_prefix_lookup(self):
+        lookup = {}
+        for word, level in self.PREFIX_WORDS.items():
+            accented, plain = self._normalize_word(word)
+            lookup[plain] = (level, accented)
+        return lookup
+
+    @staticmethod
+    def _clean_names(names):
+        seen = set()
+        for raw in names or []:
+            if not isinstance(raw, str):
+                continue
+            name = unicodedata.normalize('NFC', raw).strip()
+            if name and name not in seen:
                 seen.add(name)
-                self._add_entity(level, name)
-        self._build_aliases()
-        self._build_fuzzy()
-        try:                                 # warm-up (regex, caches), then keep GC pauses out of timed calls
+                yield name
+
+    def _index_entry(self, level, name):
+        words = [token for token in self._tokenize(name) if token[0] == 'word']
+        if not words:
+            return
+        accented = [token[2] for token in words]
+        plain = [token[3] for token in words]
+        entry = len(self.entries)
+        self.entries.append(self.Entry(level, name, accented, plain, ''.join(plain), '-' in name or '–' in name))
+        self.longest_name = min(self.MAX_NAME_WORDS, max(self.longest_name, len(plain)))
+        self._add_key('accented', ' '.join(accented), entry)
+        self._add_key('plain', ' '.join(plain), entry)
+        self._add_key('glued', ''.join(plain), entry)
+        self.vocabulary.update(plain)
+        if len(plain) >= 2:
+            self.entries_by_initials[self._initials(plain)].append(entry)
+        if len(plain) >= 3 and plain[0] == 'quoc' and plain[1] == 'lo':
+            self._add_key('alias', 'ql ' + ' '.join(plain[2:]), entry)
+            self._add_key('alias', 'ql' + ''.join(plain[2:]), entry)
+        if len(plain) == 3 and plain[1] == 'thang' and plain[0].isdigit() and plain[2].isdigit():
+            self._add_key('alias', plain[0] + '/' + plain[2], entry)
+
+    def _add_key(self, kind, key, entry):
+        entries = self.keys[kind].setdefault(key, [])
+        if entry not in entries:
+            entries.append(entry)
+
+    def _index_city_aliases(self):
+        for city, aliases in self.CITY_ALIASES.items():
+            for entry in self.keys['plain'].get(city, []):
+                if self.entries[entry].level == self.PROVINCE:
+                    for alias in aliases:
+                        self._add_key('alias', alias, entry)
+
+    def _index_bigrams(self):
+        self.entries_by_level = {level: [i for i, e in enumerate(self.entries) if e.level == level] for level in self.LEVELS}
+        self.bigram_postings = {level: defaultdict(list) for level in self.LEVELS}
+        self.bigram_counts = []
+        for entry, e in enumerate(self.entries):
+            bigrams = self._bigrams(e.glued)
+            self.bigram_counts.append(len(bigrams))
+            postings = self.bigram_postings[e.level]
+            for bigram in bigrams:
+                postings[bigram].append(entry)
+
+    def _warm_up(self):
+        try:
             self.process('Số 1 Đường Lê Lợi, Phường Bến Thành, Thành phố Hồ Chí Minh')
         except Exception:
             pass
@@ -112,116 +239,67 @@ class Solution:
         except Exception:
             pass
 
-    def _add_entity(self, level, name):
-        toks = self._tokenize(name)
-        words = [t for t in toks if t[0] == 'w']
-        if not words:
-            return
-        acc = [t[2] for t in words]
-        pln = [t[3] for t in words]
-        eid = len(self.ents)
-        self.ents.append((level, name, acc, pln))
-        self.dashed.append('-' in name or '\u2013' in name)
-        self.max_span = min(self.MAX_SPAN_CAP, max(self.max_span, len(pln)))
-        self._put('acc', ' '.join(acc), eid)
-        self._put('plain', ' '.join(pln), eid)
-        self._put('glued', ''.join(pln), eid)
-        for t in pln:
-            self.vocab.add(t)
-        if len(pln) >= 2:
-            self.initials[self._signature(pln)].append(eid)
-        # "Quốc Lộ 4D" also as "QL 4D" / "QL4D"
-        if len(pln) >= 3 and pln[0] == 'quoc' and pln[1] == 'lo':
-            self._put('alias', 'ql ' + ' '.join(pln[2:]), eid)
-            self._put('alias', 'ql' + ''.join(pln[2:]), eid)
-        # "3 Tháng 2" also as "3/2"
-        if len(pln) == 3 and pln[1] == 'thang' and pln[0].isdigit() and pln[2].isdigit():
-            self._put('alias', pln[0] + '/' + pln[2], eid)
-
-    def _put(self, kind, key, eid):
-        lst = self.keys[kind].setdefault(key, [])
-        if eid not in lst:
-            lst.append(eid)
-
-    def _build_aliases(self):
-        for target, aliases in self._ALIASES.items():
-            for eid in self.keys['plain'].get(target, []):
-                if self.ents[eid][0] != self.P:
-                    continue
-                for a in aliases:
-                    self._put('alias', a, eid)
-
-    def _build_fuzzy(self):
-        self.glued_of = [''.join(e[3]) for e in self.ents]
-        self.by_level = {lv: [i for i, e in enumerate(self.ents) if e[0] == lv] for lv in (self.S, self.W, self.P)}
-        self.postings = {lv: defaultdict(list) for lv in (self.S, self.W, self.P)}
-        self.ngram_n = [0] * len(self.ents)
-        for eid, g in enumerate(self.glued_of):
-            grams = self._bigrams(g)
-            self.ngram_n[eid] = len(grams)
-            post = self.postings[self.ents[eid][0]]
-            for gr in grams:
-                post[gr].append(eid)
-
-    # ------------------------------------------------------------------ text utilities
     @staticmethod
-    def _bigrams(g):
-        s = '^' + g + '$'
-        return {s[i:i + 2] for i in range(len(s) - 1)}
+    def _bigrams(text):
+        padded = '^' + text + '$'
+        return {padded[i:i + 2] for i in range(len(padded) - 1)}
 
-    def _norm_token(self, low):
-        """lowercase NFC token -> (accent key with tone letter, plain form)."""
-        r = self._tok_cache.get(low)
-        if r is not None:
-            return r
-        d = unicodedata.normalize('NFD', low)
+    @staticmethod
+    def _initials(pieces):
+        return ''.join(piece if piece.isdigit() else piece[0] for piece in pieces)
+
+    def _has_vowel(self, text):
+        return bool(set(text) & self.VOWELS)
+
+    def _normalize_word(self, lower_word):
+        cached = self._word_cache.get(lower_word)
+        if cached is not None:
+            return cached
         tone = ''
-        base = []
-        plain = []
-        for ch in d:
-            if ch in self._TONES:
-                tone = self._TONES[ch]
+        base, plain = [], []
+        for char in unicodedata.normalize('NFD', lower_word):
+            if char in self.TONE_LETTERS:
+                tone = self.TONE_LETTERS[char]
                 continue
-            base.append(ch)
-            if not unicodedata.combining(ch):
-                plain.append(ch)
-        acc = unicodedata.normalize('NFC', ''.join(base)) + tone
-        pln = ''.join(plain).replace('đ', 'd')
-        r = (acc, pln)
-        if len(self._tok_cache) > 300000:
-            self._tok_cache.clear()
-        self._tok_cache[low] = r
-        return r
+            base.append(char)
+            if not unicodedata.combining(char):
+                plain.append(char)
+        normalized = (unicodedata.normalize('NFC', ''.join(base)) + tone, ''.join(plain).replace('đ', 'd'))
+        if len(self._word_cache) > self.WORD_CACHE_LIMIT:
+            self._word_cache.clear()
+        self._word_cache[lower_word] = normalized
+        return normalized
 
     @staticmethod
-    def _camel_split(s):
-        out = []
-        n = len(s)
-        for k, ch in enumerate(s):
-            if k and ch.isupper():
-                prev = s[k - 1]
-                if prev.islower() or (prev.isupper() and prev != ch and k + 1 < n and s[k + 1].islower()):
-                    out.append(' ')
-            out.append(ch)
-        return ''.join(out)
+    def _split_camel_case(text):
+        chars = []
+        for k, char in enumerate(text):
+            if k and char.isupper():
+                previous = text[k - 1]
+                starts_word_after_lower = previous.islower()
+                starts_word_after_acronym = (previous.isupper() and previous != char
+                                             and k + 1 < len(text) and text[k + 1].islower())
+                if starts_word_after_lower or starts_word_after_acronym:
+                    chars.append(' ')
+            chars.append(char)
+        return ''.join(chars)
 
-    def _tokenize(self, s):
-        """-> list of ('w', original_lower, acc, plain) word tokens and ('h',)/('s',) separators."""
-        s = unicodedata.normalize('NFC', s)
-        s = self._SOFT_SEP_RE.sub(' ¦ ', s)
-        s = self._camel_split(s)
-        out = []
-        for m in self._TOKEN_RE.finditer(s):
-            t = m.group(0)
-            if t in self._HARD:
-                out.append(('h',))
-            elif t == self._SOFT:
-                out.append(('s',))
+    def _tokenize(self, text):
+        text = unicodedata.normalize('NFC', text)
+        text = self.DASH_SEPARATOR.sub(' ' + self.SOFT_SEPARATOR + ' ', text)
+        text = self._split_camel_case(text)
+        tokens = []
+        for match in self.WORD_PATTERN.finditer(text):
+            token = match.group(0)
+            if token in self.HARD_SEPARATORS:
+                tokens.append(('hard',))
+            elif token == self.SOFT_SEPARATOR:
+                tokens.append(('soft',))
             else:
-                low = t.lower()
-                acc, pln = self._norm_token(low)
-                out.append(('w', low, acc, pln))
-        return out
+                lower = token.lower()
+                accented, plain = self._normalize_word(lower)
+                tokens.append(('word', lower, accented, plain))
+        return tokens
 
     @staticmethod
     def _levenshtein(a, b):
@@ -229,470 +307,480 @@ class Solution:
             return 0
         if len(a) < len(b):
             a, b = b, a
-        prev = list(range(len(b) + 1))
-        for i, ca in enumerate(a, 1):
-            cur = [i]
-            for j, cb in enumerate(b, 1):
-                cur.append(min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (ca != cb)))
-            prev = cur
-        return prev[-1]
+        previous = list(range(len(b) + 1))
+        for i, char_a in enumerate(a, 1):
+            current = [i]
+            for j, char_b in enumerate(b, 1):
+                current.append(min(previous[j] + 1, current[j - 1] + 1, previous[j - 1] + (char_a != char_b)))
+            previous = current
+        return previous[-1]
 
-    def _signature(self, pieces):
-        return ''.join(p if p.isdigit() else p[0] for p in pieces)
+    def _parse(self, text):
+        address = self._read_words(text[:self.MAX_INPUT_CHARS])
+        n = len(address)
+        address.role = [self.NAME] * n
+        address.prefix_level = [None] * n
+        address.glued_prefix = [None] * n
+        self._tag_prefixes(address)
+        self._tag_house_numbers(address)
+        self._find_glued_prefixes(address)
+        address.regions = self._find_regions(address)
+        address.region_of = [None] * n
+        for region, (start, end) in enumerate(address.regions):
+            for k in range(start, end):
+                address.region_of[k] = region
+        return address
 
-    # ------------------------------------------------------------------ preprocessing of one address
-    def _prepare(self, s):
-        s = s[:self.MAX_CHARS]
-        raw = self._tokenize(s)
-        acc, pln, seg, soft, low = [], [], [], [], []
-        hseg = sseg = 0
-        for t in raw:
-            if t[0] == 'h':
-                hseg += 1; sseg += 1
-                continue
-            if t[0] == 's':
-                sseg += 1
-                continue
-            if len(acc) >= self.MAX_TOKENS:
+    def _read_words(self, text):
+        address = self.Address()
+        segment = part = 0
+        for token in self._tokenize(text):
+            if token[0] == 'hard':
+                segment += 1
+                part += 1
+            elif token[0] == 'soft':
+                part += 1
+            elif len(address) >= self.MAX_INPUT_WORDS:
                 break
-            acc.append(t[2]); pln.append(t[3]); seg.append(hseg); soft.append(sseg); low.append(t[1])
-        n = len(pln)
-        kind = ['name'] * n                  # 'name' | 'pfx' | 'num'
-        hint = [None] * n                    # level of a prefix token
-        # multi-word prefixes
+            else:
+                address.lower.append(token[1])
+                address.accented.append(token[2])
+                address.plain.append(token[3])
+                address.segment.append(segment)
+                address.part.append(part)
+        return address
+
+    def _tag_prefixes(self, a):
+        n = len(a)
         for i in range(n - 1):
-            lv = self._PFX2.get((pln[i], pln[i + 1]))
-            if lv is not None and seg[i] == seg[i + 1]:
-                kind[i] = kind[i + 1] = 'pfx'; hint[i] = hint[i + 1] = lv
+            level = self.TWO_WORD_PREFIXES.get((a.plain[i], a.plain[i + 1]))
+            if level is not None and a.same_segment(i, i + 1):
+                self._mark_prefix(a, i, level)
+                self._mark_prefix(a, i + 1, level)
         for i in range(n):
-            if kind[i] != 'name':
-                continue
-            info = self._PFX1.get(pln[i])
-            if info is not None and (acc[i] == pln[i] or acc[i] in info[1]):
-                if i + 1 < n and seg[i + 1] == seg[i] and soft[i + 1] == soft[i]:   # a prefix must precede something
-                    kind[i] = 'pfx'; hint[i] = info[0]
+            if a.role[i] == self.NAME and self._is_written_as_prefix(a, i) and i + 1 < n and a.same_part(i, i + 1):
+                self._mark_prefix(a, i, self._prefix_words[a.plain[i]][0])
         for i in range(1, n):
-            if kind[i] == 'pfx' and kind[i - 1] == 'pfx' and hint[i - 1] is not None and hint[i] != hint[i - 1] \
-                    and seg[i - 1] == seg[i] and soft[i - 1] == soft[i] and (pln[i - 1], pln[i]) not in self._PFX2:
-                kind[i] = 'name'; hint[i] = None
-        # house numbers
-        for i in range(n):
-            p = pln[i]
-            if kind[i] != 'name':
+            if self._is_second_prefix_of_other_level(a, i):
+                a.role[i] = self.NAME
+                a.prefix_level[i] = None
+
+    def _mark_prefix(self, a, i, level):
+        a.role[i] = self.PREFIX
+        a.prefix_level[i] = level
+
+    def _is_written_as_prefix(self, a, i):
+        known = self._prefix_words.get(a.plain[i])
+        return known is not None and (a.accented[i] == a.plain[i] or a.accented[i] == known[1])
+
+    def _is_second_prefix_of_other_level(self, a, i):
+        return (a.role[i] == self.PREFIX and a.role[i - 1] == self.PREFIX
+                and a.prefix_level[i] != a.prefix_level[i - 1] and a.same_part(i - 1, i)
+                and (a.plain[i - 1], a.plain[i]) not in self.TWO_WORD_PREFIXES)
+
+    def _tag_house_numbers(self, a):
+        for i in range(len(a)):
+            if a.role[i] != self.NAME:
                 continue
-            nxt_same = i + 1 < n and seg[i + 1] == seg[i]
-            if p == 'so' and nxt_same and self._NUM_RE.fullmatch(pln[i + 1]) and i + 2 < n and seg[i + 2] == seg[i] \
-                    and not self._NUM_RE.fullmatch(pln[i + 2]):
-                kind[i] = 'num'
+            if self._is_number_marker(a, i) or self._is_house_number(a, i):
+                a.role[i] = self.NUMBER
+        for i in range(len(a)):
+            is_alley_before_number = (a.role[i] == self.PREFIX and a.prefix_level[i] == self.STREET
+                                      and a.plain[i] in self.ALLEY_WORDS and i + 1 < len(a) and a.role[i + 1] == self.NUMBER)
+            if is_alley_before_number:
+                a.role[i] = self.NUMBER
+                a.prefix_level[i] = None
+
+    def _is_number_marker(self, a, i):
+        return (a.plain[i] == 'so' and i + 2 < len(a) and a.same_segment(i, i + 1) and a.same_segment(i, i + 2)
+                and self.HOUSE_NUMBER.fullmatch(a.plain[i + 1]) and not self.HOUSE_NUMBER.fullmatch(a.plain[i + 2]))
+
+    def _is_house_number(self, a, i):
+        word = a.plain[i]
+        if not self.HOUSE_NUMBER.fullmatch(word) or not (i + 1 < len(a) and a.same_segment(i, i + 1)):
+            return False
+        starts_segment = i == 0 or not a.same_segment(i - 1, i)
+        follows_alley = i > 0 and a.same_segment(i - 1, i) and (
+            a.plain[i - 1] in self.WORDS_BEFORE_HOUSE_NUMBER or a.role[i - 1] == self.NUMBER)
+        return starts_segment or follows_alley or '/' in word
+
+    def _find_glued_prefixes(self, a):
+        for i in range(len(a)):
+            word = a.plain[i]
+            if len(word) < 2 or a.role[i] != self.NAME:
                 continue
-            if self._NUM_RE.fullmatch(p) and nxt_same:
-                first = i == 0 or seg[i - 1] != seg[i]
-                after_alley = i > 0 and seg[i - 1] == seg[i] and (pln[i - 1] in self._ALLEY or kind[i - 1] == 'num')
-                if first or after_alley or '/' in p:
-                    kind[i] = 'num'
-        for i in range(n):                   # alley words before a number are prefixes of a house number
-            if kind[i] == 'pfx' and hint[i] == self.S and pln[i] in ('ngo', 'ngach', 'hem', 'kiet') \
-                    and i + 1 < n and kind[i + 1] == 'num':
-                kind[i] = 'num'; hint[i] = None
-        # glued prefixes in lowercase / uppercase text: "phườnghòa", "tpđà"
-        alt = [None] * n
-        for i in range(n):
-            p = pln[i]
-            if len(p) < 2 or kind[i] != 'name':
+            prefix, level = self._glued_prefix_of(a, i)
+            if prefix is None:
                 continue
-            pre = lv = None
-            if i > 0 and pln[i - 1] == 'thanh' and p.startswith('pho') and len(p) >= 5 and seg[i - 1] == seg[i]:
-                pre, lv = 'pho', self.P                   # "thành phốđà nẵng"
-            else:
-                for pr, l in self._GLUE_PFX:
-                    if p.startswith(pr) and (len(p) - len(pr) >= 2 or p[len(pr):].isdigit()):
-                        pre, lv = pr, l
-                        break
-            if pre is None:
+            surface = a.lower[i]
+            if len(surface) != len(word) or self._normalize_word(surface[:len(prefix)])[1] != prefix:
                 continue
-            w = low[i]
-            if len(w) != len(p) or self._norm_token(w[:len(pre)])[1] != pre:
-                continue                                   # surface and plain forms are not aligned
-            ra, rp = self._norm_token(w[len(pre):])
-            alt[i] = (lv, ra, rp)
-            if pre == 'pho' and lv == self.P and kind[i - 1] == 'name':
-                kind[i - 1] = 'pfx'; hint[i - 1] = self.P
-        T = {'acc': acc, 'pln': pln, 'seg': seg, 'soft': soft, 'kind': kind, 'hint': hint, 'alt': alt, 'n': n, 'low': low}
-        T['regions'] = self._regions(T)
-        rid = [None] * n
-        for r, (a, b) in enumerate(T['regions']):
-            for k in range(a, b):
-                rid[k] = r
-        T['rid'] = rid
-        return T
+            rest_accented, rest_plain = self._normalize_word(surface[len(prefix):])
+            a.glued_prefix[i] = (level, rest_accented, rest_plain)
+            if prefix == 'pho' and a.role[i - 1] == self.NAME:
+                self._mark_prefix(a, i - 1, self.PROVINCE)
 
-    def _hint_before(self, T, i):
-        """(level, strength) suggested by the token right before position i."""
-        if i == 0:
-            return None
-        k = i - 1
-        if T['seg'][k] != T['seg'][i]:
-            return None
-        if T['kind'][k] == 'pfx' and T['hint'][k] is not None:
-            return (T['hint'][k], 1.0)
-        if T['kind'][k] == 'num':
-            return (self.S, 0.0)
-        return None
+    def _glued_prefix_of(self, a, i):
+        word = a.plain[i]
+        if i > 0 and a.plain[i - 1] == 'thanh' and word.startswith('pho') and len(word) >= 5 and a.same_segment(i - 1, i):
+            return 'pho', self.PROVINCE
+        for prefix, level in self.GLUED_PREFIXES:
+            rest = word[len(prefix):]
+            if word.startswith(prefix) and (len(rest) >= 2 or rest.isdigit()):
+                return prefix, level
+        return None, None
 
-    # ------------------------------------------------------------------ candidate generation
-    def _exact_candidates(self, T):
-        acc, pln, seg, n, kind = T['acc'], T['pln'], T['seg'], T['n'], T['kind']
-        K = self.keys
-        vocab = self.vocab
-        cands = {}
-        in_vocab = [p in vocab for p in pln]
-
-        def add(i, j, eid, q, src, hint_override=None):
-            key = (i, j, eid)
-            old = cands.get(key)
-            if old is None or old[0] < q:
-                cands[key] = (q, src, hint_override)
-
-        for i in range(n):
-            for j in range(i + 1, min(n, i + self.max_span) + 1):
-                if seg[j - 1] != seg[i]:
-                    break
-                ka = ' '.join(acc[i:j])
-                kp = ' '.join(pln[i:j])
-                kg = ''.join(pln[i:j])
-                cross = T['soft'][j - 1] != T['soft'][i]          # span crosses a " - " separator
-                for eid in K['acc'].get(ka, ()):
-                    if not cross or self.dashed[eid]:
-                        add(i, j, eid, self.Q_ACCENT, 'acc')
-                hits = K['plain'].get(kp)
-                if hits:
-                    for eid in hits:
-                        if not cross or self.dashed[eid]:
-                            add(i, j, eid, self._plain_quality(acc[i:j], pln[i:j], kind[i:j], self.ents[eid][2]), 'plain')
-                if cross:
-                    continue
-                # glued text: only when some word is not a known word and no prefix word is inside
-                if any(not in_vocab[k] and kind[k] != 'pfx' for k in range(i, j)) or \
-                        any(kind[k] == 'pfx' and len(pln[k]) == 1 for k in range(i + 1, j)):
-                    for eid in K['glued'].get(kg, ()):
-                        add(i, j, eid, self.Q_GLUED, 'glued')
-                for eid in K['alias'].get(kp, ()):
-                    add(i, j, eid, self.Q_ALIAS, 'alias')
-                if j - i == 1:
-                    for eid in K['alias'].get(kg, ()):
-                        add(i, j, eid, self.Q_ALIAS, 'alias')
-        # glued prefix split ("phườnghòa", "tpđà", "pan hải"): only where the token is not already well explained
-        strong_cov = set()
-        for (i, j, eid), (q, src, ho) in cands.items():
-            if q >= self.Q_GLUED:
-                strong_cov.update(range(i, j))
-        for i in range(n):
-            a = T['alt'][i]
-            if a is None or (in_vocab[i] and i in strong_cov):
-                continue
-            lv, ra, rp = a
-            for j in range(i + 1, min(n, i + self.max_span) + 1):
-                if seg[j - 1] != seg[i]:
-                    break
-                ka = ' '.join([ra] + acc[i + 1:j])
-                kp = ' '.join([rp] + pln[i + 1:j])
-                kg = rp + ''.join(pln[i + 1:j])
-                for eid in K['acc'].get(ka, ()):
-                    add(i, j, eid, self.Q_SPLIT, 'split', lv)
-                for eid in K['plain'].get(kp, ()):
-                    q = self._plain_quality([ra] + acc[i + 1:j], [rp] + pln[i + 1:j], ['name'] + kind[i + 1:j], self.ents[eid][2])
-                    add(i, j, eid, self.Q_SPLIT - (self.Q_PLAIN - q) - 0.02, 'split', lv)
-                for eid in list(K['glued'].get(kg, ())) + list(K['alias'].get(kg, ())):
-                    add(i, j, eid, self.Q_SPLIT - 0.05, 'split', lv)
-        self._abbr_candidates(T, add)
-        return [(i, j, self.ents[eid][0], eid, q, src, ho) for (i, j, eid), (q, src, ho) in cands.items()]
-
-    def _plain_quality(self, in_acc, in_pln, kinds, ent_acc):
-        """Plain (accent-free) match: full quality when the written words carry no accents,
-        lower when written accents disagree with the entry (a wrong tone is a typo, not proof)."""
-        conflict = 0
-        for a, p, k, e in zip(in_acc, in_pln, kinds, ent_acc):
-            if a != e and a != p:
-                if k == 'pfx':
-                    return 0.6                         # "Đường X" read as the entry "Dường X"
-                conflict += 1
-        if not conflict:
-            return self.Q_PLAIN
-        if len(in_acc) == 1:
-            return self.Q_PLAIN_CONFLICT - 0.1
-        return self.Q_PLAIN_CONFLICT
-
-    def _abbr_candidates(self, T, add):
-        """Initials and partial abbreviations: NTMK, N.T.M.Khai, Ng. Văn Linh, Nguyễn T. M. Khai, CMT8."""
-        pln, seg, n = T['pln'], T['seg'], T['n']
-        pieces_of = []
-        for p in pln:
-            if p in self._CLUSTERS:
-                pieces_of.append(([p], True))                       # "Ng." / "Th." abbreviate one word
-            elif p.isalpha() and 2 <= len(p) <= 6 and (not (set(p) & self._VOWELS) or (len(p) <= 5 and p not in self.vocab)):
-                pieces_of.append(([c for c in p], True))           # "ntmk" -> n t m k
-            elif len(p) >= 3 and p[-1].isdigit() and p[0].isalpha() and not (set(p) & self._VOWELS):
-                k = len(p.rstrip('0123456789'))
-                pieces_of.append(([c for c in p[:k]] + [p[k:]], True))   # "cmt8" -> c m t 8
-            else:
-                pieces_of.append(([p], len(p) == 1 or (p.isalpha() and not (set(p) & self._VOWELS))))
-        kind, soft = T['kind'], T['soft']
-        for i in range(n):
-            pieces = []
-            from_pfx = []
-            has_abbr = False
-            for j in range(i + 1, min(n, i + 6) + 1):
-                if seg[j - 1] != seg[i] or soft[j - 1] != soft[i]:
-                    break
-                pc, ab = pieces_of[j - 1]
-                pieces = pieces + pc
-                from_pfx = from_pfx + [kind[j - 1] == 'pfx'] * len(pc)
-                has_abbr = has_abbr or ab
-                if not has_abbr or len(pieces) < 2:
-                    continue
-                sig = self._signature(pieces)
-                cand = self.initials.get(sig)
-                if not cand:
-                    continue
-                found = defaultdict(list)
-                all_abbr = True
-                for eid in cand:
-                    ep = self.ents[eid][3]
-                    if len(ep) != len(pieces):
-                        continue
-                    ok = True
-                    n_abbr = n_real = 0
-                    last = len(pieces) - 1
-                    for idx, (a, e, fp) in enumerate(zip(pieces, ep, from_pfx)):
-                        if a == e:
-                            continue
-                        if not e.isdigit() and e.startswith(a) and ((len(a) <= 2 and not (set(a) & self._VOWELS)) or len(a) == 1):
-                            if fp and (idx == 0 or idx == last):
-                                nb = pieces[1] if idx == 0 else pieces[idx - 1]
-                                if not (len(nb) == 1 or (nb.isalpha() and not (set(nb) & self._VOWELS))):
-                                    ok = False         # "T Kim", "Quy Nhơn T": a prefix letter next to a full word is a prefix
-                                    break
-                            n_abbr += 1
-                            n_real += 1
-                            continue
-                        ok = False
-                        break
-                    if ok and n_real:
-                        found[self.ents[eid][0]].append((eid, n_abbr))
-                for lv, lst in found.items():
-                    if len(lst) != 1:
-                        continue
-                    eid, n_abbr = lst[0]
-                    if n_abbr == len(pieces) and len(pieces) < 3:
-                        continue                         # two bare letters: too ambiguous
-                    q = self.Q_ABBR_PFX if T['kind'][i] == 'pfx' else self.Q_ABBR
-                    add(i, j, eid, q, 'abbr')
-
-    def _fuzzy_query(self, glued, level, deadline):
-        """Top fuzzy matches [(sim, eid)] of a glued plain string within one level."""
-        if level == self.P:
-            pool = self.by_level[self.P]
-        else:
-            grams = self._bigrams(glued)
-            post = self.postings[level]
-            counts = {}
-            for gr in grams:
-                lst = post.get(gr)
-                if not lst or len(lst) > self.POSTING_CAP:
-                    continue
-                for eid in lst:
-                    counts[eid] = counts.get(eid, 0) + 1
-            if not counts:
-                return []
-            ng = len(grams)
-            nn = self.ngram_n
-            scored = sorted(counts.items(), key=lambda kv: -kv[1] / (ng + nn[kv[0]] - kv[1]))[:self.FUZZY_TOPK]
-            pool = [eid for eid, _ in scored]
-        out = []
-        L = len(glued)
-        ed = self._ed
-        for k, eid in enumerate(pool):
-            if (k & 15) == 15 and time.perf_counter() > deadline:
-                break
-            g = self.glued_of[eid]
-            m = max(L, len(g))
-            if abs(L - len(g)) > 0.6 * m:
-                continue
-            out.append((1.0 - ed(glued, g) / m, eid))
-        out.sort(key=lambda x: -x[0])
-        return out
-
-    # ------------------------------------------------------------------ decoding
-    def _score(self, T, c):
-        i, j, lv, eid, q, src, ho = c
-        s = q * (j - i)
-        h = (ho, 1.0) if ho is not None else self._hint_before(T, i)
-        if h is not None:
-            hl, strong = h
-            if strong:
-                s += self.HINT_BONUS if hl == lv else -self.HINT_PENALTY
-            elif hl == lv:
-                s += self.NUM_HINT
-        n = max(1, T['n'])
-        mid = (i + j) / 2.0 / n
-        if lv == self.S:
-            s += self.POS_WEIGHT * (1 - mid)
-        elif lv == self.P:
-            s += self.POS_WEIGHT * mid
-        return s
-
-    def _decode(self, T, cands):
-        by = {self.S: [], self.W: [], self.P: []}
-        for c in cands:
-            sc = self._score(T, c)
-            if sc > 0:
-                by[c[2]].append((sc, c))
-        for lv in by:
-            by[lv].sort(key=lambda x: (-x[0], x[1][0], x[1][3]))
-            by[lv] = by[lv][:self.TOPK]
-        best, best_sc = (None, None, None), 0.0
-        S_, W_, P_ = [None] + by[self.S], [None] + by[self.W], [None] + by[self.P]
-        regions, rid = T['regions'], T['rid']
-        weak_regs = {}
-        for lst in (by[self.S], by[self.W], by[self.P]):
-            for _, c in lst:
-                h = (c[6], 1.0) if c[6] is not None else self._hint_before(T, c[0])
-                if c[4] < self.Q_STRONG or (h is not None and h[1] and h[0] != c[2]):
-                    weak_regs[id(c)] = {rid[k] for k in range(c[0], c[1]) if rid[k] is not None}
-
-        def explained(combo):
-            need = set()
-            for x in combo:
-                if x and id(x[1]) in weak_regs:
-                    need |= weak_regs[id(x[1])]
-            if not need:
-                return True
-            cov = set()
-            for x in combo:
-                if x:
-                    cov.update(range(x[1][0], x[1][1]))
-            for r in need:
-                a, b = regions[r]
-                for k in range(a, b):
-                    if k not in cov:
-                        return False
-            return True
-        for s in S_:
-            for w in W_:
-                if s and w and s[1][0] < w[1][1] and w[1][0] < s[1][1]:
-                    continue
-                for p in P_:
-                    if p and ((s and s[1][0] < p[1][1] and p[1][0] < s[1][1]) or (w and w[1][0] < p[1][1] and p[1][0] < w[1][1])):
-                        continue
-                    tot = (s[0] if s else 0) + (w[0] if w else 0) + (p[0] if p else 0)
-                    pos = [x[1][0] for x in (s, w, p) if x]
-                    if len(pos) >= 2 and pos == sorted(pos):
-                        tot += self.ORDER_BONUS
-                    if tot > best_sc + 1e-9 and explained((s, w, p)):
-                        best_sc, best = tot, (s, w, p)
-        return [x[1] if x else None for x in best]
-
-    def _regions(self, T):
-        """Maximal runs of name tokens (no prefix word, no house number), split at separators."""
-        out, n = [], T['n']
+    def _find_regions(self, a):
+        regions = []
         i = 0
-        while i < n:
-            if T['kind'][i] != 'name':
+        while i < len(a):
+            if a.role[i] != self.NAME:
                 i += 1
                 continue
             j = i + 1
-            while j < n and T['kind'][j] == 'name' and T['seg'][j] == T['seg'][i] and T['soft'][j] == T['soft'][i]:
+            while j < len(a) and a.role[j] == self.NAME and a.same_part(i, j):
                 j += 1
-            out.append((i, j))
+            regions.append((i, j))
             i = j
-        return out
+        return regions
 
-    def _fuzzy_candidates(self, T, chosen, deadline):
-        covered = [None] * T['n']
-        for c in chosen:
-            if c:
-                for k in range(c[0], c[1]):
-                    covered[k] = c
-        empty = {lv for lv, c in zip((self.S, self.W, self.P), chosen) if c is None}
-        out = []
-        for a, b in T['regions']:
-            if all(covered[k] is not None and covered[k][4] >= self.Q_STRONG for k in range(a, b)):
+    def _hint_before(self, a, i):
+        if i == 0 or not a.same_segment(i - 1, i):
+            return None
+        if a.role[i - 1] == self.PREFIX:
+            return a.prefix_level[i - 1], True
+        if a.role[i - 1] == self.NUMBER:
+            return self.STREET, False
+        return None
+
+    def _hint_for(self, a, candidate):
+        if candidate.forced_hint is not None:
+            return candidate.forced_hint, True
+        return self._hint_before(a, candidate.start)
+
+    def _exact_candidates(self, a):
+        found = {}
+
+        def offer(start, end, entry, quality, source, forced_hint=None):
+            key = (start, end, entry)
+            if key not in found or found[key][0] < quality:
+                found[key] = (quality, source, forced_hint)
+
+        known = [word in self.vocabulary for word in a.plain]
+        self._offer_word_spans(a, known, offer)
+        self._offer_glued_prefix_splits(a, known, found, offer)
+        self._offer_abbreviations(a, offer)
+        return [self.Candidate(start, end, self.entries[entry].level, entry, quality, source, hint)
+                for (start, end, entry), (quality, source, hint) in found.items()]
+
+    def _spans_from(self, a, start):
+        for end in range(start + 1, min(len(a), start + self.longest_name) + 1):
+            if not a.same_segment(start, end - 1):
+                return
+            yield end
+
+    def _offer_word_spans(self, a, known, offer):
+        keys = self.keys
+        for i in range(len(a)):
+            for j in self._spans_from(a, i):
+                plain_key = ' '.join(a.plain[i:j])
+                glued_key = ''.join(a.plain[i:j])
+                crosses_dash = a.part[j - 1] != a.part[i]
+                for entry in keys['accented'].get(' '.join(a.accented[i:j]), ()):
+                    if not crosses_dash or self.entries[entry].has_dash:
+                        offer(i, j, entry, self.QUALITY_ACCENTED, 'acc')
+                for entry in keys['plain'].get(plain_key, ()):
+                    if not crosses_dash or self.entries[entry].has_dash:
+                        quality = self._plain_quality(a.accented[i:j], a.plain[i:j], a.role[i:j], self.entries[entry].accented)
+                        offer(i, j, entry, quality, 'plain')
+                if crosses_dash:
+                    continue
+                if self._may_be_glued(a, known, i, j):
+                    for entry in keys['glued'].get(glued_key, ()):
+                        offer(i, j, entry, self.QUALITY_GLUED, 'glued')
+                for entry in keys['alias'].get(plain_key, ()):
+                    offer(i, j, entry, self.QUALITY_ALIAS, 'alias')
+                if j - i == 1:
+                    for entry in keys['alias'].get(glued_key, ()):
+                        offer(i, j, entry, self.QUALITY_ALIAS, 'alias')
+
+    def _may_be_glued(self, a, known, start, end):
+        has_unknown_word = any(not known[k] and a.role[k] != self.PREFIX for k in range(start, end))
+        has_split_letter = any(a.role[k] == self.PREFIX and len(a.plain[k]) == 1 for k in range(start + 1, end))
+        return has_unknown_word or has_split_letter
+
+    def _plain_quality(self, written_accented, written_plain, roles, entry_accented):
+        conflicts = 0
+        for accented, plain, role, expected in zip(written_accented, written_plain, roles, entry_accented):
+            if accented != expected and accented != plain:
+                if role == self.PREFIX:
+                    return self.QUALITY_PREFIX_ACCENT_CONFLICT
+                conflicts += 1
+        if not conflicts:
+            return self.QUALITY_PLAIN
+        if len(written_accented) == 1:
+            return self.QUALITY_SINGLE_WORD_ACCENT_CONFLICT
+        return self.QUALITY_ACCENT_CONFLICT
+
+    def _offer_glued_prefix_splits(self, a, known, found, offer):
+        well_explained = set()
+        for (start, end, _), (quality, _, _) in found.items():
+            if quality >= self.QUALITY_GLUED:
+                well_explained.update(range(start, end))
+        keys = self.keys
+        for i in range(len(a)):
+            split = a.glued_prefix[i]
+            if split is None or (known[i] and i in well_explained):
                 continue
-            queries = []
-            if b - a <= 10:
-                queries.append((a, b))
-            strong_inside = any(covered[k] is not None and covered[k][4] >= self.Q_STRONG for k in range(a, b))
-            k = a
-            while strong_inside and k < b:    # uncovered runs next to strong matches inside the region
+            level, rest_accented, rest_plain = split
+            for j in self._spans_from(a, i):
+                accented_words = [rest_accented] + a.accented[i + 1:j]
+                plain_words = [rest_plain] + a.plain[i + 1:j]
+                for entry in keys['accented'].get(' '.join(accented_words), ()):
+                    offer(i, j, entry, self.QUALITY_SPLIT_PREFIX, 'split', level)
+                for entry in keys['plain'].get(' '.join(plain_words), ()):
+                    plain_quality = self._plain_quality(accented_words, plain_words, [self.NAME] + a.role[i + 1:j],
+                                                        self.entries[entry].accented)
+                    quality = self.QUALITY_SPLIT_PREFIX - (self.QUALITY_PLAIN - plain_quality) - self.QUALITY_SPLIT_PLAIN_PENALTY
+                    offer(i, j, entry, quality, 'split', level)
+                glued_key = ''.join(plain_words)
+                for entry in list(keys['glued'].get(glued_key, ())) + list(keys['alias'].get(glued_key, ())):
+                    offer(i, j, entry, self.QUALITY_SPLIT_GLUED, 'split', level)
+
+    def _offer_abbreviations(self, a, offer):
+        word_pieces = [self._abbreviation_pieces(word) for word in a.plain]
+        for i in range(len(a)):
+            pieces, from_prefix, has_abbreviation = [], [], False
+            for j in range(i + 1, min(len(a), i + self.MAX_ABBREVIATION_WORDS) + 1):
+                if not a.same_part(i, j - 1):
+                    break
+                new_pieces, abbreviated = word_pieces[j - 1]
+                pieces = pieces + new_pieces
+                from_prefix = from_prefix + [a.role[j - 1] == self.PREFIX] * len(new_pieces)
+                has_abbreviation = has_abbreviation or abbreviated
+                if has_abbreviation and len(pieces) >= 2:
+                    self._offer_abbreviation_span(a, i, j, pieces, from_prefix, offer)
+
+    def _offer_abbreviation_span(self, a, start, end, pieces, from_prefix, offer):
+        matches_by_level = {}
+        for entry in self.entries_by_initials.get(self._initials(pieces), ()):
+            abbreviated = self._count_abbreviated(pieces, from_prefix, self.entries[entry].plain)
+            if abbreviated:
+                matches_by_level.setdefault(self.entries[entry].level, []).append((entry, abbreviated))
+        for matches in matches_by_level.values():
+            if len(matches) != 1:
+                continue
+            entry, abbreviated = matches[0]
+            if abbreviated == len(pieces) and len(pieces) < 3:
+                continue
+            starts_with_prefix = a.role[start] == self.PREFIX
+            quality = self.QUALITY_ABBREVIATION_STARTING_WITH_PREFIX if starts_with_prefix else self.QUALITY_ABBREVIATION
+            offer(start, end, entry, quality, 'abbr')
+
+    def _abbreviation_pieces(self, word):
+        if word in self.CONSONANT_CLUSTERS:
+            return [word], True
+        if word.isalpha() and 2 <= len(word) <= 6 and (
+                not self._has_vowel(word) or (len(word) <= 5 and word not in self.vocabulary)):
+            return list(word), True
+        if len(word) >= 3 and word[-1].isdigit() and word[0].isalpha() and not self._has_vowel(word):
+            letters = len(word.rstrip('0123456789'))
+            return list(word[:letters]) + [word[letters:]], True
+        return [word], self._is_initial(word)
+
+    def _is_initial(self, piece):
+        return len(piece) == 1 or (piece.isalpha() and not self._has_vowel(piece))
+
+    def _abbreviates(self, piece, word):
+        return (not word.isdigit() and word.startswith(piece)
+                and (len(piece) == 1 or (len(piece) <= 2 and not self._has_vowel(piece))))
+
+    def _count_abbreviated(self, pieces, from_prefix, words):
+        if len(words) != len(pieces):
+            return 0
+        last = len(pieces) - 1
+        abbreviated = 0
+        for k, (piece, word, is_prefix_letter) in enumerate(zip(pieces, words, from_prefix)):
+            if piece == word:
+                continue
+            if not self._abbreviates(piece, word):
+                return 0
+            if is_prefix_letter and k in (0, last):
+                neighbour = pieces[1] if k == 0 else pieces[k - 1]
+                if not self._is_initial(neighbour):
+                    return 0
+            abbreviated += 1
+        return abbreviated
+
+    def _fuzzy_candidates(self, a, chosen, deadline):
+        covered = [None] * len(a)
+        for candidate in chosen:
+            if candidate:
+                for k in range(candidate.start, candidate.end):
+                    covered[k] = candidate
+        empty_levels = {level for level, candidate in zip(self.LEVELS, chosen) if candidate is None}
+        accepted = []
+        for region in a.regions:
+            for start, end in self._fuzzy_queries(region, covered):
+                if time.perf_counter() > deadline:
+                    return accepted
+                hint = self._hint_before(a, start)
+                levels = [hint[0]] if hint is not None and hint[1] else list(self.LEVELS)
+                glued = ''.join(a.plain[start:end])
+                if len(glued) < self.MIN_FUZZY_CHARS:
+                    continue
+                for level in levels:
+                    best = self._best_fuzzy_match(glued, level, deadline)
+                    if best is None:
+                        continue
+                    entry, similarity, margin = best
+                    has_context = (hint is not None and hint[0] == level) or level in empty_levels
+                    if self._accept_fuzzy(similarity, margin, has_context):
+                        quality = self.FUZZY_QUALITY_BASE + self.FUZZY_QUALITY_PER_SIMILARITY * similarity
+                        accepted.append(self.Candidate(start, end, level, entry, quality, 'fuzzy', None))
+        return accepted
+
+    def _fuzzy_queries(self, region, covered):
+        start, end = region
+        strongly_covered = [covered[k] is not None and covered[k].quality >= self.QUALITY_STRONG for k in range(start, end)]
+        if all(strongly_covered):
+            return []
+        queries = [region] if end - start <= self.MAX_FUZZY_REGION_WORDS else []
+        if any(strongly_covered):
+            k = start
+            while k < end:
                 if covered[k] is None:
-                    m = k
-                    while m < b and covered[m] is None:
-                        m += 1
-                    if (k, m) != (a, b):
-                        queries.append((k, m))
-                    k = m
+                    run_end = k
+                    while run_end < end and covered[run_end] is None:
+                        run_end += 1
+                    if (k, run_end) != region:
+                        queries.append((k, run_end))
+                    k = run_end
                 else:
                     k += 1
-            for qa, qb in queries:
-                if time.perf_counter() > deadline:
-                    return out
-                h = self._hint_before(T, qa)
-                if h is not None and h[1]:
-                    levels = [h[0]]
-                else:
-                    levels = [self.S, self.W, self.P]
-                glued = ''.join(T['pln'][qa:qb])
-                if len(glued) < 4:
+        return queries
+
+    def _accept_fuzzy(self, similarity, margin, has_context):
+        for min_similarity, min_margin, needs_context in self.FUZZY_ACCEPTANCE_TIERS:
+            if (has_context or not needs_context) and similarity >= min_similarity and margin >= min_margin:
+                return True
+        return False
+
+    def _best_fuzzy_match(self, glued, level, deadline):
+        matches = self._fuzzy_matches(glued, level, deadline)
+        if not matches:
+            return None
+        best_similarity, best_entry = matches[0]
+        runner_up = 0.0
+        for similarity, entry in matches[1:]:
+            if self.entries[entry].glued != self.entries[best_entry].glued:
+                runner_up = similarity
+                break
+        return best_entry, best_similarity, best_similarity - runner_up
+
+    def _fuzzy_matches(self, glued, level, deadline):
+        pool = self.entries_by_level[level] if level == self.PROVINCE else self._entries_sharing_bigrams(glued, level)
+        matches = []
+        for k, entry in enumerate(pool):
+            if (k & 15) == 15 and time.perf_counter() > deadline:
+                break
+            other = self.entries[entry].glued
+            longest = max(len(glued), len(other))
+            if abs(len(glued) - len(other)) > self.MAX_LENGTH_DIFFERENCE * longest:
+                continue
+            matches.append((1.0 - self._edit_distance(glued, other) / longest, entry))
+        matches.sort(key=lambda match: -match[0])
+        return matches
+
+    def _entries_sharing_bigrams(self, glued, level):
+        bigrams = self._bigrams(glued)
+        postings = self.bigram_postings[level]
+        shared = {}
+        for bigram in bigrams:
+            entries = postings.get(bigram)
+            if not entries or len(entries) > self.MAX_POSTING_LENGTH:
+                continue
+            for entry in entries:
+                shared[entry] = shared.get(entry, 0) + 1
+        counts = self.bigram_counts
+
+        def jaccard(item):
+            entry, common = item
+            return common / (len(bigrams) + counts[entry] - common)
+        ranked = sorted(shared.items(), key=lambda item: -jaccard(item))[:self.FUZZY_CANDIDATES]
+        return [entry for entry, _ in ranked]
+
+    def _score(self, a, candidate):
+        score = candidate.quality * (candidate.end - candidate.start)
+        hint = self._hint_for(a, candidate)
+        if hint is not None:
+            level, from_prefix_word = hint
+            if from_prefix_word:
+                score += self.PREFIX_MATCH_BONUS if level == candidate.level else -self.PREFIX_MISMATCH_PENALTY
+            elif level == candidate.level:
+                score += self.AFTER_HOUSE_NUMBER_BONUS
+        middle = (candidate.start + candidate.end) / 2.0 / max(1, len(a))
+        if candidate.level == self.STREET:
+            score += self.POSITION_WEIGHT * (1 - middle)
+        elif candidate.level == self.PROVINCE:
+            score += self.POSITION_WEIGHT * middle
+        return score
+
+    def _decode(self, a, candidates):
+        ranked = self._rank_by_level(a, candidates)
+        weak_regions = self._weak_candidate_regions(a, ranked)
+        best, best_score = (None, None, None), 0.0
+        for combination in self._non_overlapping(ranked):
+            score = sum(scored[0] for scored in combination if scored)
+            starts = [scored[1].start for scored in combination if scored]
+            if len(starts) >= 2 and starts == sorted(starts):
+                score += self.ORDER_BONUS
+            if score > best_score + self.SCORE_EPSILON and self._is_explained(a, combination, weak_regions):
+                best, best_score = combination, score
+        return [scored[1] if scored else None for scored in best]
+
+    def _rank_by_level(self, a, candidates):
+        ranked = {level: [] for level in self.LEVELS}
+        for candidate in candidates:
+            score = self._score(a, candidate)
+            if score > 0:
+                ranked[candidate.level].append((score, candidate))
+        for level in self.LEVELS:
+            ranked[level].sort(key=lambda scored: (-scored[0], scored[1].start, scored[1].entry))
+            ranked[level] = ranked[level][:self.CANDIDATES_PER_LEVEL]
+        return ranked
+
+    def _weak_candidate_regions(self, a, ranked):
+        weak = {}
+        for level in self.LEVELS:
+            for _, candidate in ranked[level]:
+                hint = self._hint_for(a, candidate)
+                after_other_prefix = hint is not None and hint[1] and hint[0] != candidate.level
+                if candidate.quality < self.QUALITY_STRONG or after_other_prefix:
+                    weak[id(candidate)] = {a.region_of[k] for k in range(candidate.start, candidate.end)
+                                           if a.region_of[k] is not None}
+        return weak
+
+    def _non_overlapping(self, ranked):
+        def overlap(x, y):
+            return x and y and x[1].start < y[1].end and y[1].start < x[1].end
+        for street in [None] + ranked[self.STREET]:
+            for ward in [None] + ranked[self.WARD]:
+                if overlap(street, ward):
                     continue
-                for lv in levels:
-                    res = self._fuzzy_query(glued, lv, deadline)
-                    if not res:
-                        continue
-                    s1, e1 = res[0]
-                    s2 = 0.0
-                    for s_, e_ in res[1:]:
-                        if self.glued_of[e_] != self.glued_of[e1]:
-                            s2 = s_
-                            break
-                    context = (h is not None and h[0] == lv) or lv in empty
-                    m = s1 - s2
-                    ok = (s1 >= self.FZ_STRONG and m >= self.FZ_STRONG_MARGIN) or \
-                         (context and s1 >= self.FZ_MID and m >= self.FZ_MID_MARGIN) or \
-                         (context and s1 >= self.FZ_MIN and m >= self.FZ_MARGIN)
-                    if ok:
-                        out.append((qa, qb, lv, e1, self.FZ_Q_BASE + self.FZ_Q_SCALE * s1, 'fuzzy', None))
-        return out
+                for province in [None] + ranked[self.PROVINCE]:
+                    if not overlap(province, street) and not overlap(province, ward):
+                        yield street, ward, province
 
-    # ------------------------------------------------------------------ public API
-    def process(self, s: str):
-        try:
-            deadline = time.perf_counter() + self.TIME_BUDGET
-            if not isinstance(s, str) or not s.strip():
-                return {'province': '', 'ward': '', 'street': ''}
-            T = self._prepare(s)
-            cands = self._exact_candidates(T)
-            chosen = self._decode(T, cands)
-            if time.perf_counter() < deadline:
-                fz = self._fuzzy_candidates(T, chosen, deadline)
-                if fz:
-                    chosen = self._decode(T, cands + fz)
-            out = {'province': '', 'ward': '', 'street': ''}
-            for c in chosen:
-                if c:
-                    out[self.OUT_KEYS[c[2]]] = self.ents[c[3]][1]
-            return out
-        except Exception:
-            return {'province': '', 'ward': '', 'street': ''}
-
-    def debug(self, s):
-        """Candidates and decisions for one address (used by tools/evaluate.py failure dumps)."""
-        T = self._prepare(s)
-        cands = self._exact_candidates(T)
-        chosen = self._decode(T, cands)
-        fz = self._fuzzy_candidates(T, chosen, time.perf_counter() + 1.0)
-        fmt = lambda c: {'span': ' '.join(T['acc'][c[0]:c[1]]), 'level': self.OUT_KEYS[c[2]], 'entity': self.ents[c[3]][1],
-                         'q': round(c[4], 3), 'src': c[5], 'score': round(self._score(T, c), 3)}
-        return {'tokens': list(zip(T['pln'], T['kind'], T['hint'])),
-                'exact': sorted((fmt(c) for c in cands), key=lambda d: -d['score'])[:15],
-                'chosen_exact': [fmt(c) if c else None for c in chosen],
-                'fuzzy': [fmt(c) for c in fz]}
+    def _is_explained(self, a, combination, weak_regions):
+        regions_to_explain = set()
+        for scored in combination:
+            if scored and id(scored[1]) in weak_regions:
+                regions_to_explain |= weak_regions[id(scored[1])]
+        if not regions_to_explain:
+            return True
+        explained = set()
+        for scored in combination:
+            if scored:
+                explained.update(range(scored[1].start, scored[1].end))
+        return all(k in explained for region in regions_to_explain for k in range(*a.regions[region]))

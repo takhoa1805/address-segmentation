@@ -11,17 +11,19 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
 def split_solution(src):
-    head, sep, body = src.partition('# ---- end imports ----\n')
-    if not sep:
-        raise SystemExit('solution.py: missing "# ---- end imports ----" marker')
-    imports = head.split('# ---- imports (the notebook\'s imports cell holds exactly these lines) ----\n', 1)[-1].strip('\n')
-    body = body.strip('\n')
-    if 'class Solution' not in body:
-        raise SystemExit('solution.py: class Solution not found')
-    # everything after the imports must be the class itself (C4: all code inside class Solution)
-    first = next(l for l in body.splitlines() if l.strip())
-    if not first.startswith('class Solution'):
-        raise SystemExit('solution.py: code outside class Solution after the imports')
+    """Imports (everything before `class Solution`) go to cell 3, the class to cell 4."""
+    lines_ = src.splitlines(keepends=True)
+    starts = [i for i, line in enumerate(lines_) if line.startswith('class Solution')]
+    if len(starts) != 1:
+        raise SystemExit('solution.py: expected exactly one top-level `class Solution`')
+    imports = ''.join(lines_[:starts[0]]).strip('\n')
+    body = ''.join(lines_[starts[0]:]).strip('\n')
+    for line in body.splitlines()[1:]:
+        if line.strip() and not line[0].isspace():
+            raise SystemExit(f'solution.py: top-level code after class Solution: {line!r}')
+    for line in imports.splitlines():
+        if line.strip() and not line.startswith(('import ', 'from ', 'try:', 'except', '    ', '#')):
+            raise SystemExit(f'solution.py: only imports may precede class Solution: {line!r}')
     return imports, body
 
 
